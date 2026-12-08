@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="funcstuff.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <title>Document</title>
+</head>
+<body>
+
+<label for="fileInput">Choose a file:</label>
+<input type="file" id="fileInput" name="savFileInput" />
+<script>
+  const fileSelector = document.getElementById('fileInput');
+  fileSelector.addEventListener('change', (event) => {
+    alert('You uploaded a file!')
+  });
+</script>
+
+</body>
+</html>
