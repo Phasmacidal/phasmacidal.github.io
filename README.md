@@ -8,8 +8,8 @@ This includes, but is not limited to:
 - Player Badges
 - Season Title Art
 - Game Title Art
-- Game Font
-- Scrip(s)
+- Game Font(s)
+- Scrip Icons
 - Perk Icons
 - Overclock icons
 
