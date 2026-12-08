@@ -5,10 +5,14 @@ function loadSavFile() {
     fileReader.fileName = this.files[0].name;
 
     fileReader.onload = function (e) {
-        downloadJson(fileReader.fileName + ".json", convertSavToJson(new Uint8Array(e.target.result)));
+        parseSavJson(fileReader.fileName + ".json", convertSavToJson(new Uint8Array(e.target.result)));
     };
 
     fileReader.readAsArrayBuffer(this.files[0]);
+}
+
+function parseSavJson(filename, jsonFile){
+    console.log(jsonFile);
 }
 
 document.getElementById("savFileInput").addEventListener("change", loadSavFile);
