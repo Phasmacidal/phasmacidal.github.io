@@ -14,3 +14,7 @@ This includes, but is not limited to:
 - Overclock icons
 
 Any SAV files used here are stored and processed locally in your browser and are not modified in any way.
+
+Tool used for converting SAV to JSON for processing can be found at:
+https://github.com/sts8/GVAS-JSON-Converter
+All credit to them for relevant code.
