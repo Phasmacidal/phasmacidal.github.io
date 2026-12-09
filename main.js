@@ -14,6 +14,7 @@ function loadSavFile() {
 //Search the SAV file by name field and return value (may be number or further structure)
 function getValueByStatName(JSONObj, statName){
     for (const entry in JSONObj){
+        console.log(entry);
         if (entry.name == statName){
             console.log("GETVALUE found: " + statName + entry.value);
             return entry.value;
