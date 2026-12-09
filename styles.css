@@ -2,9 +2,12 @@ body {
   background-color: #ffffff;
   min-height: 100vh;
   min-width: 100vh;
+  margin: 0px;
 }
 .container{
   display: flex;
+  min-height: 75%;
+  min-wdith: 100%;
 }
 #topBar{
   min-width: 100%;
@@ -15,13 +18,13 @@ body {
 }
 #inputArea{
   min-width: 20%;
-  min-height: 75%;
+  min-height: 100%;
   box-sizing: border-box;
   overflow: hidden;
 }
 #canvasArea{
   min-width: 80%;
-  min-height: 75%;
+  min-height: 100%;
   background-color: #045f8f;
   box-sizing: border-box;
   overflow: hidden;
