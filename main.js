@@ -30,11 +30,11 @@ function parseSavJson(filename, jsonFile){
         credits;
 
     //get playtime and convert to hours
-    playtime = Math.floor(getValueByStatName(JSONObj, "TotalPlayTimeSeconds")/3600);
+    playtime = Math.floor(Number(getValueByStatName(JSONObj, "TotalPlayTimeSeconds"))/3600);
     console.log("Found game hours as: " + playtime);
 
     //get resource counts
-    var resourceArray = getValueByStatName(JSONObj, "Resources").value;
+    var resourceArray = JSON.parse(getValueByStatName(JSONObj, "Resources")).value;
     console.log("Resource counts: " + resourceArray);
 
     
@@ -54,7 +54,7 @@ function parseSavJson(filename, jsonFile){
     // Iterate through the resource array and match each resource ID to the name above
     for (const resEntry in resourceArray){
         const ID = resEntry[0];
-        const count = resEntry[1];
+        const count = Number(resEntry[1]);
 
         switch (ID){
             case "aaded8766c227d408032afd18d63561e":
@@ -79,7 +79,7 @@ function parseSavJson(filename, jsonFile){
     }
 
     //get credit count
-    credits = getValueByStatName(JSONObj, "Credits");
+    credits = Number(getValueByStatName(JSONObj, "Credits"));
     console.log("Got credits: " + credits);
     
 }
