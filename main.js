@@ -25,14 +25,15 @@ function parseSavJson(filename, jsonFile){
     const JSONObj = JSON.parse(jsonFile);
 
     //declare all stat vars
-    var playtime, magnite, bismor, umanite, croppa, enor, jadiz, errorCube, phazyonite, barleybulb, maltStar, starchNut, yeastCone;
+    var playtime, magnite, bismor, umanite, croppa, enor, jadiz, errorCube, phazyonite, barleybulb, maltStar, starchNut, yeastCone,
+        credits;
 
     //get playtime and convert to hours
-    playtime = Math.floor(getValueByStatName(JSONObj, TotalPlayTimeSeconds)/3600);
+    playtime = Math.floor(getValueByStatName(JSONObj, "TotalPlayTimeSeconds")/3600);
     console.log("Found game hours as: " + playtime);
 
     //get resource counts
-    var resourceArray = getValueByStatName(JSONObj, Resources).value;
+    var resourceArray = getValueByStatName(JSONObj, "Resources").value;
     console.log("Resource counts: " + resourceArray);
 
     
@@ -75,6 +76,10 @@ function parseSavJson(filename, jsonFile){
                 console.log("Unknown resource: " + ID + ", " + count);
         }
     }
+
+    //get credit count
+    credits = getValueByStatName(JSONObj, "Credits");
+    console.log("Got credits: " + credits);
     
 }
 
