@@ -17,7 +17,7 @@ function getValueByStatName(JSONObj, statName){
         console.log(JSONObj[entry]);
         if (JSONObj[entry].name == statName){
             console.log("GETVALUE found: " + statName + JSONObj[entry].value);
-            return JSONObj[entry].value;
+            return JSONObj[entry].value[0];
         }
     }
     return "NOT FOUND";
@@ -29,15 +29,11 @@ function parseSavJson(filename, jsonFile){
     console.log(JSONObj);
 
     //declare all stat vars
-    var playtime, magnite, bismor, umanite, croppa, enor, jadiz, errorCube, phazyonite, barleybulb, maltStar, starchNut, yeastCone,
+    var magnite, bismor, umanite, croppa, enor, jadiz, errorCube, phazyonite, barleybulb, maltStar, starchNut, yeastCone,
         credits;
 
-    //get playtime and convert to hours
-    playtime = Math.floor(Number(getValueByStatName(JSONObj, "TotalPlayTimeSeconds"))/3600);
-    console.log("Found game hours as: " + playtime);
-
     //get resource counts
-    var resourceArray = JSON.parse(getValueByStatName(JSONObj, "Resources")).value;
+    var resourceArray = getValueByStatName(JSONObj, "Resources")[0].value;
     console.log("Resource counts: " + resourceArray);
 
     
@@ -56,8 +52,8 @@ function parseSavJson(filename, jsonFile){
     //blankOC
     // Iterate through the resource array and match each resource ID to the name above
     for (const resEntry in resourceArray){
-        const ID = resEntry[0];
-        const count = Number(resEntry[1]);
+        const ID = resourceArray[resEntry][0];
+        const count = Number(resourceArray[resEntry][1]);
 
         switch (ID){
             case "aaded8766c227d408032afd18d63561e":
