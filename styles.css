@@ -1,27 +1,27 @@
 body {
   background-color: #ffffff;
 }
-topBar{
+#topBar{
   width: 100%;
   height: 15%;
   background-color: #000000;
   box-sizing: border-box;
   overflow: hidden;
 }
-inputArea{
+#inputArea{
   width: 20%;
   height: 75%;
   box-sizing: border-box;
   overflow: hidden;
 }
-canvasArea{
+#canvasArea{
   width: 80%;
   height: 75%;
   background-color: #045f8f;
   box-sizing: border-box;
   overflow: hidden;
 }
-infoBar{
+#infoBar{
   width: 100%;
   height: 10%;
   background-color: #000000;
