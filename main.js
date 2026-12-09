@@ -17,10 +17,24 @@ function getValueByStatName(JSONObj, statName){
         console.log(JSONObj[entry]);
         if (JSONObj[entry].name == statName){
             console.log("GETVALUE found: " + statName + JSONObj[entry].value);
-            return JSONObj[entry].value[0];
+            return JSONObj[entry].value;
         }
     }
     return "NOT FOUND";
+}
+
+function getNestedValue(JSONObj, NameStack){
+    if(NameStack.indexof("-") != -1){
+        const stack = NameStack.split("-");
+        for (const entry in JSONObj){
+            if (JSONObj[entry].name == stack[0]){
+                console.log("GETNESTEDVALUE found: " + stack[0] + JSONObj[entry].value);
+                return getNestedValue(JSONObj[entry].value, NameStack.substring(NameStack.indexof("-")+1));
+            }
+    }
+    } else {
+        return getValueByStatName(JSONObj, NameStack)
+    }
 }
 
 function parseSavJson(filename, jsonFile){
