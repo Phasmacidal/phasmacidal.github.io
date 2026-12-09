@@ -22,7 +22,7 @@ function getValueByStatName(JSONObj, statName){
 
 function parseSavJson(filename, jsonFile){
     console.log("Starting file parse...");
-    const JSONObj = JSON.Parse(jsonFile);
+    const JSONObj = JSON.parse(jsonFile);
 
     //declare all stat vars
     var playtime, magnite, bismor, umanite, croppa, enor, jadiz, errorCube, phazyonite;
