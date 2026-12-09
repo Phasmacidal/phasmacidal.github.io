@@ -19,11 +19,13 @@ function getValueByStatName(JSONObj, statName){
             return entry.value;
         }
     }
+    return "NOT FOUND";
 }
 
 function parseSavJson(filename, jsonFile){
     console.log("Starting file parse...");
     var JSONObj = JSON.parse(jsonFile);
+    console.log(JSONObj);
 
     //declare all stat vars
     var playtime, magnite, bismor, umanite, croppa, enor, jadiz, errorCube, phazyonite, barleybulb, maltStar, starchNut, yeastCone,
