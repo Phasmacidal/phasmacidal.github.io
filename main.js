@@ -15,6 +15,7 @@ function loadSavFile() {
 function getValueByStatName(JSONObj, statName){
     for (const entry in JSONObj){
         if (entry.name == statName){
+            console.log("GETVALUE found: " + statName + entry.value);
             return entry.value;
         }
     }
