@@ -3,6 +3,9 @@ body {
   min-height: 100vh;
   min-width: 100vh;
 }
+.container{
+  display: flex;
+}
 #topBar{
   min-width: 100%;
   min-height: 15%;
