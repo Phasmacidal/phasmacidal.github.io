@@ -63,11 +63,11 @@ function parseSavJson(filename, jsonFile){
     //jadiz 22bc4f7d07d13e43bfca81bd9c14b1af
     //errorCube 5828652c9a5de845a9e2e1b8b463c516
     //phazyonite 67668aae828fdb48a9111e1b912dbfa4
-    //barleyBulb
-    //maltStar
-    //starchNut
-    //yeastCone
-    //blankOC
+    //barleyBulb 22daa757ad7a8049891b17edcc2fe098
+    //maltStar 41ea550c1d46c54bbe2e9ca5a7accb06
+    //starchNut 72312204e287bc41815540a0cf881280
+    //yeastCone 078548b93232c04085f892e084a74100
+    //blankOC a10cb2853871fb499ac854a1cde2202c
     // Iterate through the resource array and match each resource ID to the name above
     for (const resEntry in resourceArray){
         const resID = resourceArray[resEntry][0];
