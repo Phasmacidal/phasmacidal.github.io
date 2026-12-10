@@ -80,27 +80,35 @@ function parseSavJson(filename, jsonFile){
             case "aaded8766c227d408032afd18d63561e":
                 magnite = count;
                 console.log("magnite as " + magnite);
+                break;
             case "af0dc4fe8361bb48b32c92cc97e21de7":
                 bismor = count;
                 console.log("bismor as " + bismor);
+                break;
             case "5f2bcf8347760a42a23b6edc07c0941d":
                 umanite = count;
                 console.log("umanite as " + umanite);
+                break;
             case "8aa7fb43293a0b49b8be42ffe068a44c":
                 croppa = count;
                 console.log("croppa as " + croppa);
+                break;
             case "488d05146f5f754ba3d4610d08c0603e":
                 enor = count;
                 console.log("enor as " + enor);
+                break;
             case "22bc4f7d07d13e43bfca81bd9c14b1af":
                 jadiz = count;
                 console.log("jadiz as " + jadiz);
+                break;
             case "5828652c9a5de845a9e2e1b8b463c516":
                 errorCube = count;
                 console.log("errorCube as " + errorCube);
+                break;
             case "67668aae828fdb48a9111e1b912dbfa4":
                 phazyonite = count;
                 console.log("phazyonite as " + phazyonite);
+                break;
             default:
                 console.log("Unknown resource: " + resID + ", " + count);
         }
