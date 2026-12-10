@@ -1,5 +1,11 @@
 import {convertJsonToSav, convertSavToJson} from "./src/converter/converter.js";
 
+//for number formatting
+const compact = new Intl.NumberFormat('en-US', {
+  notation: 'compact',
+  maximumFractionDigits: 2,
+});
+
 function loadSavFile() {
     const fileReader = new FileReader();
     fileReader.fileName = this.files[0].name;
@@ -15,7 +21,7 @@ function loadSavFile() {
 function getValueByStatName(JSONObj, statName){
     for (const entry in JSONObj){
         if (JSONObj[entry].name == statName){
-            console.log("GETVALUE found: " + statName + JSONObj[entry].value);
+            console.log("GETVALUE found: " + statName + " " + JSONObj[entry].value);
             return JSONObj[entry].value;
         }
     }
@@ -47,7 +53,6 @@ function parseSavJson(filename, jsonFile){
 
     //get resource counts
     var resourceArray = getValueByStatName(JSONObj, "Resources")[0].value;
-    console.log("Resource counts: " + resourceArray);
 
     
     //magnite aaded8766c227d408032afd18d63561e
@@ -65,33 +70,44 @@ function parseSavJson(filename, jsonFile){
     //blankOC
     // Iterate through the resource array and match each resource ID to the name above
     for (const resEntry in resourceArray){
-        const resID = JSON.stringify(resourceArray[resEntry][0]);
+        const resID = resourceArray[resEntry][0];
         const count = Number(resourceArray[resEntry][1]);
-
+        console.log(resID);
+        console.log("af0dc4fe8361bb48b32c92cc97e21de7");
+        console.log(res == "af0dc4fe8361bb48b32c92cc97e21de7");
+        
         switch (resID){
             case "aaded8766c227d408032afd18d63561e":
                 magnite = count;
+                console.log("magnite as " + magnite);
             case "af0dc4fe8361bb48b32c92cc97e21de7":
                 bismor = count;
+                console.log("bismor as " + bismor);
             case "5f2bcf8347760a42a23b6edc07c0941d":
                 umanite = count;
+                console.log("umanite as " + umanite);
             case "8aa7fb43293a0b49b8be42ffe068a44c":
                 croppa = count;
+                console.log("croppa as " + croppa);
             case "488d05146f5f754ba3d4610d08c0603e":
                 enor = count;
+                console.log("enor as " + enor);
             case "22bc4f7d07d13e43bfca81bd9c14b1af":
                 jadiz = count;
+                console.log("jadiz as " + jadiz);
             case "5828652c9a5de845a9e2e1b8b463c516":
                 errorCube = count;
+                console.log("errorCube as " + errorCube);
             case "67668aae828fdb48a9111e1b912dbfa4":
                 phazyonite = count;
+                console.log("phazyonite as " + phazyonite);
             default:
                 console.log("Unknown resource: " + resID + ", " + count);
         }
     }
 
     //get credit count
-    credits = Number(getValueByStatName(JSONObj, "Credits"));
+    credits = compact.format(Number(getValueByStatName(JSONObj, "Credits")));
     console.log("Got credits: " + credits);
     
 }
