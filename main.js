@@ -14,7 +14,6 @@ function loadSavFile() {
 //Search the SAV file by name field and return value (may be number or further structure)
 function getValueByStatName(JSONObj, statName){
     for (const entry in JSONObj){
-        console.log(JSONObj[entry]);
         if (JSONObj[entry].name == statName){
             console.log("GETVALUE found: " + statName + JSONObj[entry].value);
             return JSONObj[entry].value;
@@ -66,10 +65,10 @@ function parseSavJson(filename, jsonFile){
     //blankOC
     // Iterate through the resource array and match each resource ID to the name above
     for (const resEntry in resourceArray){
-        const ID = resourceArray[resEntry][0];
+        const resID = JSON.stringify(resourceArray[resEntry][0]);
         const count = Number(resourceArray[resEntry][1]);
 
-        switch (ID){
+        switch (resID){
             case "aaded8766c227d408032afd18d63561e":
                 magnite = count;
             case "af0dc4fe8361bb48b32c92cc97e21de7":
@@ -87,7 +86,7 @@ function parseSavJson(filename, jsonFile){
             case "67668aae828fdb48a9111e1b912dbfa4":
                 phazyonite = count;
             default:
-                console.log("Unknown resource: " + ID + ", " + count);
+                console.log("Unknown resource: " + resID + ", " + count);
         }
     }
 
