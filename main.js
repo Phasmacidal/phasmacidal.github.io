@@ -72,9 +72,6 @@ function parseSavJson(filename, jsonFile){
     for (const resEntry in resourceArray){
         const resID = resourceArray[resEntry][0];
         const count = Number(resourceArray[resEntry][1]);
-        console.log(resID);
-        console.log("af0dc4fe8361bb48b32c92cc97e21de7");
-        console.log(resID == "af0dc4fe8361bb48b32c92cc97e21de7");
         
         switch (resID){
             case "aaded8766c227d408032afd18d63561e":
@@ -117,6 +114,8 @@ function parseSavJson(filename, jsonFile){
     //get credit count
     credits = compact.format(Number(getValueByStatName(JSONObj, "Credits")));
     console.log("Got credits: " + credits);
+
+    //get season levels
     
 }
 
