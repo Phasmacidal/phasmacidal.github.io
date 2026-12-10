@@ -74,7 +74,7 @@ function parseSavJson(filename, jsonFile){
         const count = Number(resourceArray[resEntry][1]);
         console.log(resID);
         console.log("af0dc4fe8361bb48b32c92cc97e21de7");
-        console.log(res == "af0dc4fe8361bb48b32c92cc97e21de7");
+        console.log(resID == "af0dc4fe8361bb48b32c92cc97e21de7");
         
         switch (resID){
             case "aaded8766c227d408032afd18d63561e":
