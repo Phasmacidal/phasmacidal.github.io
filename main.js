@@ -28,17 +28,17 @@ function getValueByStatName(JSONObj, statName){
     return "NOT FOUND";
 }
 
-function getNestedValue(JSONObj, NameStack){
+function getNestedValue(JSONPass, NameStack){
     if(NameStack.indexof("-") != -1){
         const stack = NameStack.split("-");
-        for (const entry in JSONObj){
-            if (JSONObj[entry].name == stack[0]){
-                console.log("GETNESTEDVALUE found: " + stack[0] + JSONObj[entry].value);
-                return getNestedValue(JSONObj[entry].value, NameStack.substring(NameStack.indexof("-")+1));
+        for (const entry in JSONPass){
+            if (JSONPass[entry].name == stack[0]){
+                console.log("GETNESTEDVALUE found: " + stack[0] + JSONPass[entry].value);
+                return getNestedValue(JSONPass[entry].value, NameStack.substring(NameStack.indexof("-")+1));
             }
     }
     } else {
-        return getValueByStatName(JSONObj, NameStack)
+        return getValueByStatName(JSONPass, NameStack)
     }
 }
 
@@ -49,7 +49,7 @@ function parseSavJson(filename, jsonFile){
 
     //declare all stat vars
     var magnite, bismor, umanite, croppa, enor, jadiz, errorCube, phazyonite, barleybulb, maltStar, starchNut, yeastCone,
-        credits;
+        credits, blankOC;
 
     //get resource counts
     var resourceArray = getValueByStatName(JSONObj, "Resources")[0].value;
@@ -105,6 +105,26 @@ function parseSavJson(filename, jsonFile){
             case "67668aae828fdb48a9111e1b912dbfa4":
                 phazyonite = count;
                 console.log("phazyonite as " + phazyonite);
+                break;
+            case "22daa757ad7a8049891b17edcc2fe098":
+                barleybulb = count;
+                console.log("barleybulb as " + barleybulb);
+                break;
+            case "41ea550c1d46c54bbe2e9ca5a7accb06":
+                maltStar = count;
+                console.log("maltStar as " + maltStar);
+                break;
+            case "72312204e287bc41815540a0cf881280":
+                 = count;
+                console.log("starchNut as " + starchNut);
+                break;
+            case "078548b93232c04085f892e084a74100":
+                yeastCone = count;
+                console.log("yeastCone as " + yeastCone);
+                break;
+            case "a10cb2853871fb499ac854a1cde2202c":
+                blankOC = count;
+                console.log("blankOC as " + blankOC);
                 break;
             default:
                 console.log("Unknown resource: " + resID + ", " + count);
