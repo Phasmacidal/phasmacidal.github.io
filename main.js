@@ -21,7 +21,7 @@ function loadSavFile() {
 function getValueByStatName(JSONObj, statName){
     for (const entry in JSONObj){
         if (JSONObj[entry].name == statName){
-            console.log("GETVALUE found: " + statName + " " + JSONObj[entry].value);
+            //console.log("GETVALUE found: " + statName + " " + JSONObj[entry].value);
             return JSONObj[entry].value;
         }
     }
@@ -33,7 +33,7 @@ function getNestedValue(JSONPass, NameStack){
         const stack = NameStack.split("-");
         for (const entry in JSONPass){
             if (JSONPass[entry].name == stack[0]){
-                console.log("GETNESTEDVALUE found: " + stack[0] + JSONPass[entry].value);
+                //console.log("GETNESTEDVALUE found: " + stack[0] + JSONPass[entry].value);
                 return getNestedValue(JSONPass[entry].value, NameStack.substring(NameStack.indexOf("-")+1));
             }
     }
