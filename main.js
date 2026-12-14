@@ -34,7 +34,7 @@ function getNestedValue(JSONPass, NameStack){
         for (const entry in JSONPass){
             if (JSONPass[entry].name == stack[0]){
                 console.log("GETNESTEDVALUE found: " + stack[0] + JSONPass[entry].value);
-                return getNestedValue(JSONPass[entry].value, NameStack.substring(NameStack.indexof("-")+1));
+                return getNestedValue(JSONPass[entry].value, NameStack.substring(NameStack.indexOf("-")+1));
             }
     }
     } else {
