@@ -29,7 +29,7 @@ function getValueByStatName(JSONObj, statName){
 }
 
 function getNestedValue(JSONPass, NameStack){
-    if(NameStack.indexof("-") != -1){
+    if(NameStack.indexOf("-") != -1){
         const stack = NameStack.split("-");
         for (const entry in JSONPass){
             if (JSONPass[entry].name == stack[0]){
