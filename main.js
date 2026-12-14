@@ -47,14 +47,22 @@ function parseSavJson(filename, jsonFile){
     var JSONObj = JSON.parse(jsonFile);
     console.log(JSONObj);
 
-    //declare all stat vars
-    var magnite, bismor, umanite, croppa, enor, jadiz, errorCube, phazyonite, barleybulb, maltStar, starchNut, yeastCone,
-        credits, blankOC;
+    //STAT VAR DECLARES START
+    var magnite, bismor, umanite, croppa, enor, jadiz, 
+        errorCube, phazyonite, blankOC,
+        barleybulb, maltStar, starchNut, yeastCone,
+        credits; 
+
+    var seasonlvls = [0, 0, 0, 0, 0, 0, 0];
+    //pairs of claimed, total
+    var seasonTrees = [[0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]]
+    //pair of completed, total
+    var achievements = [0, 0]
+    //STAT VARS END
 
     //get resource counts
     var resourceArray = getValueByStatName(JSONObj, "Resources")[0].value;
 
-    
     //magnite aaded8766c227d408032afd18d63561e
     //bismor af0dc4fe8361bb48b32c92cc97e21de7
     //umanite 5f2bcf8347760a42a23b6edc07c0941d
@@ -76,55 +84,55 @@ function parseSavJson(filename, jsonFile){
         switch (resID){
             case "aaded8766c227d408032afd18d63561e":
                 magnite = count;
-                console.log("magnite as " + magnite);
+                //console.log("magnite as " + magnite);
                 break;
             case "af0dc4fe8361bb48b32c92cc97e21de7":
                 bismor = count;
-                console.log("bismor as " + bismor);
+                //console.log("bismor as " + bismor);
                 break;
             case "5f2bcf8347760a42a23b6edc07c0941d":
                 umanite = count;
-                console.log("umanite as " + umanite);
+                //console.log("umanite as " + umanite);
                 break;
             case "8aa7fb43293a0b49b8be42ffe068a44c":
                 croppa = count;
-                console.log("croppa as " + croppa);
+                //console.log("croppa as " + croppa);
                 break;
             case "488d05146f5f754ba3d4610d08c0603e":
                 enor = count;
-                console.log("enor as " + enor);
+                //console.log("enor as " + enor);
                 break;
             case "22bc4f7d07d13e43bfca81bd9c14b1af":
                 jadiz = count;
-                console.log("jadiz as " + jadiz);
+                //console.log("jadiz as " + jadiz);
                 break;
             case "5828652c9a5de845a9e2e1b8b463c516":
                 errorCube = count;
-                console.log("errorCube as " + errorCube);
+                //console.log("errorCube as " + errorCube);
                 break;
             case "67668aae828fdb48a9111e1b912dbfa4":
                 phazyonite = count;
-                console.log("phazyonite as " + phazyonite);
+                //console.log("phazyonite as " + phazyonite);
                 break;
             case "22daa757ad7a8049891b17edcc2fe098":
                 barleybulb = count;
-                console.log("barleybulb as " + barleybulb);
+                //console.log("barleybulb as " + barleybulb);
                 break;
             case "41ea550c1d46c54bbe2e9ca5a7accb06":
                 maltStar = count;
-                console.log("maltStar as " + maltStar);
+                //console.log("maltStar as " + maltStar);
                 break;
             case "72312204e287bc41815540a0cf881280":
                 starchNut = count;
-                console.log("starchNut as " + starchNut);
+                //console.log("starchNut as " + starchNut);
                 break;
             case "078548b93232c04085f892e084a74100":
                 yeastCone = count;
-                console.log("yeastCone as " + yeastCone);
+                //console.log("yeastCone as " + yeastCone);
                 break;
             case "a10cb2853871fb499ac854a1cde2202c":
                 blankOC = count;
-                console.log("blankOC as " + blankOC);
+                //console.log("blankOC as " + blankOC);
                 break;
             default:
                 console.log("Unknown resource: " + resID + ", " + count);
@@ -133,10 +141,52 @@ function parseSavJson(filename, jsonFile){
 
     //get credit count
     credits = compact.format(Number(getValueByStatName(JSONObj, "Credits")));
-    console.log("Got credits: " + credits);
+    //console.log("Got credits: " + credits);
 
     //get season levels
-    
-}
+    var seasonArray = getNestedValue(JSONObj, "SeasonSave-Seasons")
+    console.log("Got seasons: " + seasonArray);
+    for (const seasonEntry in seasonArray){
+      const seasonID = seasonArray[seasonEntry][0];
+      const seasonLvl = Math.floor(Number(getValueByStatName(seasonArray[seasonEntry][1], "XP"))/5000);
+
+      //Season IDS in order
+      //a47d407ec0e4364892ce2e03de7df0b3
+      //b860b55f1d1bb54d8ee2e41fda9f5838
+      //d8810f6c76d374419ae6a18ef5b3ba26
+      //0a3ae2198ca5b649b56e4e11d6762ac6
+      //82f3091744bbde4db1a0c6766c0716ef"
+      //96037450ec27d444882251f6d40125fe
+      //??
+      switch (seasonID){
+          case "a47d407ec0e4364892ce2e03de7df0b3":
+                seasonlvls[0] = seasonLvl;
+                break;
+          case "b860b55f1d1bb54d8ee2e41fda9f5838":
+                seasonlvls[1] = seasonLvl;
+                break;
+          case "d8810f6c76d374419ae6a18ef5b3ba26":
+                seasonlvls[2] = seasonLvl;
+                break;
+          case "0a3ae2198ca5b649b56e4e11d6762ac6":
+                seasonlvls[3] = seasonLvl;
+                break;
+          case "82f3091744bbde4db1a0c6766c0716ef":
+                seasonlvls[4] = seasonLvl;
+                break;
+          case "96037450ec27d444882251f6d40125fe":
+                seasonlvls[5] = seasonLvl;
+                break;
+          //case "":
+                //seasonlvls[6] = seasonLvl;
+                //break;
+          default:
+                console.log("Unknown season: " + seasonID + ", " + seasonLvl);
+      }
+    }
+
+  console.log("Got seasons levels as: " + seasonlvls);
+  
+}//end parse
 
 document.getElementById("savFileInput").addEventListener("change", loadSavFile);
