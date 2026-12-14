@@ -145,7 +145,7 @@ function parseSavJson(filename, jsonFile){
 
     //get season levels
     var seasonArray = getNestedValue(JSONObj, "SeasonSave-Seasons")
-    console.log("Got seasons: " + seasonArray);
+    //console.log("Got seasons: " + seasonArray);
     for (const seasonEntry in seasonArray){
       const seasonID = seasonArray[seasonEntry][0];
       const seasonLvl = Math.floor(Number(getValueByStatName(seasonArray[seasonEntry][1], "XP"))/5000);
@@ -185,7 +185,7 @@ function parseSavJson(filename, jsonFile){
       }
     }
 
-  console.log("Got seasons levels as: " + seasonlvls);
+  //console.log("Got seasons levels as: " + seasonlvls);
   
 }//end parse
 
