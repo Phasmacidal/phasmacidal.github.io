@@ -115,7 +115,7 @@ function parseSavJson(filename, jsonFile){
                 console.log("maltStar as " + maltStar);
                 break;
             case "72312204e287bc41815540a0cf881280":
-                 = count;
+                starchNut = count;
                 console.log("starchNut as " + starchNut);
                 break;
             case "078548b93232c04085f892e084a74100":
