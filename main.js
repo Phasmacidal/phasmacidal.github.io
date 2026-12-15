@@ -51,7 +51,7 @@ function parseSavJson(filename, jsonFile){
     var magnite, bismor, umanite, croppa, enor, jadiz, 
         errorCube, phazyonite, blankOC,
         barleybulb, maltStar, starchNut, yeastCone,
-        credits; 
+        credits;
 
     var seasonlvls = [0, 0, 0, 0, 0, 0, 0];
     //pairs of claimed, total
@@ -60,6 +60,7 @@ function parseSavJson(filename, jsonFile){
     var achievements = [0, 0];
     // lists of character stats, ordered as Driller, Gunner, Engi, Scout
     var classPromos = [0, 0, 0, 0];
+    var totalEnemiesKilled = 0;
     //STAT VARS END
 
     //get resource counts
@@ -190,7 +191,7 @@ function parseSavJson(filename, jsonFile){
   //console.log("Got seasons levels as: " + seasonlvls);
 
   //get class promos
-    var classArray = getValueByStatName(JSONObj, "CharacterSaves")
+    var classArray = getValueByStatName(JSONObj, "CharacterSaves");
     for (const classEntry in classArray){
       const classID = getValueByStatName(classArray[classEntry], "SavegameID");
       const classPromo = getValueByStatName(classArray[classEntry], "TimesRetired");
@@ -223,6 +224,13 @@ function parseSavJson(filename, jsonFile){
     }
 
   console.log("Got class promos as: " + classPromos);
+
+  //Get enemies killed
+  var enemyKillsArray = getValueByStatName(JSONObj, "EnemiesKilled");
+  for (const enemyEntry in enemyKillsArray){
+    totalEnemiesKilled += enemyKillsArray[enemyEntry][1];
+  }
+  console.log("Got total bug kills as: " + totalEnemiesKilled);
   
 }//end parse
 
