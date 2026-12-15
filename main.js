@@ -1,4 +1,4 @@
-import {convertJsonToSav, convertSavToJson} from "./src/converter/converter.js";
+import {convertJsonToSav, convertSavToJson} from "./converter/converter.js";
 
 //for number formatting
 const compact = new Intl.NumberFormat('en-US', {
