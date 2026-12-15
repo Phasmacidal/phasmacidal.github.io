@@ -158,8 +158,8 @@ function parseSavJson(filename, jsonFile){
       //b860b55f1d1bb54d8ee2e41fda9f5838
       //d8810f6c76d374419ae6a18ef5b3ba26
       //0a3ae2198ca5b649b56e4e11d6762ac6
-      //82f3091744bbde4db1a0c6766c0716ef"
-      //96037450ec27d444882251f6d40125fe
+      //82f3091744bbde4db1a0c6766c0716ef
+      //e1bf9763d4582e4fb4f6de7f40554632
       //??
       switch (seasonID){
           case "a47d407ec0e4364892ce2e03de7df0b3":
@@ -177,12 +177,12 @@ function parseSavJson(filename, jsonFile){
           case "82f3091744bbde4db1a0c6766c0716ef":
                 seasonlvls[4] = seasonLvl;
                 break;
-          case "96037450ec27d444882251f6d40125fe":
+          case "e1bf9763d4582e4fb4f6de7f40554632":
                 seasonlvls[5] = seasonLvl;
                 break;
-          //case "":
-                //seasonlvls[6] = seasonLvl;
-                //break;
+          case "ffbb9b9722b47b46b3e678cb06ebe1ec":
+                seasonlvls[6] = seasonLvl;
+                break;
           default:
                 console.log("Unknown season: " + seasonID + ", " + seasonLvl);
       }
@@ -223,14 +223,14 @@ function parseSavJson(filename, jsonFile){
       }
     }
 
-  console.log("Got class promos as: " + classPromos);
+  //console.log("Got class promos as: " + classPromos);
 
   //Get enemies killed
   var enemyKillsArray = getValueByStatName(JSONObj, "EnemiesKilled");
   for (const enemyEntry in enemyKillsArray){
     totalEnemiesKilled += enemyKillsArray[enemyEntry][1];
   }
-  console.log("Got total bug kills as: " + totalEnemiesKilled);
+  //console.log("Got total bug kills as: " + totalEnemiesKilled);
   
 }//end parse
 
