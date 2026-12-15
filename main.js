@@ -55,9 +55,11 @@ function parseSavJson(filename, jsonFile){
 
     var seasonlvls = [0, 0, 0, 0, 0, 0, 0];
     //pairs of claimed, total
-    var seasonTrees = [[0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]]
+    var seasonTrees = [[0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]];
     //pair of completed, total
-    var achievements = [0, 0]
+    var achievements = [0, 0];
+    // lists of character stats, ordered as Driller, Gunner, Engi, Scout
+    var classPromos = [0, 0, 0, 0];
     //STAT VARS END
 
     //get resource counts
@@ -186,6 +188,41 @@ function parseSavJson(filename, jsonFile){
     }
 
   //console.log("Got seasons levels as: " + seasonlvls);
+
+  //get class promos
+    var classArray = getValueByStatName(JSONObj, "CharacterSaves")
+    for (const classEntry in classArray){
+      const classID = getValueByStatName(classArray[classEntry], "SavegameID");
+      const classPromo = getValueByStatName(classArray[classEntry], "TimesRetired");
+
+      // Driller: 9edd56f1eebcc5488d5b5e5b80b62db4
+      // Gunner: ae56e180fec0c44d96fa29c28366b97b ??
+      // Engi: 85ef626c65f1024a8dfeb5d0f3909d2e ??
+      // Scout: 30d8ea17d8fbba4c95306de9655c2f8c
+      // Null: 6e68d5d66fe647458ecec5462768b128
+
+      switch (classID){
+          case "9edd56f1eebcc5488d5b5e5b80b62db4":
+                classPromos[0] = classPromo;
+                break;
+          case "ae56e180fec0c44d96fa29c28366b97b":
+                classPromos[1] = classPromo;
+                break;
+          case "85ef626c65f1024a8dfeb5d0f3909d2e":
+                classPromos[2] = classPromo;
+                break;
+          case "30d8ea17d8fbba4c95306de9655c2f8c":
+                classPromos[3] = classPromo;
+                break;
+          case "6e68d5d66fe647458ecec5462768b128":
+                //This is the class save template, do nothing
+                break;        
+          default:
+                console.log("Unknown class: " + classID + ", " + classPromo);
+      }
+    }
+
+  console.log("Got class promos as: " + classPromos);
   
 }//end parse
 
