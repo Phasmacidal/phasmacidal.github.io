@@ -153,8 +153,8 @@ function parseSavJson(filename, jsonFile){
       const seasonID = seasonArray[seasonEntry][0];
       const seasonLvl = Math.floor(Number(getValueByStatName(seasonArray[seasonEntry][1], "XP"))/5000);
       const seasonTreeArray = getValueByStatName(seasonArray[seasonEntry][1], "NodesBought");
-      const seasonNodeTotal = 0;
-      const seasonNodeClaimed = 0;
+      var seasonNodeTotal = 0;
+      var seasonNodeClaimed = 0;
       for (const nodeEntry in seasonTreeArray){
         if(seasonTreeArray[nodeEntry][1] == true){
             seasonNodeClaimed ++;
