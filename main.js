@@ -55,7 +55,7 @@ function parseSavJson(filename, jsonFile){
 
     var seasonlvls = [0, 0, 0, 0, 0, 0, 0];
     //pairs of claimed, total
-    var seasonTrees = [[0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]];
+    var seasonTrees = [[0, 80], [0, 91], [0, 91], [0, 90], [0, 90], [0, 88], [0, 84]];
     //pair of completed, total
     var achievements = [0, 0];
     // lists of character stats, ordered as Driller, Gunner, Engi, Scout
@@ -153,13 +153,11 @@ function parseSavJson(filename, jsonFile){
       const seasonID = seasonArray[seasonEntry][0];
       const seasonLvl = Math.floor(Number(getValueByStatName(seasonArray[seasonEntry][1], "XP"))/5000);
       const seasonTreeArray = getValueByStatName(seasonArray[seasonEntry][1], "NodesBought");
-      var seasonNodeTotal = 0;
       var seasonNodeClaimed = 0;
       for (const nodeEntry in seasonTreeArray){
         if(seasonTreeArray[nodeEntry][1] == true){
             seasonNodeClaimed ++;
         }
-        seasonNodeTotal++;
       }
 
       //Season IDS in order
@@ -173,31 +171,31 @@ function parseSavJson(filename, jsonFile){
       switch (seasonID){
           case "a47d407ec0e4364892ce2e03de7df0b3":
                 seasonlvls[0] = seasonLvl;
-                seasonTrees[0] = [seasonNodeClaimed, seasonNodeTotal];
+                seasonTrees[0][0] = seasonNodeClaimed;
                 break;
           case "b860b55f1d1bb54d8ee2e41fda9f5838":
                 seasonlvls[1] = seasonLvl;
-                seasonTrees[1] = [seasonNodeClaimed, seasonNodeTotal];
+                seasonTrees[1][0] = seasonNodeClaimed;
                 break;
           case "d8810f6c76d374419ae6a18ef5b3ba26":
                 seasonlvls[2] = seasonLvl;
-                seasonTrees[2] = [seasonNodeClaimed, seasonNodeTotal];
+                seasonTrees[2][0] = seasonNodeClaimed;
                 break;
           case "0a3ae2198ca5b649b56e4e11d6762ac6":
                 seasonlvls[3] = seasonLvl;
-                seasonTrees[3] = [seasonNodeClaimed, seasonNodeTotal];
+                seasonTrees[3][0] = seasonNodeClaimed;
                 break;
           case "82f3091744bbde4db1a0c6766c0716ef":
                 seasonlvls[4] = seasonLvl;
-                seasonTrees[4] = [seasonNodeClaimed, seasonNodeTotal];
+                seasonTrees[4][0] = seasonNodeClaimed;
                 break;
           case "e1bf9763d4582e4fb4f6de7f40554632":
                 seasonlvls[5] = seasonLvl;
-                seasonTrees[5] = [seasonNodeClaimed, seasonNodeTotal];
+                seasonTrees[5][0] = seasonNodeClaimed;
                 break;
           case "ffbb9b9722b47b46b3e678cb06ebe1ec":
                 seasonlvls[6] = seasonLvl;
-                seasonTrees[6] = [seasonNodeClaimed, seasonNodeTotal];
+                seasonTrees[6][0] = seasonNodeClaimed;
                 break;
           default:
                 console.log("Unknown season: " + seasonID + ", " + seasonLvl + ", " + seasonNodeClaimed);
