@@ -891,6 +891,8 @@ function parseSavJson(filename, jsonFile){
   for (const achListEntry in achList){
     if (achList[achListEntry].stat == -1){
       console.log("Didn't get data for: " + achList[achListEntry].name);
+    } else {
+      console.log("Got data for: " + achList[achListEntry].name + ", " + achList[achListEntry].stat);
     }
   }
 
