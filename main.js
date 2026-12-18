@@ -890,7 +890,7 @@ function parseSavJson(filename, jsonFile){
   console.log("Got achievement progress as: " + achievementsCompleted + "/69");
   for (const achListEntry in achList){
     if (achList[achListEntry].stat == -1){
-      console.log("Didn't get data for: " + achList[achListEntry]);
+      console.log("Didn't get data for: " + achList[achListEntry].name);
     }
   }
 
