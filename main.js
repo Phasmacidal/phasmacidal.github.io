@@ -943,7 +943,7 @@ function parseSavJson(filename, jsonFile){
 
     //this is inefficient af, who cares
     for (const achListEntry in achList){
-      if (achList[achListEntry].guid == achID || achList[achListEntry].altGuid == achID ||){
+      if (achList[achListEntry].guid == achID || achList[achListEntry].altGuid == achID ){
         achList[achListEntry].stat = achStat;
         if(achStat >= achList[achListEntry].threshold){
           achievementsCompleted++;
