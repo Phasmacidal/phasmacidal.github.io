@@ -22,420 +22,489 @@ var achievementsCompleted = 0;
 //if any of these are wrong, I'm gonna melee a bulk det irl
 var achList = [
     {
-        "guid": "a2783772ea24b041be354096418318ea",
-        "name": "Drill-by Shooting",
-        "threshold": 15,
-        "stat": -1
+        guid: "9c14fd95ce14f94f936ed566840b9f29",
+        altGuid: "a2783772ea24b041be354096418318ea",
+        name: "Drill-by Shooting",
+        threshold: 15,
+        stat: -1
     },
     {
-        "guid": "f6a3356bf8658f4994a8b9dfef41d2ec",
-        "name": "Total Makeover",
-        "threshold": 1,
-        "stat": -1
+        guid: "70c4f5ff65655d42a1b8f28efd907219",
+        altGuid: "f6a3356bf8658f4994a8b9dfef41d2ec",
+        name: "Total Makeover",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "ca86613ae25c9e4da35e7ba6d27e9b61",
-        "name": "Movin On Up",
-        "threshold": 1,
-        "stat": -1
+        guid: "b421a958d865484fa59fa3377866029b",
+        altGuid: "ca86613ae25c9e4da35e7ba6d27e9b61",
+        name: "Movin' On Up",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "bb37dc965570fa44b60b48752fa2a142",
-        "name": "Corporate Climber",
-        "threshold": 2,
-        "stat": -1
+        guid: "87b710c023c80a4daa9b2ede09ba6029",
+        altGuid: "bb37dc965570fa44b60b48752fa2a142",
+        name: "Corporate Climber",
+        threshold: 2,
+        stat: -1
     },
     {
-        "guid": "d09c1103fea7fb4b9a32e23f228976c5",
-        "name": "Hat Trick",
-        "threshold": 3,
-        "stat": -1
+        guid: "7269259dce51514c83b31a44f0575c80",
+        altGuid: "d09c1103fea7fb4b9a32e23f228976c5",
+        name: "Hat Trick",
+        threshold: 3,
+        stat: -1
     },
     {
-        "guid": "5d02236c0025ba43ac8868facc0d98fc",
-        "name": "Full Team Ahead",
-        "threshold": 4,
-        "stat": -1
+        guid: "97930cc035ca144b9a95d1546d6b9862",
+        altGuid: "5d02236c0025ba43ac8868facc0d98fc",
+        name: "Full Team Ahead",
+        threshold: 4,
+        stat: -1
     },
     {
-        "guid": "ea74e459c28bda43a69efb67af8de6d9",
-        "name": "Performance Matters",
-        "threshold": 10,
-        "stat": -1
+        guid: "a3ec0a736e9e8b4f9610a236f4e99cad",
+        altGuid: "ea74e459c28bda43a69efb67af8de6d9",
+        name: "Performance Matters",
+        threshold: 10,
+        stat: -1
     },
     {
-        "guid": "a1324733a54b7145af0db61f1fd188ab",
-        "name": "Management Approves",
-        "threshold": 25,
-        "stat": -1
+        guid: "fe734c41162f754abf0d1ab02b226813",
+        altGuid: "a1324733a54b7145af0db61f1fd188ab",
+        name: "Management Approves",
+        threshold: 25,
+        stat: -1
     },
     {
-        "guid": "a69586371d3e824a92fd6706fd478605",
-        "name": "Feelin' Perky",
-        "threshold": 10,
-        "stat": -1
+        guid: "3a9d7f191b7afa4b8cd2b8c2248f37e5",
+        altGuid: "a69586371d3e824a92fd6706fd478605",
+        name: "Feelin' Perky",
+        threshold: 10,
+        stat: -1
     },
     {
-        "guid": "8b71131f0f31c944b7ea38604eba0aaa",
-        "name": "Barrel Rider",
-        "threshold": 3,
-        "stat": -1
+        guid: "3bda1bfedff6ea48b29ad0c7e29d58e7",
+        altGuid: "8b71131f0f31c944b7ea38604eba0aaa",
+        name: "Barrel Rider",
+        threshold: 3,
+        stat: -1
     },
     {
-        "guid": "53b4c7d69299d047a9f4262022dc80eb",
-        "name": "Exploring My Options",
-        "threshold": 1,
-        "stat": -1
+        guid: "c47e8be70a35bd4dbe878416d2bae55a",
+        altGuid: "53b4c7d69299d047a9f4262022dc80eb",
+        name: "Exploring My Options",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "2388651b00f36445ad6dfe13bae2bfba",
-        "name": "State Of The Art",
-        "threshold": 1,
-        "stat": -1
+        guid: "0f41e0cc9668b44bb90f7d4262ca1d1f",
+        altGuid: "2388651b00f36445ad6dfe13bae2bfba",
+        name: "State Of The Art",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "d26f4f10b0076a409299cdfd2a22d861",
-        "name": "Advanced Robotics",
-        "threshold": 1,
-        "stat": -1
+        guid: "595928f1eeaa5c478d84e9bb756657ec",
+        altGuid: "d26f4f10b0076a409299cdfd2a22d861",
+        name: "Advanced Robotics",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "c63bf80204a76e44bb98bee4b5a8f506",
-        "name": "Big Spender",
-        "threshold": 25,
-        "stat": -1
+        guid: "b7e9fb51ac36bb4f860b2d3bdd9943b8",
+        altGuid: "c63bf80204a76e44bb98bee4b5a8f506",
+        name: "Big Spender",
+        threshold: 25,
+        stat: -1
     },
     {
-        "guid": "0fe7a916e72954448c4603366d44ef0a",
-        "name": "Self Control",
-        "threshold": 10,
-        "stat": -1
+        guid: "3137f3d5389b1a4a9db503718b28d858",
+        altGuid: "0fe7a916e72954448c4603366d44ef0a",
+        name: "Self Control",
+        threshold: 10,
+        stat: -1
     },
     {
-        "guid": "533553af0a70c5469ca1edc521e1a48c",
-        "name": "Hit em Where It Hurts",
-        "threshold": 1000,
-        "stat": -1
+        guid: "c6590f4258e6564f8ea72f998d0f2003",
+        altGuid: "533553af0a70c5469ca1edc521e1a48c",
+        name: "Hit 'em Where It Hurts",
+        threshold: 1000,
+        stat: -1
     },
     {
-        "guid": "1ff7824a882c424eadf637b70d97ce19",
-        "name": "I Like It Down Here",
-        "threshold": 3600,
-        "stat": -1
+        guid: "ff3e8435c9ac5e40ae58aef09e0b4a0a",
+        altGuid: "1ff7824a882c424eadf637b70d97ce19",
+        name: "I Like It Down Here",
+        threshold: 3600,
+        stat: -1
     },
     {
-        "guid": "f79f1477c263be4fbf3617d438b9a8cd",
-        "name": "Legendary Miner",
-        "threshold": 500,
-        "stat": -1
+        guid: "de6d8a976e960c40a16a324fbf9a2505",
+        altGuid: "f79f1477c263be4fbf3617d438b9a8cd",
+        name: "Legendary Miner",
+        threshold: 500,
+        stat: -1
     },
     {
-        "guid": "40510143a0594343b6a8089d029143f1",
-        "name": "Miner",
-        "threshold": 1,
-        "stat": -1
+        guid: "7284a85f7333e24bb3c393a697a7b3ad",
+        altGuid: "40510143a0594343b6a8089d029143f1",
+        name: "Miner",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "a6b2002ba57afa43a043fa04e1865e72",
-        "name": "Expert Miner",
-        "threshold": 100,
-        "stat": -1
+        guid: "7bdbaa485f93584bbd80366754818ff9",
+        altGuid: "a6b2002ba57afa43a043fa04e1865e72",
+        name: "Expert Miner",
+        threshold: 100,
+        stat: -1
     },
     {
-        "guid": "820cc277e86f2340a7cdb1cdcc105a2c",
-        "name": "Its My Party",
-        "threshold": 50,
-        "stat": -1
+        guid: "3d9d9ffecb6bc245bc4c99f5c22cd6c4",
+        altGuid: "820cc277e86f2340a7cdb1cdcc105a2c",
+        name: "It's My Party",
+        threshold: 50,
+        stat: -1
     },
     {
-        "guid": "e31db9dad6d2434c96e07e720edf8487",
-        "name": "Hi Ho Silver Away",
-        "threshold": 30,
-        "stat": -1
+        guid: "ac6b814f73c7bb4b9f79c011e0a0b5f7",
+        altGuid: "e31db9dad6d2434c96e07e720edf8487",
+        name: "Hi Ho, Silver - Away!",
+        threshold: 30,
+        stat: -1
     },
     {
-        "guid": "c3ca8cf3b8041f46a4d7d9c16f70cff7",
-        "name": "Mutated Scavenger",
-        "threshold": 20,
-        "stat": -1
+        guid: "e4bb310bd292334f84a2f7d184e193fe",
+        altGuid: "c3ca8cf3b8041f46a4d7d9c16f70cff7",
+        name: "Mutated Scavenger",
+        threshold: 20,
+        stat: -1
     },
     {
-        "guid": "590e204ac182824a81b46c3c661bbaf8",
-        "name": "Stepping It Up",
-        "threshold": 1,
-        "stat": -1
+        guid: "eb3abf873d9eb540b48e10816fe619c9",
+        altGuid: "590e204ac182824a81b46c3c661bbaf8",
+        name: "Stepping It Up",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "ed03b1978d0bf44db2237bce0bd0d7c3",
-        "name": "Consistent Performance",
-        "threshold": 3,
-        "stat": -1
+        guid: "f8c93f3b603277439aa2e55cb229073d",
+        altGuid: "ed03b1978d0bf44db2237bce0bd0d7c3",
+        name: "Consistent Performance",
+        threshold: 3,
+        stat: -1
     },
     {
-        "guid": "e70f405cc1b620418bf2100542b8f328",
-        "name": "Mustacho",
-        "threshold": 5,
-        "stat": -1
+        guid: "b69030a1803a9a40a3524360b432d292",
+        altGuid: "e70f405cc1b620418bf2100542b8f328",
+        name: "Mustacho",
+        threshold: 5,
+        stat: -1
     },
     {
-        "guid": "6899ffbf886c934387fc6ee6744fa244",
-        "name": "See You Later Detonator",
-        "threshold": 20,
-        "stat": -1
+        guid: "7d2d460b92fa1b4a8a5df37dfca3d98d",
+        altGuid: "6899ffbf886c934387fc6ee6744fa244",
+        name: "See You Later, Detonator!",
+        threshold: 20,
+        stat: -1
     },
     {
-        "guid": "e9f5908b27b29c41938ec73c290cc56d",
-        "name": "Now We Have A BETC",
-        "threshold": 1,
-        "stat": -1
+        guid: "843520149f0c9b4fb6a4c2e19294394a",
+        altGuid: "e9f5908b27b29c41938ec73c290cc56d",
+        name: "Now We Have A BET-C",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "1e96a9730683ca4cb09940faf21e49c4",
-        "name": "Approved Greenbeard",
-        "threshold": 1,
-        "stat": -1
+        guid: "ccaf853548966349b93856a700e7b466",
+        altGuid: "1e96a9730683ca4cb09940faf21e49c4",
+        name: "Approved Greenbeard",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "a888e206fb7eb64eb6deadbda98d2155",
-        "name": "Good Shepherd",
-        "threshold": 25,
-        "stat": -1
+        guid: "2b69d540855ef145985bde38a92be7c6",
+        altGuid: "a888e206fb7eb64eb6deadbda98d2155",
+        name: "Good Shepherd",
+        threshold: 25,
+        stat: -1
     },
     {
-        "guid": "ac399dfb9e12d34dbc4e41d8bdf98897",
-        "name": "Big Game Hunter",
-        "threshold": 40,
-        "stat": -1
+        guid: "a923d5b1279b014b86f5a66eb3b1a736",
+        altGuid: "ac399dfb9e12d34dbc4e41d8bdf98897",
+        name: "Big Game Hunter",
+        threshold: 40,
+        stat: -1
     },
     {
-        "guid": "77310fbd62ee9441b0336b283a8f8e0b",
-        "name": "Prospector",
-        "threshold": 20,
-        "stat": -1
+        guid: "7dc00639d32f574b9aa4873c7d890a17",
+        altGuid: "77310fbd62ee9441b0336b283a8f8e0b",
+        name: "Prospector",
+        threshold: 20,
+        stat: -1
     },
     {
-        "guid": "65648fa7aef5164f95dbd8fa12304fd7",
-        "name": "Jeweler",
-        "threshold": 10,
-        "stat": -1
+        guid: "9b9662318408684e84145cfabb78f119",
+        altGuid: "65648fa7aef5164f95dbd8fa12304fd7",
+        name: "Jeweler",
+        threshold: 10,
+        stat: -1
     },
     {
-        "guid": "94c44170708d6844bc561b8f8564ccaa",
-        "name": "Mini Fixer",
-        "threshold": 50,
-        "stat": -1
+        guid: "c1c72594656bf14f98bb3731439af9fb",
+        altGuid: "94c44170708d6844bc561b8f8564ccaa",
+        name: "Mini Fixer",
+        threshold: 50,
+        stat: -1
     },
     {
-        "guid": "415ac8e8cacee549b7b20a7490de988e",
-        "name": "Thick Skinned",
-        "threshold": 1,
-        "stat": -1
+        guid: "9e1603d08e6e19409af98f70be3086c2",
+        altGuid: "415ac8e8cacee549b7b20a7490de988e",
+        name: "Thick-Skinned",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "eb71c9219004ac4984b7f24c65b7b913",
-        "name": "Employee Of The Month",
-        "threshold": 4,
-        "stat": -1
+        guid: "81e111ac3e7f624d962200cb24964da4",
+        altGuid: "eb71c9219004ac4984b7f24c65b7b913",
+        name: "Employee Of The Month",
+        threshold: 4,
+        stat: -1
     },
     {
-        "guid": "28b00a0947e6704d865081a553674304",
-        "name": "Happy Feet",
-        "threshold": 3600,
-        "stat": -1
+        guid: "a2d9e703d8c51f4ca229802e1d065415",
+        altGuid: "28b00a0947e6704d865081a553674304",
+        name: "Happy Feet",
+        threshold: 3600,
+        stat: -1
     },
     {
-        "guid": "25a208f6aa22ad4fa21d019229c0ed55",
-        "name": "Disc Jockey",
-        "threshold": 25,
-        "stat": -1
+        guid: "b55165d119a8414482405478d6a6fd04",
+        altGuid: "25a208f6aa22ad4fa21d019229c0ed55",
+        name: "Disc Jockey",
+        threshold: 25,
+        stat: -1
     },
     {
-        "guid": "f6306ae726b69f4fb47b2608627e22bc",
-        "name": "Barrel Kicker",
-        "threshold": 10,
-        "stat": -1
+        guid: "1119fda06127474eaf6baa5479cfe85a",
+        altGuid: "f6306ae726b69f4fb47b2608627e22bc",
+        name: "Barrel Kicker",
+        threshold: 10,
+        stat: -1
     },
     {
-        "guid": "79ee0cec15644645a4e671a052c7f954",
-        "name": "Farmer",
-        "threshold": 30,
-        "stat": -1
+        guid: "129e8dd789ede74a93a359f15e3eb4d5",
+        altGuid: "79ee0cec15644645a4e671a052c7f954",
+        name: "Farmer",
+        threshold: 30,
+        stat: -1
     },
     {
-        "guid": "2393ffc4385cd44a9a48a32366d96756",
-        "name": "If Only I Got Paid For This",
-        "threshold": 3000,
-        "stat": -1
+        guid: "5ed2ad31e4daaa4b885f318cdf4661cc",
+        altGuid: "2393ffc4385cd44a9a48a32366d96756",
+        name: "If Only I Got Paid For This...",
+        threshold: 3000,
+        stat: -1
     },
     {
-        "guid": "839268bc20bff145a6ae8ef097e8d916",
-        "name": "Bring Your A Game",
-        "threshold": 1,
-        "stat": -1
+        guid: "69a3f8dcdd5492449dcacebfe8e0717d",
+        altGuid: "839268bc20bff145a6ae8ef097e8d916",
+        name: "Bring Your A-Game",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "e7b9b91801c6374abe337dd9bc870ab3",
-        "name": "Darwin Award",
-        "threshold": 1,
-        "stat": -1
+        guid: "434ff6e2d148cb41a6455701407a2cad",
+        altGuid: "e7b9b91801c6374abe337dd9bc870ab3",
+        name: "Darwin Award",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "305a18283eb4264a90f98dd07c47cf5c",
-        "name": "What Are These Things?",
-        "threshold": 5,
-        "stat": -1
+        guid: "06a441eafc7a8c4aa77f24cd1e37cd17",
+        altGuid: "305a18283eb4264a90f98dd07c47cf5c",
+        name: "What Are These Things?",
+        threshold: 5,
+        stat: -1
     },
     {
-        "guid": "29046d060563e14d86f708de0c7c8aec",
-        "name": "Rock Solid",
-        "threshold": 5,
-        "stat": -1
+        guid: "e70c12ec1619a54aa440f71c39082b20",
+        altGuid: "29046d060563e14d86f708de0c7c8aec",
+        name: "Rock Solid",
+        threshold: 5,
+        stat: -1
     },
     {
-        "guid": "8cb8e41aad9ed046a37a435992cd1692",
-        "name": "Going Deeper",
-        "threshold": 1,
-        "stat": -1
+        guid: "1c1d43ac801a5f4cae9aec5ec36109c2",
+        altGuid: "8cb8e41aad9ed046a37a435992cd1692",
+        name: "Going Deeper",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "4c4d42c88955e14dbec2b7c831609707",
-        "name": "Veteran Diver",
-        "threshold": 5,
-        "stat": -1
+        guid: "41ea90571c0e95478e75ee5a29aa2bb4",
+        altGuid: "4c4d42c88955e14dbec2b7c831609707",
+        name: "Veteran Diver",
+        threshold: 5,
+        stat: -1
     },
     {
-        "guid": "d42843cd2aa93e479b7d24f4825ee4a8",
-        "name": "Silver Tier Employee",
-        "threshold": 1,
-        "stat": -1
+        guid: "9d1493651cef434aa197cbeea0c29d65",
+        altGuid: "d42843cd2aa93e479b7d24f4825ee4a8",
+        name: "Silver-Tier Employee",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "c56038580c65a241af4ecb964aaf7b31",
-        "name": "Pro Team",
-        "threshold": 4,
-        "stat": -1
+        guid: "4dabc1bacae791429e29b1b245730af5",
+        altGuid: "c56038580c65a241af4ecb964aaf7b31",
+        name: "Pro-Team",
+        threshold: 4,
+        stat: -1
     },
     {
-        "guid": "8d5e2d9224cd214797386385c7a67c46",
-        "name": "The A Team",
-        "threshold": 1,
-        "stat": -1
+        guid: "f4c39cf4a968ec48b4ca1ff1ee929b32",
+        altGuid: "8d5e2d9224cd214797386385c7a67c46",
+        name: "The A-Team",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "6b5f113c97d12241a6742177db580f61",
-        "name": "Time Well Spent",
-        "threshold": 1,
-        "stat": -1
+        guid: "b8c43d17a855a249ab3bf50de3afee62",
+        altGuid: "6b5f113c97d12241a6742177db580f61",
+        name: "Time Well Spent",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "321437b370bfb9479fdc3878d5d8401a",
-        "name": "Going Lethal",
-        "threshold": 1,
-        "stat": -1
+        guid: "7644986eb0540347957c51cb5d7b1128",
+        altGuid: "321437b370bfb9479fdc3878d5d8401a",
+        name: "Going Lethal",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "bc0b6119de3e5c49a54045d050f5a3c7",
-        "name": "Foreign Objects in the Launch Bay",
-        "threshold": 1,
-        "stat": -1
+        guid: "25c1974ae2518e4ba2aced40dfec3bb6",
+        altGuid: "bc0b6119de3e5c49a54045d050f5a3c7",
+        name: "Foreign Objects in the Launch Bay",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "32fd4ed01ce8e7489455790680eab3f7",
-        "name": "That's Not How You Play This Game",
-        "threshold": 1,
-        "stat": -1
+        guid: "9e02eeb2e4c49c48ae3854c749b18943",
+        altGuid: "32fd4ed01ce8e7489455790680eab3f7",
+        name: "That's Not How You Play This Game",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "e319ee3c5f8c29489c827badce902504",
-        "name": "Elite Diver",
-        "threshold": 1,
-        "stat": -1
+        guid: "8062669518b2e847ad711cc538aa4566",
+        altGuid: "e319ee3c5f8c29489c827badce902504",
+        name: "Elite Diver",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "ca462ac4436a3342a6bc654a896a99ca",
-        "name": "Deep For Speed",
-        "threshold": 1,
-        "stat": -1
+        guid: "3d8f03dcda3dff4e9a80d903f24205a4",
+        altGuid: "ca462ac4436a3342a6bc654a896a99ca",
+        name: "Deep For Speed",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "58197bd38d5f3d4b8b85b32a1877006a",
-        "name": "Karl Would Be Proud",
-        "threshold": 1,
-        "stat": -1
+        guid: "52e01201422d604b9b7de74a372f8d05",
+        altGuid: "58197bd38d5f3d4b8b85b32a1877006a",
+        name: "Karl Would Be Proud",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "cdc8ea7780efa94a96ea595adc7a2c68",
-        "name": "Gold-Tier Employee",
-        "threshold": 1,
-        "stat": -1
+        guid: "e3e3c7651fc9bd40bf495e6af4bbef43",
+        altGuid: "cdc8ea7780efa94a96ea595adc7a2c68",
+        name: "Gold-Tier Employee",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "737cdbea54f3ae4db141e979c70c18fa",
-        "name": "Legendary-Team",
-        "threshold": 4,
-        "stat": -1
+        guid: "5b7e56c8bd0eb64ab36601f8fc2d59c4",
+        altGuid: "737cdbea54f3ae4db141e979c70c18fa",
+        name: "Legendary-Team",
+        threshold: 4,
+        stat: -1
     },
     {
-        "guid": "0000dc1469864f47bb0c6019a13c363a",
-        "name": "Bosco, You're The Best",
-        "threshold": 100,
-        "stat": -1
+        guid: "df3d85911d1fba4285d10158256b7ff7",
+        altGuid: "0000dc1469864f47bb0c6019a13c363a",
+        name: "Bosco, You're The Best",
+        threshold: 100,
+        stat: -1
     },
     {
-        "guid": "5a4f00f2d02e3f439dc2cfc8af3096d8",
-        "name": "Lone Wolf",
-        "threshold": 10,
-        "stat": -1
+        guid: "31779879a3957846a992c72fbee8c789",
+        altGuid: "5a4f00f2d02e3f439dc2cfc8af3096d8",
+        name: "Lone Wolf",
+        threshold: 10,
+        stat: -1
     },
     {
-        "guid": "e98bbdecbc31044cbe28030b082645b8",
-        "name": "Car Pool",
-        "threshold": 5,
-        "stat": -1
+        guid: "7a92c0af10fee842931dbd8b50f15343",
+        altGuid: "e98bbdecbc31044cbe28030b082645b8",
+        name: "Car Pool",
+        threshold: 5,
+        stat: -1
     },
     {
-        "guid": "a73db495602b4849aae0b45e7bb18271",
-        "name": "Party Time!",
-        "threshold": 4,
-        "stat": -1
+        guid: "5ad17b6aa94e5746a2d82bda1f4bd0e1",
+        altGuid: "a73db495602b4849aae0b45e7bb18271",
+        name: "Party Time!",
+        threshold: 4,
+        stat: -1
     },
     {
-        "guid": "6f8f7008bfbec4468789a47f55e83801",
-        "name": "Pest Control",
-        "threshold": 1,
-        "stat": -1
+        guid: "f106d206129e244ea416f77485383df6",
+        altGuid: "6f8f7008bfbec4468789a47f55e83801",
+        name: "Pest Control",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "62fc668d4f006a43906c9be16a45a741",
-        "name": "Just Another Bug Hunt",
-        "threshold": 1,
-        "stat": -1
+        guid: "4530503b942b59428bc8dd66177e35c9",
+        altGuid: "62fc668d4f006a43906c9be16a45a741",
+        name: "Just Another Bug Hunt",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "560e467542b482419f24594b2e34fd03",
-        "name": "Designated Decoy",
-        "threshold": 1,
-        "stat": -1
+        guid: "414c775b59ff4e43a886ae3f1e06c249",
+        altGuid: "560e467542b482419f24594b2e34fd03",
+        name: "Designated Decoy",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "af0c92872d775e4f893f5b42b9280273",
-        "name": "Without A Paddle",
-        "threshold": 1,
-        "stat": -1
+        guid: "b3605953df93fa4cb834b8624269f29f",
+        altGuid: "af0c92872d775e4f893f5b42b9280273",
+        name: "Without A Paddle",
+        threshold: 1,
+        stat: -1
     },
     {
-        "guid": "4a3269972962c047b378e1cba4bfe031",
-        "name": "Like A Well-Oiled Machine",
-        "threshold": 1,
-        "stat": -1
+        guid: "2a3e9eb5eaa1f049ad168bb79dcb2643",
+        altGuid: "4a3269972962c047b378e1cba4bfe031",
+        name: "Like A Well-Oiled Machine",
+        threshold: 1,
+        stat: -1
     },
-    {            
-        "guid": "8a30e56f5d784e30a84b2e46b25e8ccb",
-        "name": "Roller Coaster",
-        "threshold": 120,
-        "stat": -1
+    {
+        guid: "f9c9e31bba17b34195c16558afcb8ec7",
+        altGuid: "6fe5308a785d304ea84b2e46b25e8ccb",
+        name: "Roller Coaster",
+        threshold: 120,
+        stat: -1
     }
-  ];
+];
 
 //custom awards each has level 0-3 or 0/1, name, desc
 var awards = {
@@ -874,7 +943,7 @@ function parseSavJson(filename, jsonFile){
 
     //this is inefficient af, who cares
     for (const achListEntry in achList){
-      if (achList[achListEntry].guid == achID){
+      if (achList[achListEntry].guid == achID || achList[achListEntry].altGuid == achID ||){
         achList[achListEntry].stat = achStat;
         if(achStat >= achList[achListEntry].threshold){
           achievementsCompleted++;
