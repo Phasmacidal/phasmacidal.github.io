@@ -429,8 +429,8 @@ var achList = [
         "threshold": 1,
         "stat": 0
     },
-    {
-        "guid": "6fe5308a785d304ea84b2e46b25e8ccb",
+    {            
+        "guid": "8a30e56f5d784e30a84b2e46b25e8ccb",
         "name": "Roller Coaster",
         "threshold": 120,
         "stat": 0
