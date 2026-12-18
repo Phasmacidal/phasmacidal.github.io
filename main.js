@@ -883,7 +883,7 @@ function parseSavJson(filename, jsonFile){
         break;
       }
     }
-    if (!achFlag){
+    if (!achFlag && (achStat != 1)){
       console.log("Unknown achievement: " + achID + ", " + achStat);
     }
   }
