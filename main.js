@@ -892,7 +892,7 @@ function parseSavJson(filename, jsonFile){
     if (achList[achListEntry].stat == -1){
       console.log("Didn't get data for: " + achList[achListEntry].name);
     } else {
-      console.log("Got data for: " + achList[achListEntry].name + ", " + achList[achListEntry].stat);
+      console.log("Got data for: " + achList[achListEntry].name + ", " + achList[achListEntry].stat + "/" + achList[achListEntry].threshold);
     }
   }
 
