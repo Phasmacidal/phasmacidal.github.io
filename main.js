@@ -436,6 +436,768 @@ var achList = [
         stat: -1
     }
 ];
+var statList = [
+  {
+    "guid": "00b4ce05ae3fb64faad54777f20fc3ba",
+    "name": "Weekly Promotion Assignments",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "fb6def697d7dc446945be089ff5757b0",
+    "name": "Facility Unlock Assignment",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "a5d5468d10057f4e89dc740e6a29e1f1",
+    "name": "Weapon License Assignments",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "25b829f99213ee4a9869ec16569d241f",
+    "name": "Total Credits Tipped",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "3796ad72af4695419f71d5a88c485a64",
+    "name": "Bone Fragments (S06)",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "f165765dd92a2341a956b7ab7e342570",
+    "name": "Azure Weald",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "c8d72ca0bd467d4f92bee1cb8f09975f",
+    "name": "Crystalline Caverns",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "527833fc053c9e47a20c71c739279263",
+    "name": "Deep Dives Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "ac1fc6081fe17d4daaeffc8c64aad9c8",
+    "name": "Best Deep Dive Time",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "007683095fcff84595d6475228d78133",
+    "name": "Deep Scans",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "c4897a0f90059c41a5e1b778fcf859af",
+    "name": "Driller",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "39f41f8b87eed544b757ad3084db4a56",
+    "name": "Egg Hunts",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "ff10aa15b8bb8f49983b634c1dfe2cc7",
+    "name": "Eliminations",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "05fae951892e934f8ca22582e4874338",
+    "name": "Elite Deep Dives Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "f7203594bca8654b8749b62a5d683aa2",
+    "name": "Best Elite Deep Dive Time",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "d6e1ba9c5d23fa4ab36466778f13da71",
+    "name": "Engineer",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "d786609e70dcf747ad2bbfe093708618",
+    "name": "Escort Duties",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "4439a4587274144d8ea7871d78bf413f",
+    "name": "Industrial Sabotage",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "67b04c64c431c44297b3a24820163e54",
+    "name": "Fungus Bogs",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "22249055a35db74eb1fe1f32a5047593",
+    "name": "Gunner",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "b0ab4b4701a5594da74b7a19419604cb",
+    "name": "Hazard 3+",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "cb53ca795698c64d8e0e017737a2fe88",
+    "name": "Hazard 5",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "a128c89baecd5b4ca55e591ea1657604",
+    "name": "Heavy Extractions",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "06ae65fe33c85146a8c0d80304e51e3a",
+    "name": "Hollow Bough",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "baaceec8b58dfd48846bd67c16d56b90",
+    "name": "Glacial Strata",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "f782a6a2aeffae418731fe13541fd8cf",
+    "name": "Dense Biozone",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "86fd5f6246223f4e8abe7bb6554d049e",
+    "name": "Magma Core",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "a8b3d4e6f87eb549bbdfd70959dc18d4",
+    "name": "Mining Expeditions",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "4d9fe46706252a42ab5ced528f37b437",
+    "name": "Ossuary Depths",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "fd41463ad3932f4ba378132078b3890f",
+    "name": "Point Extractions",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "b787a9dfd242934786b39534939d3e17",
+    "name": "Radioactive Exclusion Zone",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "b8a82208f7d6ca45a97ca5c44023e640",
+    "name": "On-Site Refining",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "cadd2557633002469cce14ba34dcda05",
+    "name": "Salt Pits",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "c282e05dcd38e5468ac2ba9a8c35de5e",
+    "name": "Salvage Operations",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "66f2d5273af4cb41bf9bf65907671d9a",
+    "name": "Sandblasted Corridors",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "e3e825fc837f354889075523949c2e1a",
+    "name": "Scout",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "3c419ab137e6724b9d1756eb82ec84c9",
+    "name": "Season Challenges Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "ae890e3a5304604da04cc52959de8a77",
+    "name": "Season Events Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "1303e451de761d4796cd0bd5e2a682e0",
+    "name": "Secondary Missions Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "75381c780da5e640b49d7f1fffa098ef",
+    "name": "Assignment Missions Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "b6c420076d16cc4aa68fa7950cdec328",
+    "name": "Assignments Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "d839bca48ae243468b5da06e7bd0e4c8",
+    "name": "Missions Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "53f7fe1c000efb439e4d0e11698887ec",
+    "name": "Solo Missions Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "11871ba21556ee41b4564d82cb6e6409",
+    "name": "Tutorials Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "f59d016eb340534a9b392ac17f734598",
+    "name": "Core Rifts Closed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "7c278cd58280dd44972fa08b283906c7",
+    "name": "Cosmetic Mastery Levels",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "0d3fa6b2aa694f45808ac6cc42fe1616",
+    "name": "Cosmetics Forged",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "ca6cc44c8148554dbd469f2224870718",
+    "name": "Forging Mastery Levels",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "3a0ceefa38e9dc49bc0bf2b80d387fae",
+    "name": "Weapon Overclocks Forged",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "ef9bfe8e66c7064fbcbf260ff058fd39",
+    "name": "Weapon Skins Forged",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "b770e8ab5f0ffa48aa764d839c092f5d",
+    "name": "Data Cells Collected",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "fcc4bdafb0400b4caba6b30c506e5b19",
+    "name": "Total Downs",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "8fa187f7d6c09a4bb2128d39ca723e36",
+    "name": "Downs While Drunk",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "f803c36f7517bf479202063bbe5b68c6",
+    "name": "Distance Travelled",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "da7ff06c61da374da5f526e10a9b0629",
+    "name": "Special Beers Unlocked",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "111bdae028b21c409579d6f7ff5be606",
+    "name": "Beverages Consumed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "2e4784bfaff4614cb340dea1b8611743",
+    "name": "Beverage Rounds Ordered",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "34b679e5fc836d458c5e839d9075c06e",
+    "name": "Equipment Upgrades Purchased",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "ab69dd4c2fb28842a666841e9b43cb8a",
+    "name": "Credits Spent on Jetty Boot",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "e77ad95bdfa17d438e5bfe1ca6bf690a",
+    "name": "Enemies Killed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "f86b76d826b95b45a16467936927db1b",
+    "name": "Character Level-Ups",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "d0fc16584756b541b8708ffc3c2ac6a2",
+    "name": "Minerals Mined",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "5c98d1fe116d004da8d159bd322386ff",
+    "name": "Plague Hearts (S04)",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "aefccea9b9762b418b7402de9b27117a",
+    "name": "Plague Cleaned",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "bdcc3f1f8121004f95b22c23d1881082",
+    "name": "Apoca Bloom",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "f06c98a0b831064f814768b1777bcdff",
+    "name": "Boolo Cap",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "a9610daa691fe84aadaee9fd5c750c76",
+    "name": "Bha Barnacle",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "fd8044909d293c4abb6a30c4c8d16c65",
+    "name": "Glyphid Eggs",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "e66bb4ba96efe1458bda728f1005013e",
+    "name": "Dystrum",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "c375787852e61f4bae94b13995d73bc4",
+    "name": "Ebonut",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "d6845a5cfad9e6439cf98a66d80c5d73",
+    "name": "Gunk Seed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "56ae355d474ec94b9c7eb4eb39d786b0",
+    "name": "Fossils",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "fc637f52ca5f664998ccc36dfc83a388",
+    "name": "Hollomite",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "6c4d21996eb2644690dcd3618b5b9c27",
+    "name": "Fester Fleas",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "57f21f5d735f1944b08a63395ccd6da7",
+    "name": "Mission Time",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "dc257ebd58cfd045abcc98c930eaed5e",
+    "name": "Accessory Items Purchased",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "c863ff5dd6d4b94d8c171f20e164b5c3",
+    "name": "Duck and Covers Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "b2f6d678359a8a4a9f5b54f90b9d1d39",
+    "name": "Cave Leech Clusters Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "4b5cae9d52e2b349b2f259b70ce8be1c",
+    "name": "Core Corruptions Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "1e703d2914ea704a91674e765e705119",
+    "name": "Double Warnings Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "c44aa131f5b988438a19ebadf8d3a354",
+    "name": "Exploder Infestations Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "0b5091cc41a0b548b7f26d35fc87a4a8",
+    "name": "Haunted Caves Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "ac92c0f444d4954b99ee8e3d0e0d8c3e",
+    "name": "Elite Threats Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "d1dab4224a7bca4393275e1efdb285af",
+    "name": "Parasites Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "ddf8ebb0b8558047a286d72057aadf33",
+    "name": "Lethal Enemies Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "ed18ff9ba468d842905bdc5d6a3af753",
+    "name": "Mactera Plagues Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "85beb1807e055947aa4b5e43a2372374",
+    "name": "Low Oxygens Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "1705bd8e32402e4e8a4dcda5e21a4974",
+    "name": "Shield Disruptions Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "e60541cdf7be654ca7c78df075bcd925",
+    "name": "Pit Jaw Colony Missions Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "1fe5c65555717c4a8ecf25a7dea1a71e",
+    "name": "Lithophage Outbreaks Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "234d524a08825842a100bcdd77f20476",
+    "name": "Regenerative Bugs Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "3e11ee7791d88346bd0e1324827c04ef",
+    "name": "Rival Presences Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "1fbb5aefa41b9d469cfd00a899401bda",
+    "name": "Ebonite Outbreaks Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "a72ef40e61b7104cb2199b81dceb307e",
+    "name": "Scrab Nesting Grounds Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "2b58f4d1b7fecf4db68169e50bc63cc3",
+    "name": "Swarmageddons Completed",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  }
+];
 
 //custom awards each has level 0-3 or 0/1, name, desc
 var awards = {
@@ -896,6 +1658,48 @@ function parseSavJson(filename, jsonFile){
     }
   }
 
+  //get statistics per class as saved by the game
+  const statArray = getNestedValue(JSONObj, "MissionStatsSave-Counters");
+  var statFlag;
+  for (const statEntry in statArray){
+    statFlag = 0;
+    const statID = getValueByStatName(statArray[statEntry], "MissionStatID");
+    const classID = getValueByStatName(statArray[statEntry], "PlayerClassID");
+    const statVal = getValueByStatName(statArray[statEntry], "Value");
+    
+    //this is inefficient af, who cares (again!)
+    for (const statListEntry in statList){
+      if (statList[statListEntry].guid == statID){
+        //found the right stat, now match to the class
+        switch (classID){
+          case "9edd56f1eebcc5488d5b5e5b80b62db4":
+                statList[statListEntry].driller = statVal;
+                break;
+          case "ae56e180fec0c44d96fa29c28366b97b":
+                statList[statListEntry].gunner = statVal;
+                break;
+          case "85ef626c65f1024a8dfeb5d0f3909d2e":
+                statList[statListEntry].engi = statVal;
+                break;
+          case "30d8ea17d8fbba4c95306de9655c2f8c":
+                statList[statListEntry].scout = statVal;
+                break;
+          case "6e68d5d66fe647458ecec5462768b128":
+                //This is the class save template, do nothing
+                break;        
+          default:
+                console.log("Unknown class: " + classID);
+          }
+        
+        statFlag = 1;
+        break;
+      }
+    }
+    if (!statFlag){
+      console.log("Unknown statistic: " + statID + ", " + classID + ", " + statVal);
+    }    
+  }
+  console.log(statList);
 
   //Start section for processing custom awards based on stats (not codes)
   
