@@ -1755,7 +1755,7 @@ function parseSavJson(filename, jsonFile){
       console.log("Unknown statistic: " + statID + ", " + classID + ", " + statVal);
     }    
   }
-  console.log(statList);
+  //console.log(statList);
 
   //Start section for processing custom awards based on stats (not codes)
   
