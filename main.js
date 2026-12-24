@@ -1429,8 +1429,30 @@ function getNestedValue(JSONPass, NameStack){
     }
 }
 
+//recreate the achievement picker list with the current info
+function updateAchievementPicker{
+  var achBoxDiv = document.getElementById('achBox');
+  achBoxDiv.innerHTML = "";
+
+  achBoxDiv.innerHTML += "<fieldset><legend>What achievements do you have?</legend>";
+  for (const achEntry in achList){
+    if (achList[achEntry].unlocked){
+      achBoxDiv.innerHTML += "<label><input type='checkbox' name='achPick[]' value=" + achList[achEntry].name
+        + "checked><img src=" + achList[achEntry].image + ">" + achList[achEntry].name + "</label><br>";
+    } else {
+      achBoxDiv.innerHTML += "<label><input type='checkbox' name='achPick[]' value=" + achList[achEntry].name
+        + "><img src=" + achList[achEntry].image + ">" + achList[achEntry].name + "</label><br>";
+    }
+  }
+  achBoxDiv.innerHTML +="</fieldset>";
+  
+}//end ach pick update
+
 function parseSavJson(filename, jsonFile){
     console.log("Starting file parse...");
+
+    //Disable the save file chooser so multiple don't get added, things get weird
+    document.getElementById('savFileInput').disabled = true;
     const JSONObj = JSON.parse(jsonFile);
     console.log(JSONObj);
 
@@ -1842,8 +1864,10 @@ function parseSavJson(filename, jsonFile){
      statList.find(a => a.name === "Salvage Operations").scout >= 25){
   achList.find(a => a.name === "Mini Fixer").unlocked = 1;}
 
-  console.log(achList);
+  //console.log(achList);
+  updateAchievementPicker();
 
+  
   //Start section for processing custom awards based on stats (not codes)
   
   
