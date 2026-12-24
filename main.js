@@ -1434,17 +1434,18 @@ function updateAchievementPicker(){
   var achBoxDiv = document.getElementById('achBox');
   achBoxDiv.innerHTML = "";
 
-  achBoxDiv.innerHTML += "<fieldset><legend>What achievements do you have?</legend><div class='2colgrid'>";
-  for (const achEntry in achList){
-    if (achList[achEntry].unlocked != 0){
-      achBoxDiv.innerHTML += "<label><input type='checkbox' name='achPick[]'"
-        + "checked><img src='./assets/AchievementIcons/" + achList[achEntry].image + "' style='height:16px'>" + achList[achEntry].name + "</label>";
-    } else {
-      achBoxDiv.innerHTML += "<label><input type='checkbox' name='achPick[]'"
-        + "><img src='./assets/AchievementIcons/" + achList[achEntry].image + "' style='height:16px'>" + achList[achEntry].name + "</label>";
-    }
+  let html = "<fieldset><legend>What achievements do you have?</legend><div class='twoColGrid'>";
+
+  for (const achEntry in achList) {
+    const isChecked = achList[achEntry].unlocked != 0 ? "checked" : "";
+    html += `<label>
+      <input type='checkbox' name='achPick[]' ${isChecked}>
+      <img src='./assets/AchievementIcons/${achList[achEntry].image}' style='height:16px'>
+      ${achList[achEntry].name}
+    </label>`;
   }
-  achBoxDiv.innerHTML +="</div></fieldset>";
+  html += "</div></fieldset>";
+  achBoxDiv.innerHTML += html;
   
 }//end ach pick update
 
