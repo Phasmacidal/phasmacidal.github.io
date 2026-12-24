@@ -1436,7 +1436,6 @@ function updateAchievementPicker(){
 
   achBoxDiv.innerHTML += "<fieldset><legend>What achievements do you have?</legend>";
   for (const achEntry in achList){
-    console.log(achList[achEntry]);
     if (achList[achEntry].unlocked != 0){
       achBoxDiv.innerHTML += "<label><input type='checkbox' name='achPick[]'"
         + "checked><img src='./assets/AchievementIcons/" + achList[achEntry].image + "' style='height:16px'>" + achList[achEntry].name + "</label><br>";
