@@ -1866,7 +1866,7 @@ function parseSavJson(filename, jsonFile){
 
   //console.log(achList);
   updateAchievementPicker();
-
+  console.log(window);
   
   //Start section for processing custom awards based on stats (not codes)
   
