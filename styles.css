@@ -6,12 +6,12 @@ body {
 }
 .container{
   display: flex;
-  min-height: 75%;
+  min-height: 92vh;
   min-width: 100%;
 }
 #topBar{
   min-width: 100%;
-  min-height: 15%;
+  min-height: 3%;
   background-color: #000000;
   box-sizing: border-box;
   overflow: hidden;
@@ -19,7 +19,7 @@ body {
 #inputArea{
   min-width: 30%;
   min-height: 100%;
-  max-height: 75vh;
+  max-height: 92vh;
   box-sizing: border-box;
   overflow-x: hidden;
   overflow-y: scroll;
@@ -34,7 +34,7 @@ body {
 }
 #infoBar{
   min-width: 100%;
-  min-height: 10%;
+  min-height: 5%;
   background-color: #000000;
   box-sizing: border-box;
   overflow: hidden;
