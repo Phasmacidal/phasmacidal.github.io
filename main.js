@@ -1430,7 +1430,7 @@ function getNestedValue(JSONPass, NameStack){
 }
 
 //recreate the achievement picker list with the current info
-function updateAchievementPicker{
+function updateAchievementPicker(){
   var achBoxDiv = document.getElementById('achBox');
   achBoxDiv.innerHTML = "";
 
