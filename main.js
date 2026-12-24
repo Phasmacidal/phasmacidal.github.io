@@ -1196,6 +1196,62 @@ var statList = [
     "scout": -1,
     "engi": -1,
     "gunner": -1
+  },
+  {
+    "guid": "314ec8797cc6444ea8683416d9e394f3",
+    "name": "S7 - unknown",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "be48185532f49d45be45a4bf5efaa4cc",
+    "name": "S7 - unknown",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "9a51034d7d1037439a4d94df581ab2a7",
+    "name": "S7 - unknown",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "bf3edad61b89e5468788004c449f1014",
+    "name": "S7 - unknown",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "c8b681e71cca9c45bdd91ac6c4ead4f6",
+    "name": "S7 - unknown",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "1a28cd31c745b94b8f151c6efce6e5e1",
+    "name": "S7 - unknown",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
+  },
+  {
+    "guid": "c8fa5ecc7aa8df4c9095a4496ec10a21",
+    "name": "S7 - unknown",
+    "driller": -1,
+    "scout": -1,
+    "engi": -1,
+    "gunner": -1
   }
 ];
 
