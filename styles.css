@@ -39,3 +39,14 @@ body {
   box-sizing: border-box;
   overflow: hidden;
 }
+
+.2colgrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 16px;
+}
+.2colgrid label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
