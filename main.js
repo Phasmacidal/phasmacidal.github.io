@@ -27,347 +27,347 @@ var hasSupporterDlc = 0;
 var achList = [
     {
         name: "Advanced Robotics",
-        image: "Achievement AdvancedRobotics.png",
+        image: "Achievement_AdvancedRobotics.png",
         unlocked: 0
     },
     {
         name: "Approved Greenbeard",
-        image: "Achievement ApprovedGreenbeard.png",
+        image: "Achievement_ApprovedGreenbeard.png",
         unlocked: 0
     },
     {
         name: "Barrel Kicker",
-        image: "Achievement BarrelKicker.png",
+        image: "Achievement_BarrelKicker.png",
         unlocked: 0
     },
     {
         name: "Barrel Rider",
-        image: "Achievement BarrelRider.png",
+        image: "Achievement_BarrelRider.png",
         unlocked: 0
     },
     {
         name: "Big Game Hunter",
-        image: "Achievement BigGameHunter.png",
+        image: "Achievement_BigGameHunter.png",
         unlocked: 0
     },
     {
         name: "Big Spender",
-        image: "Achievement BigSpender.png",
+        image: "Achievement_BigSpender.png",
         unlocked: 0
     },
     {
         name: "Bosco, You're The Best",
-        image: "Achievement BoscoYoureTheBest.png",
+        image: "Achievement_BoscoYoureTheBest.png",
         unlocked: 0
     },
     {
         name: "Bring Your A-Game",
-        image: "Achievement BringYourA-Game.png",
+        image: "Achievement_BringYourA-Game.png",
         unlocked: 0
     },
     {
         name: "Car Pool",
-        image: "Achievement CarPool.png",
+        image: "Achievement_CarPool.png",
         unlocked: 0
     },
     {
         name: "Consistent Performance",
-        image: "Achievement ConsistentPerformance.png",
+        image: "Achievement_ConsistentPerformance.png",
         unlocked: 0
     },
     {
         name: "Corporate Climber",
-        image: "Achievement CorporateClimber.png",
+        image: "Achievement_CorporateClimber.png",
         unlocked: 0
     },
     {
         name: "Darwin Award",
-        image: "Achievement DarwinAward.png",
+        image: "Achievement_DarwinAward.png",
         unlocked: 0
     },
     {
         name: "Deep For Speed",
-        image: "Achievement DeepForSpeed.png",
+        image: "Achievement_DeepForSpeed.png",
         unlocked: 0
     },
     {
         name: "Designated Decoy",
-        image: "Achievement DesignatedDecoy.png",
+        image: "Achievement_DesignatedDecoy.png",
         unlocked: 0
     },
     {
         name: "Disc Jockey",
-        image: "Achievement DiscJockey.png",
+        image: "Achievement_DiscJockey.png",
         unlocked: 0
     },
     {
         name: "Drill-by Shooting",
-        image: "Achievement Drill-byShooting.png",
+        image: "Achievement_Drill-byShooting.png",
         unlocked: 0
     },
     {
         name: "Elite Diver",
-        image: "Achievement EliteDiver.png",
+        image: "Achievement_EliteDiver.png",
         unlocked: 0
     },
     {
         name: "Employee Of The Month",
-        image: "Achievement EmployeeOfTheMonth.png",
+        image: "Achievement_EmployeeOfTheMonth.png",
         unlocked: 0
     },
     {
         name: "Expert Miner",
-        image: "Achievement ExpertMiner.png",
+        image: "Achievement_ExpertMiner.png",
         unlocked: 0
     },
     {
         name: "Exploring My Options",
-        image: "Achievement ExploringMyOptions.png",
+        image: "Achievement_ExploringMyOptions.png",
         unlocked: 0
     },
     {
         name: "Farmer",
-        image: "Achievement Farmer.png",
+        image: "Achievement_Farmer.png",
         unlocked: 0
     },
     {
         name: "Feelin' Perky",
-        image: "Achievement FeelinPerky.png",
+        image: "Achievement_FeelinPerky.png",
         unlocked: 0
     },
     {
         name: "Foreign Objects in the Launch Bay",
-        image: "Achievement ForeignObjectsInTheLaunchBay.png",
+        image: "Achievement_ForeignObjectsInTheLaunchBay.png",
         unlocked: 0
     },
     {
         name: "Full Team Ahead",
-        image: "Achievement FullTeamAhead.png",
+        image: "Achievement_FullTeamAhead.png",
         unlocked: 0
     },
     {
         name: "Going Deeper",
-        image: "Achievement GoingDeeper.png",
+        image: "Achievement_GoingDeeper.png",
         unlocked: 0
     },
     {
         name: "Going Lethal",
-        image: "Achievement GoingLethal.png",
+        image: "Achievement_GoingLethal.png",
         unlocked: 0
     },
     {
         name: "Gold-Tier Employee",
-        image: "Achievement Gold-TierEmployee.png",
+        image: "Achievement_Gold-TierEmployee.png",
         unlocked: 0
     },
     {
         name: "Good Shepherd",
-        image: "Achievement GoodShepherd.png",
+        image: "Achievement_GoodShepherd.png",
         unlocked: 0
     },
     {
         name: "Happy Feet",
-        image: "Achievement HappyFeet.png",
+        image: "Achievement_HappyFeet.png",
         unlocked: 0
     },
     {
         name: "Hat Trick",
-        image: "Achievement HatTrick.png",
+        image: "Achievement_HatTrick.png",
         unlocked: 0
     },
     {
         name: "Hi Ho, Silver - Away!",
-        image: "Achievement HiHoSilver-Away.png",
+        image: "Achievement_HiHoSilver-Away.png",
         unlocked: 0
     },
     {
         name: "Hit 'em Where It Hurts",
-        image: "Achievement HitemWhereItHurts.png",
+        image: "Achievement_HitemWhereItHurts.png",
         unlocked: 0
     },
     {
         name: "If Only I Got Paid For This...",
-        image: "Achievement IfOnlyIGotPaidForThis.png",
+        image: "Achievement_IfOnlyIGotPaidForThis.png",
         unlocked: 0
     },
     {
         name: "I Like It Down Here",
-        image: "Achievement ILikeItDownHere.png",
+        image: "Achievement_ILikeItDownHere.png",
         unlocked: 0
     },
     {
         name: "It's My Party",
-        image: "Achievement ItsMyParty.png",
+        image: "Achievement_ItsMyParty.png",
         unlocked: 0
     },
     {
         name: "Jeweler",
-        image: "Achievement Jeweler.png",
+        image: "Achievement_Jeweler.png",
         unlocked: 0
     },
     {
         name: "Just Another Bug Hunt",
-        image: "Achievement JustAnotherBugHunt.png",
+        image: "Achievement_JustAnotherBugHunt.png",
         unlocked: 0
     },
     {
         name: "Karl Would Be Proud",
-        image: "Achievement KarlWouldBeProud.png",
+        image: "Achievement_KarlWouldBeProud.png",
         unlocked: 0
     },
     {
         name: "Legendary-Team",
-        image: "Achievement Legendary-Team.png",
+        image: "Achievement_Legendary-Team.png",
         unlocked: 0
     },
     {
         name: "Legendary Miner",
-        image: "Achievement LegendaryMiner.png",
+        image: "Achievement_LegendaryMiner.png",
         unlocked: 0
     },
     {
         name: "Like A Well-Oiled Machine",
-        image: "Achievement LikeAWell-OiledMachine.png",
+        image: "Achievement_LikeAWell-OiledMachine.png",
         unlocked: 0
     },
     {
         name: "Lone Wolf",
-        image: "Achievement LoneWolf.png",
+        image: "Achievement_LoneWolf.png",
         unlocked: 0
     },
     {
         name: "Management Approves",
-        image: "Achievement ManagementApproves.png",
+        image: "Achievement_ManagementApproves.png",
         unlocked: 0
     },
     {
         name: "Miner",
-        image: "Achievement Miner.png",
+        image: "Achievement_Miner.png",
         unlocked: 0
     },
     {
         name: "Mini Fixer",
-        image: "Achievement MiniFixer.png",
+        image: "Achievement_MiniFixer.png",
         unlocked: 0
     },
     {
         name: "Movin' On Up",
-        image: "Achievement MovinOnUp.png",
+        image: "Achievement_MovinOnUp.png",
         unlocked: 0
     },
     {
         name: "Mustacho",
-        image: "Achievement Mustacho.png",
+        image: "Achievement_Mustacho.png",
         unlocked: 0
     },
     {
         name: "Mutated Scavenger",
-        image: "Achievement MutatedScavenger.png",
+        image: "Achievement_MutatedScavenger.png",
         unlocked: 0
     },
     {
         name: "Now We Have A BET-C",
-        image: "Achievement NowWeHaveABET-C.png",
+        image: "Achievement_NowWeHaveABET-C.png",
         unlocked: 0
     },
     {
         name: "Party Time!",
-        image: "Achievement PartyTime.png",
+        image: "Achievement_PartyTime.png",
         unlocked: 0
     },
     {
         name: "Performance Matters",
-        image: "Achievement PerformanceMatters.png",
+        image: "Achievement_PerformanceMatters.png",
         unlocked: 0
     },
     {
         name: "Pest Control",
-        image: "Achievement PestControl.png",
+        image: "Achievement_PestControl.png",
         unlocked: 0
     },
     {
         name: "Pro-Team",
-        image: "Achievement Pro-Team.png",
+        image: "Achievement_Pro-Team.png",
         unlocked: 0
     },
     {
         name: "Prospector",
-        image: "Achievement Prospector.png",
+        image: "Achievement_Prospector.png",
         unlocked: 0
     },
     {
         name: "Rock Solid",
-        image: "Achievement RockSolid.png",
+        image: "Achievement_RockSolid.png",
         unlocked: 0
     },
     {
         name: "Roller Coaster",
-        image: "Achievement RollerCoaster.png",
+        image: "Achievement_RollerCoaster.png",
         unlocked: 0
     },
     {
         name: "See You Later, Detonator!",
-        image: "Achievement SeeYouLaterDetonator.png",
+        image: "Achievement_SeeYouLaterDetonator.png",
         unlocked: 0
     },
     {
         name: "Self Control",
-        image: "Achievement SelfControl.png",
+        image: "Achievement_SelfControl.png",
         unlocked: 0
     },
     {
         name: "Silver-Tier Employee",
-        image: "Achievement Silver-TierEmployee.png",
+        image: "Achievement_Silver-TierEmployee.png",
         unlocked: 0
     },
     {
         name: "State Of The Art",
-        image: "Achievement StateOfTheArt.png",
+        image: "Achievement_StateOfTheArt.png",
         unlocked: 0
     },
     {
         name: "Stepping It Up",
-        image: "Achievement SteppingItUp.png",
+        image: "Achievement_SteppingItUp.png",
         unlocked: 0
     },
     {
         name: "That's Not How You Play This Game",
-        image: "Achievement ThatsNotHowYouPlayThisGame.png",
+        image: "Achievement_ThatsNotHowYouPlayThisGame.png",
         unlocked: 0
     },
     {
         name: "The A-Team",
-        image: "Achievement TheA-Team.png",
+        image: "Achievement_TheA-Team.png",
         unlocked: 0
     },
     {
         name: "Thick-Skinned",
-        image: "Achievement Thick-Skinned.png",
+        image: "Achievement_Thick-Skinned.png",
         unlocked: 0
     },
     {
         name: "Time Well Spent",
-        image: "Achievement TimeWellSpent.png",
+        image: "Achievement_TimeWellSpent.png",
         unlocked: 0
     },
     {
         name: "Total Makeover",
-        image: "Achievement TotalMakeover.png",
+        image: "Achievement_TotalMakeover.png",
         unlocked: 0
     },
     {
         name: "Veteran Diver",
-        image: "Achievement VeteranDiver.png",
+        image: "Achievement_VeteranDiver.png",
         unlocked: 0
     },
     {
         name: "What Are These Things?",
-        image: "Achievement WhatAreTheseThings.png",
+        image: "Achievement_WhatAreTheseThings.png",
         unlocked: 0
     },
     {
         name: "Without A Paddle",
-        image: "Achievement WithoutAPaddle.png",
+        image: "Achievement_WithoutAPaddle.png",
         unlocked: 0
     }
 ];
