@@ -1431,11 +1431,10 @@ function getNestedValue(JSONPass, NameStack){
 
 //recreate the achievement picker list with the current info
 function updateAchievementPicker(){
-  var everyTwoEntry = false;
   var achBoxDiv = document.getElementById('achBox');
   achBoxDiv.innerHTML = "";
 
-  achBoxDiv.innerHTML += "<fieldset><legend>What achievements do you have?</legend>";
+  achBoxDiv.innerHTML += "<fieldset><legend>What achievements do you have?</legend><div class='2colgrid'>";
   for (const achEntry in achList){
     if (achList[achEntry].unlocked != 0){
       achBoxDiv.innerHTML += "<label><input type='checkbox' name='achPick[]'"
@@ -1444,12 +1443,8 @@ function updateAchievementPicker(){
       achBoxDiv.innerHTML += "<label><input type='checkbox' name='achPick[]'"
         + "><img src='./assets/AchievementIcons/" + achList[achEntry].image + "' style='height:16px'>" + achList[achEntry].name + "</label>";
     }
-    if (everyTwoEntry){
-      achBoxDiv.innerHTML += "<br>";
-    }
-    everyTwoEntry = !everyTwoEntry;
   }
-  achBoxDiv.innerHTML +="</fieldset>";
+  achBoxDiv.innerHTML +="</div></fieldset>";
   
 }//end ach pick update
 
