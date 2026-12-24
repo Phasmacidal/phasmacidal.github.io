@@ -11,7 +11,7 @@ body {
 }
 #topBar{
   min-width: 100%;
-  min-height: 3%;
+  min-height: 3vh;
   background-color: #000000;
   box-sizing: border-box;
   overflow: hidden;
@@ -34,7 +34,7 @@ body {
 }
 #infoBar{
   min-width: 100%;
-  min-height: 5%;
+  min-height: 5vh;
   background-color: #000000;
   box-sizing: border-box;
   overflow: hidden;
