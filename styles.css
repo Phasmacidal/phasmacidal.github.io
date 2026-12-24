@@ -40,12 +40,12 @@ body {
   overflow: hidden;
 }
 
-.2colgrid {
+.twoColGrid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 8px 16px;
 }
-.2colgrid label {
+.twoColGrid label {
   display: flex;
   align-items: center;
   gap: 6px;
