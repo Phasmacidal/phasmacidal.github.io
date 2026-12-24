@@ -1239,7 +1239,7 @@ var statList = [
   },
   {
     "guid": "1a28cd31c745b94b8f151c6efce6e5e1",
-    "name": "S7 - unknown",
+    "name": "High Gravity Missions Completed",
     "driller": -1,
     "scout": -1,
     "engi": -1,
@@ -1247,7 +1247,7 @@ var statList = [
   },
   {
     "guid": "c8fa5ecc7aa8df4c9095a4496ec10a21",
-    "name": "S7 - unknown",
+    "name": "Nitra Debt",
     "driller": -1,
     "scout": -1,
     "engi": -1,
