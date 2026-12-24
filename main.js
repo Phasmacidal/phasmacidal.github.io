@@ -1661,31 +1661,31 @@ function parseSavJson(filename, jsonFile){
   }
   //console.log(statList);
 
-  //look at DLC list
-  const dlcArray = getNestedValue(JSONObj, "GameDLCSave-AnnouncedIDs");
+  //look at DLC list NVM THIS DOESN'T WORK
+  //const dlcArray = getNestedValue(JSONObj, "GameDLCSave-AnnouncedIDs");
   //streamer bada00e990cd714ea2f030d5dab0904f
   //supporter 29890a33832bce4da38e1fee4c004ee5
   //supporterII f60c4517f5ce2d4bae3b2800f3c01d79
-  for (const dlcEntry in dlcArray){
-    const dlcID = dlcArray[dlcEntry];
-    switch(dlcID){
-      case "bada00e990cd714ea2f030d5dab0904f":
-        console.log("Found Streamer DLC");
-        hasStreamerDlc = 1;
-        break;
-      case "29890a33832bce4da38e1fee4c004ee5":
-        console.log("Found Supporter DLC");
-        hasSupporterDlc = 1;
-        break;
-      case "f60c4517f5ce2d4bae3b2800f3c01d79":
-        console.log("Found Supporter II DLC");
-        hasSupporterDlc = 1;
-        break;
-      default:
+//  for (const dlcEntry in dlcArray){
+//    const dlcID = dlcArray[dlcEntry];
+//    switch(dlcID){
+//      case "bada00e990cd714ea2f030d5dab0904f":
+//        console.log("Found Streamer DLC");
+//        hasStreamerDlc = 1;
+//        break;
+//     case "29890a33832bce4da38e1fee4c004ee5":
+//        console.log("Found Supporter DLC");
+//        hasSupporterDlc = 1;
+//        break;
+//      case "f60c4517f5ce2d4bae3b2800f3c01d79":
+//        console.log("Found Supporter II DLC");
+//        hasSupporterDlc = 1;
+//        break;
+//      default:
         //do nada
-    }
-    dlcTotal++;
-  }
+//    }
+//    dlcTotal++;
+//  }
 
   
   //Get achievements and see how many are unlocked
