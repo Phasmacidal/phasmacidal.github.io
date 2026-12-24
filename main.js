@@ -19,822 +19,1176 @@ var seasonTrees = [[0, 80], [0, 91], [0, 91], [0, 90], [0, 90], [0, 88], [0, 84]
 var classPromos = [0, 0, 0, 0];
 var totalEnemiesKilled = 0;
 
+var dlcTotal = 0;
+var hasStreamerDlc = 0;
+var hasSupporterDlc = 0;
+
+//achievement list
+var achList = [
+    {
+        name: "Advanced Robotics",
+        image: "Achievement AdvancedRobotics.png",
+        unlocked: 0
+    },
+    {
+        name: "Approved Greenbeard",
+        image: "Achievement ApprovedGreenbeard.png",
+        unlocked: 0
+    },
+    {
+        name: "Barrel Kicker",
+        image: "Achievement BarrelKicker.png",
+        unlocked: 0
+    },
+    {
+        name: "Barrel Rider",
+        image: "Achievement BarrelRider.png",
+        unlocked: 0
+    },
+    {
+        name: "Big Game Hunter",
+        image: "Achievement BigGameHunter.png",
+        unlocked: 0
+    },
+    {
+        name: "Big Spender",
+        image: "Achievement BigSpender.png",
+        unlocked: 0
+    },
+    {
+        name: "Bosco, You're The Best",
+        image: "Achievement BoscoYoureTheBest.png",
+        unlocked: 0
+    },
+    {
+        name: "Bring Your A-Game",
+        image: "Achievement BringYourA-Game.png",
+        unlocked: 0
+    },
+    {
+        name: "Car Pool",
+        image: "Achievement CarPool.png",
+        unlocked: 0
+    },
+    {
+        name: "Consistent Performance",
+        image: "Achievement ConsistentPerformance.png",
+        unlocked: 0
+    },
+    {
+        name: "Corporate Climber",
+        image: "Achievement CorporateClimber.png",
+        unlocked: 0
+    },
+    {
+        name: "Darwin Award",
+        image: "Achievement DarwinAward.png",
+        unlocked: 0
+    },
+    {
+        name: "Deep For Speed",
+        image: "Achievement DeepForSpeed.png",
+        unlocked: 0
+    },
+    {
+        name: "Designated Decoy",
+        image: "Achievement DesignatedDecoy.png",
+        unlocked: 0
+    },
+    {
+        name: "Disc Jockey",
+        image: "Achievement DiscJockey.png",
+        unlocked: 0
+    },
+    {
+        name: "Drill-by Shooting",
+        image: "Achievement Drill-byShooting.png",
+        unlocked: 0
+    },
+    {
+        name: "Elite Diver",
+        image: "Achievement EliteDiver.png",
+        unlocked: 0
+    },
+    {
+        name: "Employee Of The Month",
+        image: "Achievement EmployeeOfTheMonth.png",
+        unlocked: 0
+    },
+    {
+        name: "Expert Miner",
+        image: "Achievement ExpertMiner.png",
+        unlocked: 0
+    },
+    {
+        name: "Exploring My Options",
+        image: "Achievement ExploringMyOptions.png",
+        unlocked: 0
+    },
+    {
+        name: "Farmer",
+        image: "Achievement Farmer.png",
+        unlocked: 0
+    },
+    {
+        name: "Feelin' Perky",
+        image: "Achievement FeelinPerky.png",
+        unlocked: 0
+    },
+    {
+        name: "Foreign Objects in the Launch Bay",
+        image: "Achievement ForeignObjectsInTheLaunchBay.png",
+        unlocked: 0
+    },
+    {
+        name: "Full Team Ahead",
+        image: "Achievement FullTeamAhead.png",
+        unlocked: 0
+    },
+    {
+        name: "Going Deeper",
+        image: "Achievement GoingDeeper.png",
+        unlocked: 0
+    },
+    {
+        name: "Going Lethal",
+        image: "Achievement GoingLethal.png",
+        unlocked: 0
+    },
+    {
+        name: "Gold-Tier Employee",
+        image: "Achievement Gold-TierEmployee.png",
+        unlocked: 0
+    },
+    {
+        name: "Good Shepherd",
+        image: "Achievement GoodShepherd.png",
+        unlocked: 0
+    },
+    {
+        name: "Happy Feet",
+        image: "Achievement HappyFeet.png",
+        unlocked: 0
+    },
+    {
+        name: "Hat Trick",
+        image: "Achievement HatTrick.png",
+        unlocked: 0
+    },
+    {
+        name: "Hi Ho, Silver - Away!",
+        image: "Achievement HiHoSilver-Away.png",
+        unlocked: 0
+    },
+    {
+        name: "Hit 'em Where It Hurts",
+        image: "Achievement HitemWhereItHurts.png",
+        unlocked: 0
+    },
+    {
+        name: "If Only I Got Paid For This...",
+        image: "Achievement IfOnlyIGotPaidForThis.png",
+        unlocked: 0
+    },
+    {
+        name: "I Like It Down Here",
+        image: "Achievement ILikeItDownHere.png",
+        unlocked: 0
+    },
+    {
+        name: "It's My Party",
+        image: "Achievement ItsMyParty.png",
+        unlocked: 0
+    },
+    {
+        name: "Jeweler",
+        image: "Achievement Jeweler.png",
+        unlocked: 0
+    },
+    {
+        name: "Just Another Bug Hunt",
+        image: "Achievement JustAnotherBugHunt.png",
+        unlocked: 0
+    },
+    {
+        name: "Karl Would Be Proud",
+        image: "Achievement KarlWouldBeProud.png",
+        unlocked: 0
+    },
+    {
+        name: "Legendary-Team",
+        image: "Achievement Legendary-Team.png",
+        unlocked: 0
+    },
+    {
+        name: "Legendary Miner",
+        image: "Achievement LegendaryMiner.png",
+        unlocked: 0
+    },
+    {
+        name: "Like A Well-Oiled Machine",
+        image: "Achievement LikeAWell-OiledMachine.png",
+        unlocked: 0
+    },
+    {
+        name: "Lone Wolf",
+        image: "Achievement LoneWolf.png",
+        unlocked: 0
+    },
+    {
+        name: "Management Approves",
+        image: "Achievement ManagementApproves.png",
+        unlocked: 0
+    },
+    {
+        name: "Miner",
+        image: "Achievement Miner.png",
+        unlocked: 0
+    },
+    {
+        name: "Mini Fixer",
+        image: "Achievement MiniFixer.png",
+        unlocked: 0
+    },
+    {
+        name: "Movin' On Up",
+        image: "Achievement MovinOnUp.png",
+        unlocked: 0
+    },
+    {
+        name: "Mustacho",
+        image: "Achievement Mustacho.png",
+        unlocked: 0
+    },
+    {
+        name: "Mutated Scavenger",
+        image: "Achievement MutatedScavenger.png",
+        unlocked: 0
+    },
+    {
+        name: "Now We Have A BET-C",
+        image: "Achievement NowWeHaveABET-C.png",
+        unlocked: 0
+    },
+    {
+        name: "Party Time!",
+        image: "Achievement PartyTime.png",
+        unlocked: 0
+    },
+    {
+        name: "Performance Matters",
+        image: "Achievement PerformanceMatters.png",
+        unlocked: 0
+    },
+    {
+        name: "Pest Control",
+        image: "Achievement PestControl.png",
+        unlocked: 0
+    },
+    {
+        name: "Pro-Team",
+        image: "Achievement Pro-Team.png",
+        unlocked: 0
+    },
+    {
+        name: "Prospector",
+        image: "Achievement Prospector.png",
+        unlocked: 0
+    },
+    {
+        name: "Rock Solid",
+        image: "Achievement RockSolid.png",
+        unlocked: 0
+    },
+    {
+        name: "Roller Coaster",
+        image: "Achievement RollerCoaster.png",
+        unlocked: 0
+    },
+    {
+        name: "See You Later, Detonator!",
+        image: "Achievement SeeYouLaterDetonator.png",
+        unlocked: 0
+    },
+    {
+        name: "Self Control",
+        image: "Achievement SelfControl.png",
+        unlocked: 0
+    },
+    {
+        name: "Silver-Tier Employee",
+        image: "Achievement Silver-TierEmployee.png",
+        unlocked: 0
+    },
+    {
+        name: "State Of The Art",
+        image: "Achievement StateOfTheArt.png",
+        unlocked: 0
+    },
+    {
+        name: "Stepping It Up",
+        image: "Achievement SteppingItUp.png",
+        unlocked: 0
+    },
+    {
+        name: "That's Not How You Play This Game",
+        image: "Achievement ThatsNotHowYouPlayThisGame.png",
+        unlocked: 0
+    },
+    {
+        name: "The A-Team",
+        image: "Achievement TheA-Team.png",
+        unlocked: 0
+    },
+    {
+        name: "Thick-Skinned",
+        image: "Achievement Thick-Skinned.png",
+        unlocked: 0
+    },
+    {
+        name: "Time Well Spent",
+        image: "Achievement TimeWellSpent.png",
+        unlocked: 0
+    },
+    {
+        name: "Total Makeover",
+        image: "Achievement TotalMakeover.png",
+        unlocked: 0
+    },
+    {
+        name: "Veteran Diver",
+        image: "Achievement VeteranDiver.png",
+        unlocked: 0
+    },
+    {
+        name: "What Are These Things?",
+        image: "Achievement WhatAreTheseThings.png",
+        unlocked: 0
+    },
+    {
+        name: "Without A Paddle",
+        image: "Achievement WithoutAPaddle.png",
+        unlocked: 0
+    }
+];
+
+//stat list
 var statList = [
   {
     "guid": "00b4ce05ae3fb64faad54777f20fc3ba",
     "name": "Weekly Promotion Assignments",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "fb6def697d7dc446945be089ff5757b0",
     "name": "Facility Unlock Assignment",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "a5d5468d10057f4e89dc740e6a29e1f1",
     "name": "Weapon License Assignments",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "25b829f99213ee4a9869ec16569d241f",
     "name": "Total Credits Tipped",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "3796ad72af4695419f71d5a88c485a64",
     "name": "Bone Fragments (S06)",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "f165765dd92a2341a956b7ab7e342570",
     "name": "Azure Weald",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "c8d72ca0bd467d4f92bee1cb8f09975f",
     "name": "Crystalline Caverns",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "527833fc053c9e47a20c71c739279263",
     "name": "Deep Dives Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "ac1fc6081fe17d4daaeffc8c64aad9c8",
     "name": "Best Deep Dive Time",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "007683095fcff84595d6475228d78133",
     "name": "Deep Scans",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "c4897a0f90059c41a5e1b778fcf859af",
     "name": "Driller",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "39f41f8b87eed544b757ad3084db4a56",
     "name": "Egg Hunts",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "ff10aa15b8bb8f49983b634c1dfe2cc7",
     "name": "Eliminations",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "05fae951892e934f8ca22582e4874338",
     "name": "Elite Deep Dives Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "f7203594bca8654b8749b62a5d683aa2",
     "name": "Best Elite Deep Dive Time",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "d6e1ba9c5d23fa4ab36466778f13da71",
     "name": "Engineer",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "d786609e70dcf747ad2bbfe093708618",
     "name": "Escort Duties",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "4439a4587274144d8ea7871d78bf413f",
     "name": "Industrial Sabotage",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "67b04c64c431c44297b3a24820163e54",
     "name": "Fungus Bogs",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "22249055a35db74eb1fe1f32a5047593",
     "name": "Gunner",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "b0ab4b4701a5594da74b7a19419604cb",
     "name": "Hazard 3+",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "cb53ca795698c64d8e0e017737a2fe88",
     "name": "Hazard 5",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "a128c89baecd5b4ca55e591ea1657604",
     "name": "Heavy Extractions",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "06ae65fe33c85146a8c0d80304e51e3a",
     "name": "Hollow Bough",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "baaceec8b58dfd48846bd67c16d56b90",
     "name": "Glacial Strata",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "f782a6a2aeffae418731fe13541fd8cf",
     "name": "Dense Biozone",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "86fd5f6246223f4e8abe7bb6554d049e",
     "name": "Magma Core",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "a8b3d4e6f87eb549bbdfd70959dc18d4",
     "name": "Mining Expeditions",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "4d9fe46706252a42ab5ced528f37b437",
     "name": "Ossuary Depths",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "fd41463ad3932f4ba378132078b3890f",
     "name": "Point Extractions",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "b787a9dfd242934786b39534939d3e17",
     "name": "Radioactive Exclusion Zone",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "b8a82208f7d6ca45a97ca5c44023e640",
     "name": "On-Site Refining",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "cadd2557633002469cce14ba34dcda05",
     "name": "Salt Pits",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "c282e05dcd38e5468ac2ba9a8c35de5e",
     "name": "Salvage Operations",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "66f2d5273af4cb41bf9bf65907671d9a",
     "name": "Sandblasted Corridors",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "e3e825fc837f354889075523949c2e1a",
     "name": "Scout",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "3c419ab137e6724b9d1756eb82ec84c9",
     "name": "Season Challenges Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "ae890e3a5304604da04cc52959de8a77",
     "name": "Season Events Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "1303e451de761d4796cd0bd5e2a682e0",
     "name": "Secondary Missions Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "75381c780da5e640b49d7f1fffa098ef",
     "name": "Assignment Missions Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "b6c420076d16cc4aa68fa7950cdec328",
     "name": "Assignments Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "d839bca48ae243468b5da06e7bd0e4c8",
     "name": "Missions Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "53f7fe1c000efb439e4d0e11698887ec",
     "name": "Solo Missions Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "11871ba21556ee41b4564d82cb6e6409",
     "name": "Tutorials Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "f59d016eb340534a9b392ac17f734598",
     "name": "Core Rifts Closed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "7c278cd58280dd44972fa08b283906c7",
     "name": "Cosmetic Mastery Levels",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "0d3fa6b2aa694f45808ac6cc42fe1616",
     "name": "Cosmetics Forged",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "ca6cc44c8148554dbd469f2224870718",
     "name": "Forging Mastery Levels",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "3a0ceefa38e9dc49bc0bf2b80d387fae",
     "name": "Weapon Overclocks Forged",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "ef9bfe8e66c7064fbcbf260ff058fd39",
     "name": "Weapon Skins Forged",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "b770e8ab5f0ffa48aa764d839c092f5d",
     "name": "Data Cells Collected",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "fcc4bdafb0400b4caba6b30c506e5b19",
     "name": "Total Downs",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "8fa187f7d6c09a4bb2128d39ca723e36",
     "name": "Downs While Drunk",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "f803c36f7517bf479202063bbe5b68c6",
     "name": "Distance Travelled",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "da7ff06c61da374da5f526e10a9b0629",
     "name": "Special Beers Unlocked",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "111bdae028b21c409579d6f7ff5be606",
     "name": "Beverages Consumed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "2e4784bfaff4614cb340dea1b8611743",
     "name": "Beverage Rounds Ordered",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "34b679e5fc836d458c5e839d9075c06e",
     "name": "Equipment Upgrades Purchased",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "ab69dd4c2fb28842a666841e9b43cb8a",
     "name": "Credits Spent on Jetty Boot",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "e77ad95bdfa17d438e5bfe1ca6bf690a",
     "name": "Enemies Killed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "f86b76d826b95b45a16467936927db1b",
     "name": "Character Level-Ups",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "d0fc16584756b541b8708ffc3c2ac6a2",
     "name": "Minerals Mined",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "5c98d1fe116d004da8d159bd322386ff",
     "name": "Plague Hearts (S04)",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "aefccea9b9762b418b7402de9b27117a",
     "name": "Plague Cleaned",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "bdcc3f1f8121004f95b22c23d1881082",
     "name": "Apoca Bloom",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "f06c98a0b831064f814768b1777bcdff",
     "name": "Boolo Cap",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "a9610daa691fe84aadaee9fd5c750c76",
     "name": "Bha Barnacle",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "fd8044909d293c4abb6a30c4c8d16c65",
     "name": "Glyphid Eggs",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "e66bb4ba96efe1458bda728f1005013e",
     "name": "Dystrum",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "c375787852e61f4bae94b13995d73bc4",
     "name": "Ebonut",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "d6845a5cfad9e6439cf98a66d80c5d73",
     "name": "Gunk Seed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "56ae355d474ec94b9c7eb4eb39d786b0",
     "name": "Fossils",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "fc637f52ca5f664998ccc36dfc83a388",
     "name": "Hollomite",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "6c4d21996eb2644690dcd3618b5b9c27",
     "name": "Fester Fleas",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "57f21f5d735f1944b08a63395ccd6da7",
     "name": "Mission Time",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "dc257ebd58cfd045abcc98c930eaed5e",
     "name": "Accessory Items Purchased",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "c863ff5dd6d4b94d8c171f20e164b5c3",
     "name": "Duck and Covers Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "b2f6d678359a8a4a9f5b54f90b9d1d39",
     "name": "Cave Leech Clusters Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "4b5cae9d52e2b349b2f259b70ce8be1c",
     "name": "Core Corruptions Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "1e703d2914ea704a91674e765e705119",
     "name": "Double Warnings Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "c44aa131f5b988438a19ebadf8d3a354",
     "name": "Exploder Infestations Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "0b5091cc41a0b548b7f26d35fc87a4a8",
     "name": "Haunted Caves Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "ac92c0f444d4954b99ee8e3d0e0d8c3e",
     "name": "Elite Threats Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "d1dab4224a7bca4393275e1efdb285af",
     "name": "Parasites Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "ddf8ebb0b8558047a286d72057aadf33",
     "name": "Lethal Enemies Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "ed18ff9ba468d842905bdc5d6a3af753",
     "name": "Mactera Plagues Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "85beb1807e055947aa4b5e43a2372374",
     "name": "Low Oxygens Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "1705bd8e32402e4e8a4dcda5e21a4974",
     "name": "Shield Disruptions Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "e60541cdf7be654ca7c78df075bcd925",
     "name": "Pit Jaw Colony Missions Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "1fe5c65555717c4a8ecf25a7dea1a71e",
     "name": "Lithophage Outbreaks Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "234d524a08825842a100bcdd77f20476",
     "name": "Regenerative Bugs Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "3e11ee7791d88346bd0e1324827c04ef",
     "name": "Rival Presences Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "1fbb5aefa41b9d469cfd00a899401bda",
     "name": "Ebonite Outbreaks Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "a72ef40e61b7104cb2199b81dceb307e",
     "name": "Scrab Nesting Grounds Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "2b58f4d1b7fecf4db68169e50bc63cc3",
     "name": "Swarmageddons Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "314ec8797cc6444ea8683416d9e394f3",
     "name": "S7 - unknown",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "be48185532f49d45be45a4bf5efaa4cc",
     "name": "S7 - unknown",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "9a51034d7d1037439a4d94df581ab2a7",
     "name": "S7 - unknown",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "bf3edad61b89e5468788004c449f1014",
     "name": "S7 - unknown",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "c8b681e71cca9c45bdd91ac6c4ead4f6",
     "name": "S7 - unknown",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "1a28cd31c745b94b8f151c6efce6e5e1",
     "name": "High Gravity Missions Completed",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   },
   {
     "guid": "c8fa5ecc7aa8df4c9095a4496ec10a21",
     "name": "Nitra Debt",
-    "driller": -1,
-    "scout": -1,
-    "engi": -1,
-    "gunner": -1
+    "driller": 0,
+    "scout": 0,
+    "engi": 0,
+    "gunner": 0
   }
 ];
 
@@ -1257,16 +1611,12 @@ function parseSavJson(filename, jsonFile){
 
   //console.log("Got class promos as: " + classPromos);
 
-  //Get enemies killed
+  //Get enemies killed (dedicated)
   const enemyKillsArray = getValueByStatName(JSONObj, "EnemiesKilled");
   for (const enemyEntry in enemyKillsArray){
     totalEnemiesKilled += enemyKillsArray[enemyEntry][1];
   }
   //console.log("Got total bug kills as: " + totalEnemiesKilled);
-
-
-  //Get achievements and see how many are unlocked
-  //nvm we can't get these from Steam sav, only windows ones :(
 
   //get statistics per class as saved by the game
   const statArray = getNestedValue(JSONObj, "MissionStatsSave-Counters");
@@ -1310,6 +1660,189 @@ function parseSavJson(filename, jsonFile){
     }    
   }
   //console.log(statList);
+
+  //look at DLC list
+  const dlcArray = getNestedValue(JSONObj, "GameDLCSave-AnnouncedIDs");
+  //streamer bada00e990cd714ea2f030d5dab0904f
+  //supporter 29890a33832bce4da38e1fee4c004ee5
+  //supporterII f60c4517f5ce2d4bae3b2800f3c01d79
+  for (const dlcEntry in dlcArray){
+    const dlcID = dlcArray[dlcEntry];
+    switch(dlcID){
+      case "bada00e990cd714ea2f030d5dab0904f":
+        console.log("Found Streamer DLC");
+        hasStreamerDlc = 1;
+        break;
+      case "29890a33832bce4da38e1fee4c004ee5":
+        console.log("Found Supporter DLC");
+        hasSupporterDlc = 1;
+        break;
+      case "f60c4517f5ce2d4bae3b2800f3c01d79":
+        console.log("Found Supporter II DLC");
+        hasSupporterDlc = 1;
+        break;
+      default:
+        //do nada
+    }
+    dlcTotal++;
+  }
+
+  
+  //Get achievements and see how many are unlocked
+  //nvm I can't get these from Steam sav, only windows ones
+  //BUT I can infer some from the stats
+  
+  //Complete your first assignment
+  if ((classPromos[0] + classPromos[1] + classPromos[2] + classPromos[3] > 0)||
+     statList.find(a => a.name === "Assignments Completed").driller >= 1 ||
+     statList.find(a => a.name === "Assignments Completed").engi >= 1 || 
+     statList.find(a => a.name === "Assignments Completed").gunner >= 1 ||
+     statList.find(a => a.name === "Assignments Completed").scout >= 1){
+  achList.find(a => a.name === "Approved Greenbeard").unlocked = 1;}
+
+  //Participate in killing 40 Dreadnoughts
+  if (enemyKillsArray.find(a => a[0] === "602aecfdb948f040b4e6fccdd411d9db")[1] +
+      enemyKillsArray.find(a => a[0] === "226855d616038c4b8cad71fd698852a4")[1] +
+      enemyKillsArray.find(a => a[0] === "395d2a3fe45220419e0b3aa013c65359")[1] >= 40){
+  achList.find(a => a.name === "Big Game Hunter").unlocked = 1;}
+
+  //Promote any two dwarves at least once
+  if (classPromos.filter(x => x >= 1).length >= 2){
+  achList.find(a => a.name === "Corporate Climber").unlocked = 1;}
+
+  //Complete any Deep Dive in under 45 minutes
+  if ((statList.find(a => a.name === "Best Deep Dive Time").driller < 2700 && statList.find(a => a.name === "Best Deep Dive Time").driller > 0) ||
+      (statList.find(a => a.name === "Best Deep Dive Time").engi < 2700 && statList.find(a => a.name === "Best Deep Dive Time").engi > 0) ||
+      (statList.find(a => a.name === "Best Deep Dive Time").gunner < 2700 && statList.find(a => a.name === "Best Deep Dive Time").gunner > 0) ||
+      (statList.find(a => a.name === "Best Deep Dive Time").scout < 2700 && statList.find(a => a.name === "Best Deep Dive Time").scout > 0) ||
+      (statList.find(a => a.name === "Best Elite Deep Dive Time").driller < 2700 && statList.find(a => a.name === "Best Elite Deep Dive Time").driller > 0) ||
+      (statList.find(a => a.name === "Best Elite Deep Dive Time").engi < 2700 && statList.find(a => a.name === "Best Elite Deep Dive Time").engi > 0) ||
+      (statList.find(a => a.name === "Best Elite Deep Dive Time").gunner < 2700 && statList.find(a => a.name === "Best Elite Deep Dive Time").gunner > 0) ||
+      (statList.find(a => a.name === "Best Elite Deep Dive Time").scout < 2700 && statList.find(a => a.name === "Best Elite Deep Dive Time").scout > 0)){
+  achList.find(a => a.name === "Deep For Speed").unlocked = 1;}
+
+  //Complete an Elite Deep Dive
+  if(statList.find(a => a.name === "Elite Deep Dives Completed").driller >= 1 ||
+     statList.find(a => a.name === "Elite Deep Dives Completed").engi >= 1 ||
+     statList.find(a => a.name === "Elite Deep Dives Completed").gunner >= 1 ||
+     statList.find(a => a.name === "Elite Deep Dives Completed").scout >= 1){
+  achList.find(a => a.name === "Elite Diver").unlocked = 1;}
+
+  //Complete 100 Missions
+  if(statList.find(a => a.name === "Missions Completed").driller +
+     statList.find(a => a.name === "Missions Completed").engi +
+     statList.find(a => a.name === "Missions Completed").gunner +
+     statList.find(a => a.name === "Missions Completed").scout >= 100){
+  achList.find(a => a.name === "Expert Miner").unlocked = 1;}
+
+  //Promote all four Dwarves at least once.
+  if (classPromos.filter(x => x >= 1).length == 4){
+  achList.find(a => a.name === "Full Team Ahead").unlocked = 1;}
+
+  //Complete a Deep Dive
+  if(statList.find(a => a.name === "Deep Dives Completed").driller >= 1 ||
+     statList.find(a => a.name === "Deep Dives Completed").engi >= 1 ||
+     statList.find(a => a.name === "Deep Dives Completed").gunner >= 1 ||
+     statList.find(a => a.name === "Deep Dives Completed").scout >= 1){
+  achList.find(a => a.name === "Going Deeper").unlocked = 1;}
+
+  //Successfully complete a Hazard Level 5 mission from start to finish
+  if(statList.find(a => a.name === "Hazard 5").driller >= 1 ||
+     statList.find(a => a.name === "Hazard 5").engi >= 1 ||
+     statList.find(a => a.name === "Hazard 5").gunner >= 1 ||
+     statList.find(a => a.name === "Hazard 5").scout >= 1){
+  achList.find(a => a.name === "Going Lethal").unlocked = 1;}
+
+  //Earn a gold promotion
+  if (classPromos.filter(x => x >= 7).length >= 1){
+  achList.find(a => a.name === "Gold-Tier Employee").unlocked = 1;}
+
+  //Promote any three Dwarves at least once.
+  if (classPromos.filter(x => x >= 1).length >= 3){
+  achList.find(a => a.name === "Hat Trick").unlocked = 1;}
+
+  //Complete 500 Missions
+  if(statList.find(a => a.name === "Missions Completed").driller +
+     statList.find(a => a.name === "Missions Completed").engi +
+     statList.find(a => a.name === "Missions Completed").gunner +
+     statList.find(a => a.name === "Missions Completed").scout >= 500){
+  achList.find(a => a.name === "Legendary Miner").unlocked = 1;}
+
+  //Earn Gold Promotions for all four dwarves.
+  if (classPromos.filter(x => x >= 7).length == 4){
+  achList.find(a => a.name === "Legendary-Team").unlocked = 1;}
+
+  //Complete your first mission
+  if(statList.find(a => a.name === "Missions Completed").driller +
+     statList.find(a => a.name === "Missions Completed").engi +
+     statList.find(a => a.name === "Missions Completed").gunner +
+     statList.find(a => a.name === "Missions Completed").scout >= 1){
+  achList.find(a => a.name === "Miner").unlocked = 1;}
+
+  //Promote any Dwarf at least once
+  if (classPromos.filter(x => x >= 1).length >= 1){
+  achList.find(a => a.name === "Movin' On Up").unlocked = 1;}
+
+  //Defeat and fix a BET-C
+  if (enemyKillsArray.find(a => a[0] === "b6a70effc2f2694e87d638399508dc6d")[1] >= 2){
+  achList.find(a => a.name === "Now We Have A BET-C").unlocked = 1;}
+
+  //Earn Silver Promotions for all four dwarves
+  if (classPromos.filter(x => x >= 4).length == 4){
+  achList.find(a => a.name === "Pro-Team").unlocked = 1;}
+
+  //Participate in killing 20 Bulk Detonators
+  if (enemyKillsArray.find(a => a[0] === "e9b250ddc1d383448e61483eeeb024f9")[1] >= 20){
+  achList.find(a => a.name === "See You Later, Detonator!").unlocked = 1;}
+
+  //Earn a silver promotion
+  if (classPromos.filter(x => x >= 4).length >= 1){
+  achList.find(a => a.name === "Silver-Tier Employee").unlocked = 1;}
+
+  //Complete any 5 deep dives
+  if(statList.find(a => a.name === "Elite Deep Dives Completed").driller +
+     statList.find(a => a.name === "Elite Deep Dives Completed").engi +
+     statList.find(a => a.name === "Elite Deep Dives Completed").gunner +
+     statList.find(a => a.name === "Elite Deep Dives Completed").scout +
+     statList.find(a => a.name === "Deep Dives Completed").driller +
+     statList.find(a => a.name === "Deep Dives Completed").engi +
+     statList.find(a => a.name === "Deep Dives Completed").gunner +
+     statList.find(a => a.name === "Deep Dives Completed").scout >= 5){
+  achList.find(a => a.name === "Veteran Diver").unlocked = 1;}
+
+  //What a team player. You've paid for 25 rounds at the Abyss Bar
+  if (statList.find(a => a.name === "Beverage Rounds Ordered").driller +
+     statList.find(a => a.name === "Beverage Rounds Ordered").engi +
+     statList.find(a => a.name === "Beverage Rounds Ordered").gunner +
+     statList.find(a => a.name === "Beverage Rounds Ordered").scout >= 25){
+  achList.find(a => a.name === "Big Spender").unlocked = 1;}
+
+  //You've completed 100 Solo missions. Most impressive
+  if (statList.find(a => a.name === "Solo Missions Completed").driller +
+     statList.find(a => a.name === "Solo Missions Completed").engi +
+     statList.find(a => a.name === "Solo Missions Completed").gunner +
+     statList.find(a => a.name === "Solo Missions Completed").scout >= 100){
+  achList.find(a => a.name === "Bosco, You're The Best").unlocked = 1;}
+
+  //You've completed 10 Solo missions. Most impressive
+  if (statList.find(a => a.name === "Solo Missions Completed").driller +
+     statList.find(a => a.name === "Solo Missions Completed").engi +
+     statList.find(a => a.name === "Solo Missions Completed").gunner +
+     statList.find(a => a.name === "Solo Missions Completed").scout >= 10){
+  achList.find(a => a.name === "Lone Wolf").unlocked = 1;}
+  
+  //deposit 5 error cubes
+  if (errorCube >= 5){
+  achList.find(a => a.name === "What Are These Things?").unlocked = 1;}
+
+  //fix 50 mini mules 
+  if (statList.find(a => a.name === "Salvage Operations").driller +
+     statList.find(a => a.name === "Salvage Operations").engi +
+     statList.find(a => a.name === "Salvage Operations").gunner +
+     statList.find(a => a.name === "Salvage Operations").scout >= 25){
+  achList.find(a => a.name === "Mini Fixer").unlocked = 1;}
+
+  console.log(achList);
 
   //Start section for processing custom awards based on stats (not codes)
   
