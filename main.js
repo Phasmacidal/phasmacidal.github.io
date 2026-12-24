@@ -1437,12 +1437,12 @@ function updateAchievementPicker(){
   achBoxDiv.innerHTML += "<fieldset><legend>What achievements do you have?</legend>";
   for (const achEntry in achList){
     console.log(achList[achEntry]);
-    if (achList[achEntry].unlocked){
+    if (achList[achEntry].unlocked != 0){
       achBoxDiv.innerHTML += "<label><input type='checkbox' name='achPick[]' value=" + achList[achEntry].name.replace("'","")
-        + "checked><img src=./assets/AchievementIcons/" + achList[achEntry].image + "height:'32px' width: '32px'>" + achList[achEntry].name + "</label><br>";
+        + "checked><img src='./assets/AchievementIcons/" + achList[achEntry].image + "' height:'32px' width: '32px'>" + achList[achEntry].name + "</label><br>";
     } else {
       achBoxDiv.innerHTML += "<label><input type='checkbox' name='achPick[]' value=" + achList[achEntry].name.replace("'","")
-        + "><img src=./assets/AchievementIcons/" + achList[achEntry].image + "height:'32px' width: '32px'>" + achList[achEntry].name + "</label><br>";
+        + "><img src='./assets/AchievementIcons/" + achList[achEntry].image + "' height:'32px' width: '32px'>" + achList[achEntry].name + "</label><br>";
     }
   }
   achBoxDiv.innerHTML +="</fieldset>";
