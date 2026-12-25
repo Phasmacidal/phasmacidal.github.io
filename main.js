@@ -1564,7 +1564,7 @@ function getNestedValue(JSONPass, NameStack){
 }
 
 //recreate the achievement picker list with the current info
-function updateAchievementPicker(){
+function createAchievementPicker(){
   var achBoxDiv = document.getElementById('achBox');
   achBoxDiv.innerHTML = "";
 
@@ -1601,7 +1601,7 @@ function updateAchievementPicker(){
 }//end ach pick update
 
 //recreate the dlc picker list with the current info
-function updateDlcPicker(){
+function createDlcPicker(){
   var dlcBoxDiv = document.getElementById('dlcBox');
   dlcBoxDiv.innerHTML = "";
 
@@ -2055,8 +2055,8 @@ function parseSavJson(filename, jsonFile){
   achList.find(a => a.name === "Mini Fixer").unlocked = 1;}
 
   //console.log(achList);
-  updateAchievementPicker();
-  updateDlcPicker();
+  createAchievementPicker();
+  createDlcPicker();
   
   //Start section for processing custom awards based on stats (not codes)
   
