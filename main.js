@@ -1499,7 +1499,8 @@ function updateAchievementPicker(){
   var achBoxDiv = document.getElementById('achBox');
   achBoxDiv.innerHTML = "";
 
-  let html = "<fieldset><legend>What achievements do you have?</legend><div class='twoColGrid'>";
+  let html = "<fieldset id='achPicker'><legend>4. What achievements do you have? (Some are filled in from save data)</legend>";
+  html += "<label><input type='checkbox' id='toggleACH'>Select All</label><br><div class='twoColGrid'>"
 
   for (const achEntry in achList) {
     const isChecked = achList[achEntry].unlocked != 0 ? "checked" : "";
@@ -1511,6 +1512,13 @@ function updateAchievementPicker(){
   }
   html += "</div></fieldset>";
   achBoxDiv.innerHTML += html;
+
+  const fieldset = document.getElementById('achPicker');
+  const toggleAll = document.getElementById('toggleACH');
+  toggleAll.addEventListener('change', (e) => {
+    const checkboxes = fieldset.querySelectorAll('input[type="checkbox"]:not(#toggleACH)');
+    checkboxes.forEach(cb => cb.checked = e.target.checked);
+  });
   
 }//end ach pick update
 
@@ -1519,7 +1527,8 @@ function updateDlcPicker(){
   var dlcBoxDiv = document.getElementById('dlcBox');
   dlcBoxDiv.innerHTML = "";
 
-  let html = "<fieldset><legend>What DLCs do you have?</legend><div class='twoColGrid'>";
+  let html = "<fieldset id='dlcPicker'><legend>5. What DLCs do you have?</legend>";
+  html += "<label><input type='checkbox' id='toggleDLC'> Select All</label><br><div class='twoColGrid'>"
 
   for (const dlcEntry in dlcList) {
     const isChecked = dlcList[dlcEntry].unlocked != 0 ? "checked" : "";
@@ -1530,6 +1539,13 @@ function updateDlcPicker(){
   }
   html += "</div></fieldset>";
   dlcBoxDiv.innerHTML += html;
+
+  const fieldset = document.getElementById('dlcPicker');
+  const toggleAll = document.getElementById('toggleDLC');
+  toggleAll.addEventListener('change', (e) => {
+    const checkboxes = fieldset.querySelectorAll('input[type="checkbox"]:not(#toggleDLC)');
+    checkboxes.forEach(cb => cb.checked = e.target.checked);
+  });
   
 }//end dlc pick update
   
