@@ -29,7 +29,7 @@ var achList = [
         name: "Advanced Robotics",
         image: "Achievement_AdvancedRobotics.png",
         unlocked: 0,
-        color: " " #fbcf27""
+        color: " #fbcf27"
     },
     {
         name: "Approved Greenbeard",
