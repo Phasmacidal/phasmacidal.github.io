@@ -50,8 +50,14 @@ h1 {
 }
 input[type="checkbox"] {
   accent-color: #29e823;
-  width: 16px;
-  height: 16px;
+  cursor: pointer;
+}
+input[type="text"] {
+  accent-color: #fbcf27;
+  cursor: pointer;
+}
+input[type="number"] {
+  accent-color: #fbcf27;
   cursor: pointer;
 }
 #canvasArea{
