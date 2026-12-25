@@ -31,7 +31,8 @@ body {
   box-sizing: border-box;
   overflow: hidden;
   border-bottom: 5px solid #3e4950;
-  align-items: center
+  align-items: center;
+  gap: 16px;
 }
 h1 {
   font-family: 'DRGTitle';
