@@ -1588,6 +1588,15 @@ function updateAchievementPicker(){
     const checkboxes = fieldset.querySelectorAll('input[type="checkbox"]:not(#toggleACH)');
     checkboxes.forEach(cb => cb.checked = e.target.checked);
   });
+  fieldset.addEventListener('change', (event) => {
+    const changedBox = event.target;
+    const lookingFor = changedBox.parentElement.textContent.trim();
+    if(changedBox.checked){
+      achList.find(a => a.name === lookingFor).unlocked = 1;
+    } else {
+      achList.find(a => a.name === lookingFor).unlocked = 0;
+    }
+  });
   
 }//end ach pick update
 
@@ -1614,6 +1623,16 @@ function updateDlcPicker(){
   toggleAll.addEventListener('change', (e) => {
     const checkboxes = fieldset.querySelectorAll('input[type="checkbox"]:not(#toggleDLC)');
     checkboxes.forEach(cb => cb.checked = e.target.checked);
+  });
+  fieldset.addEventListener('change', (event) => {
+    const changedBox = event.target;
+    const lookingFor = changedBox.parentElement.textContent.trim();
+    if(changedBox.checked){
+      dlcList.find(a => a.name === lookingFor).unlocked = 1;
+    } else {
+      dlcList.find(a => a.name === lookingFor).unlocked = 0;
+    }
+
   });
   
 }//end dlc pick update
