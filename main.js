@@ -28,347 +28,416 @@ var achList = [
     {
         name: "Advanced Robotics",
         image: "Achievement_AdvancedRobotics.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Approved Greenbeard",
         image: "Achievement_ApprovedGreenbeard.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Barrel Kicker",
         image: "Achievement_BarrelKicker.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Barrel Rider",
         image: "Achievement_BarrelRider.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Big Game Hunter",
         image: "Achievement_BigGameHunter.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Big Spender",
         image: "Achievement_BigSpender.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Bosco, You're The Best",
         image: "Achievement_BoscoYoureTheBest.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Bring Your A-Game",
         image: "Achievement_BringYourA-Game.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Car Pool",
         image: "Achievement_CarPool.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Consistent Performance",
         image: "Achievement_ConsistentPerformance.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Corporate Climber",
         image: "Achievement_CorporateClimber.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Darwin Award",
         image: "Achievement_DarwinAward.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Deep For Speed",
         image: "Achievement_DeepForSpeed.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Designated Decoy",
         image: "Achievement_DesignatedDecoy.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Disc Jockey",
         image: "Achievement_DiscJockey.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Drill-by Shooting",
         image: "Achievement_Drill-byShooting.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Elite Diver",
         image: "Achievement_EliteDiver.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Employee Of The Month",
         image: "Achievement_EmployeeOfTheMonth.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Expert Miner",
         image: "Achievement_ExpertMiner.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Exploring My Options",
         image: "Achievement_ExploringMyOptions.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Farmer",
         image: "Achievement_Farmer.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Feelin' Perky",
         image: "Achievement_FeelinPerky.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Foreign Objects in the Launch Bay",
         image: "Achievement_ForeignObjectsInTheLaunchBay.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Full Team Ahead",
         image: "Achievement_FullTeamAhead.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Going Deeper",
         image: "Achievement_GoingDeeper.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Going Lethal",
         image: "Achievement_GoingLethal.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Gold-Tier Employee",
         image: "Achievement_Gold-TierEmployee.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Good Shepherd",
         image: "Achievement_GoodShepherd.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Happy Feet",
         image: "Achievement_HappyFeet.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Hat Trick",
         image: "Achievement_HatTrick.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Hi Ho, Silver - Away!",
         image: "Achievement_HiHoSilver-Away.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Hit 'em Where It Hurts",
         image: "Achievement_HitemWhereItHurts.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "If Only I Got Paid For This...",
         image: "Achievement_IfOnlyIGotPaidForThis.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "I Like It Down Here",
         image: "Achievement_ILikeItDownHere.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "It's My Party",
         image: "Achievement_ItsMyParty.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Jeweler",
         image: "Achievement_Jeweler.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Just Another Bug Hunt",
         image: "Achievement_JustAnotherBugHunt.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Karl Would Be Proud",
         image: "Achievement_KarlWouldBeProud.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Legendary-Team",
         image: "Achievement_Legendary-Team.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Legendary Miner",
         image: "Achievement_LegendaryMiner.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Like A Well-Oiled Machine",
         image: "Achievement_LikeAWell-OiledMachine.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Lone Wolf",
         image: "Achievement_LoneWolf.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Management Approves",
         image: "Achievement_ManagementApproves.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Miner",
         image: "Achievement_Miner.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Mini Fixer",
         image: "Achievement_MiniFixer.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Movin' On Up",
         image: "Achievement_MovinOnUp.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Mustacho",
         image: "Achievement_Mustacho.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Mutated Scavenger",
         image: "Achievement_MutatedScavenger.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Now We Have A BET-C",
         image: "Achievement_NowWeHaveABET-C.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Party Time!",
         image: "Achievement_PartyTime.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Performance Matters",
         image: "Achievement_PerformanceMatters.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Pest Control",
         image: "Achievement_PestControl.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Pro-Team",
         image: "Achievement_Pro-Team.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Prospector",
         image: "Achievement_Prospector.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Rock Solid",
         image: "Achievement_RockSolid.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Roller Coaster",
         image: "Achievement_RollerCoaster.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "See You Later, Detonator!",
         image: "Achievement_SeeYouLaterDetonator.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Self Control",
         image: "Achievement_SelfControl.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Silver-Tier Employee",
         image: "Achievement_Silver-TierEmployee.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "State Of The Art",
         image: "Achievement_StateOfTheArt.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Stepping It Up",
         image: "Achievement_SteppingItUp.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "That's Not How You Play This Game",
         image: "Achievement_ThatsNotHowYouPlayThisGame.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "The A-Team",
         image: "Achievement_TheA-Team.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Thick-Skinned",
         image: "Achievement_Thick-Skinned.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Time Well Spent",
         image: "Achievement_TimeWellSpent.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Total Makeover",
         image: "Achievement_TotalMakeover.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     },
     {
         name: "Veteran Diver",
         image: "Achievement_VeteranDiver.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "What Are These Things?",
         image: "Achievement_WhatAreTheseThings.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #8934eb
     },
     {
         name: "Without A Paddle",
         image: "Achievement_WithoutAPaddle.png",
-        unlocked: 0
+        unlocked: 0,
+        color: #fbcf27
     }
 ];
 
@@ -1499,15 +1568,15 @@ function updateAchievementPicker(){
   var achBoxDiv = document.getElementById('achBox');
   achBoxDiv.innerHTML = "";
 
-  let html = "<fieldset id='achPicker'><legend>4. What achievements do you have? (Some are filled in from save data)</legend>";
-  html += "<label><input type='checkbox' id='toggleACH'>Select All</label><br><div class='twoColGrid'>"
+  let html = "<fieldset id='achPicker'><legend>4. What achievements do you have? <span style='color:#8934eb'> (Some are filled in from save data)</span></legend>";
+  html += "<label><input type='checkbox' id='toggleACH'>Select All</label><br><br><div class='twoColGrid'>"
 
   for (const achEntry in achList) {
     const isChecked = achList[achEntry].unlocked != 0 ? "checked" : "";
     html += `<label>
       <input type='checkbox' name='achPick[]' ${isChecked}>
       <img src='./assets/AchievementIcons/${achList[achEntry].image}' style='height:16px'>
-      ${achList[achEntry].name}
+      <span style='color:${achList[achEntry].color}'${achList[achEntry].name}</span>
     </label>`;
   }
   html += "</div></fieldset>";
@@ -1528,7 +1597,7 @@ function updateDlcPicker(){
   dlcBoxDiv.innerHTML = "";
 
   let html = "<fieldset id='dlcPicker'><legend>5. What DLCs do you have?</legend>";
-  html += "<label><input type='checkbox' id='toggleDLC'> Select All</label><br><div class='twoColGrid'>"
+  html += "<label><input type='checkbox' id='toggleDLC'> Select All</label><br><br><div class='twoColGrid'>"
 
   for (const dlcEntry in dlcList) {
     const isChecked = dlcList[dlcEntry].unlocked != 0 ? "checked" : "";
