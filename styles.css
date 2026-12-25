@@ -50,6 +50,11 @@ body {
   box-sizing: border-box;
   overflow: hidden;
 }
+#playerCard{
+  max-width: 80%;
+  min-width: 80%;
+  aspect-ratio: 16 / 9;
+}
 #infoBar{
   min-width: 100%;
   min-height: 5vh;
