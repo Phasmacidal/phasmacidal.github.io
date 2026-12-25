@@ -19,20 +19,21 @@ body {
 }
 .container{
   display: flex;
-  min-height: 92vh;
+  min-height: 85vh;
   min-width: 100%;
 }
 #topBar{
   min-width: 100%;
-  min-height: 3vh;
+  min-height: 10vh;
   background-color: #c58d20;
   box-sizing: border-box;
   overflow: hidden;
+  border-bottom: 5px solid #3e4950;
 }
 #inputArea{
   min-width: 30%;
   min-height: 100%;
-  max-height: 92vh;
+  max-height: 85vh;
   box-sizing: border-box;
   overflow-x: hidden;
   overflow-y: scroll;
@@ -46,7 +47,6 @@ body {
   background-color: #121c13;
   box-sizing: border-box;
   overflow: hidden;
-  border: 2px solid #3e4950;
 }
 #infoBar{
   min-width: 100%;
@@ -54,6 +54,7 @@ body {
   background-color: #c58d20;
   box-sizing: border-box;
   overflow: hidden;
+  border-top: 5px solid #3e4950;
 }
 
 .twoColGrid {
