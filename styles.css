@@ -47,6 +47,12 @@ h1 {
   background-color: #121c13;
   color: #fbcf27;
 }
+input[type="checkbox"] {
+  accent-color: #29e823;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
 #canvasArea{
   min-width: 70%;
   min-height: 100%;
