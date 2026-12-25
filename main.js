@@ -1591,6 +1591,7 @@ function createAchievementPicker(){
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
     const lookingFor = changedBox.parentElement.textContent.trim();
+    console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
     if(changedBox.checked){
       achList.find(a => a.name === lookingFor).unlocked = 1;
     } else {
@@ -1627,6 +1628,7 @@ function createDlcPicker(){
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
     const lookingFor = changedBox.parentElement.textContent.trim();
+    console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
     if(changedBox.checked){
       dlcList.find(a => a.name === lookingFor).unlocked = 1;
     } else {
