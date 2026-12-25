@@ -1391,7 +1391,7 @@ var awards = {
   }
 };
 
-var dlcList = {
+var dlcList = [
   {
     "name": "Dark Future",
     "unlocked": 0,
@@ -1452,7 +1452,7 @@ var dlcList = {
     "name": "Content Creator Partner Pack",
     "unlocked": 0,
   }
-};
+];
 
 
 //STAT VARS END
