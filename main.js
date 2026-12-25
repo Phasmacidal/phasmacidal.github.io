@@ -1390,6 +1390,71 @@ var awards = {
     description: "Mushroom.",
   }
 };
+
+var dlcList = {
+  {
+    "name": "Dark Future",
+    "unlocked": 0,
+  },
+  {
+    "name": "MegaCorp",
+    "unlocked": 0,
+  },
+  {
+    "name": "Roughneck",
+    "unlocked": 0,
+  },
+  {
+    "name": "Dawn of the Dread",
+    "unlocked": 0,
+  },
+  {
+    "name": "Rival Tech",
+    "unlocked": 0,
+  },
+  {
+    "name": "Robot Rebellion",
+    "unlocked": 0,
+  },
+  {
+    "name": "BioHazard",
+    "unlocked": 0,
+  },
+  {
+    "name": "Decontaminator",
+    "unlocked": 0,
+  },
+  {
+    "name": "Order of the Deep",
+    "unlocked": 0,
+  },
+  {
+    "name": "Skullcrusher",
+    "unlocked": 0,
+  },
+  {
+    "name": "Relic Raider",
+    "unlocked": 0,
+  },
+  {
+    "name": "Rocked and Loaded",
+    "unlocked": 0,
+  },
+  {
+    "name": "Supporter Upgrade",
+    "unlocked": 0,
+  },
+  {
+    "name": "Supporter II Upgrade",
+    "unlocked": 0,
+  },
+  {
+    "name": "Content Creator Partner Pack",
+    "unlocked": 0,
+  }
+};
+
+
 //STAT VARS END
 
 
@@ -1448,6 +1513,26 @@ function updateAchievementPicker(){
   achBoxDiv.innerHTML += html;
   
 }//end ach pick update
+
+//recreate the dlc picker list with the current info
+function updateDlcPicker(){
+  var dlcBoxDiv = document.getElementById('dlcBox');
+  dlcBoxDiv.innerHTML = "";
+
+  let html = "<fieldset><legend>What DLCs do you have?</legend><div class='twoColGrid'>";
+
+  for (const dlcEntry in dlcList) {
+    const isChecked = dlcList[dlcEntry].unlocked != 0 ? "checked" : "";
+    html += `<label>
+      <input type='checkbox' name='dlcPick[]' ${isChecked}>
+      ${dlcList[dlcEntry].name}
+    </label>`;
+  }
+  html += "</div></fieldset>";
+  dlcBoxDiv.innerHTML += html;
+  
+}//end dlc pick update
+  
 
 function parseSavJson(filename, jsonFile){
     console.log("Starting file parse...");
@@ -1867,6 +1952,7 @@ function parseSavJson(filename, jsonFile){
 
   //console.log(achList);
   updateAchievementPicker();
+  updateDlcPicker();
   
   //Start section for processing custom awards based on stats (not codes)
   
