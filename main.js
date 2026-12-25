@@ -1592,6 +1592,9 @@ function createAchievementPicker(){
     const changedBox = event.target;
     const lookingFor = changedBox.parentElement.textContent.trim();
     console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
+    if(lookingFor == "Select All"){
+      return;
+    }
     if(changedBox.checked){
       achList.find(a => a.name === lookingFor).unlocked = 1;
     } else {
@@ -1629,6 +1632,9 @@ function createDlcPicker(){
     const changedBox = event.target;
     const lookingFor = changedBox.parentElement.textContent.trim();
     console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
+    if(lookingFor == "Select All"){
+      return;
+    }
     if(changedBox.checked){
       dlcList.find(a => a.name === lookingFor).unlocked = 1;
     } else {
