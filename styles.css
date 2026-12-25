@@ -33,6 +33,7 @@ body {
   border-bottom: 5px solid #3e4950;
   align-items: center;
   gap: 16px;
+  padding-left: 10px;
 }
 h1 {
   font-family: 'DRGTitle';

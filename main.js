@@ -1576,7 +1576,7 @@ function updateAchievementPicker(){
     html += `<label>
       <input type='checkbox' name='achPick[]' ${isChecked}>
       <img src='./assets/AchievementIcons/${achList[achEntry].image}' style='height:16px'>
-      <span style='color:${achList[achEntry].color}'${achList[achEntry].name}</span>
+      <span style='color:${achList[achEntry].color}'>${achList[achEntry].name}</span>
     </label>`;
   }
   html += "</div></fieldset>";
