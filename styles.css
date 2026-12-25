@@ -26,6 +26,7 @@ body {
   min-width: 100%;
   min-height: 10vh;
   max-height: 10vh;
+  display: flex;
   background-color: #c58d20;
   box-sizing: border-box;
   overflow: hidden;
