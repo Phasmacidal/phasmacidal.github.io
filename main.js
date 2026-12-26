@@ -1587,6 +1587,16 @@ function createAchievementPicker(){
   toggleAll.addEventListener('change', (e) => {
     const checkboxes = fieldset.querySelectorAll('input[type="checkbox"]:not(#toggleACH)');
     checkboxes.forEach(cb => cb.checked = e.target.checked);
+    for (const checkEntry in checkboxes){
+      const changedBox = checkboxes[checkEntry];
+      const lookingFor = changedBox.parentElement.textContent.trim();
+      console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
+      if(changedBox.checked){
+      achList.find(a => a.name === lookingFor).unlocked = 1;
+      } else {
+      achList.find(a => a.name === lookingFor).unlocked = 0;
+      }
+    }
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
@@ -1627,6 +1637,17 @@ function createDlcPicker(){
   toggleAll.addEventListener('change', (e) => {
     const checkboxes = fieldset.querySelectorAll('input[type="checkbox"]:not(#toggleDLC)');
     checkboxes.forEach(cb => cb.checked = e.target.checked);
+    for (const checkEntry in checkboxes){
+      const changedBox = checkboxes[checkEntry];
+      const lookingFor = changedBox.parentElement.textContent.trim();
+      console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
+      if(changedBox.checked){
+      dlcList.find(a => a.name === lookingFor).unlocked = 1;
+      } else {
+      dlcList.find(a => a.name === lookingFor).unlocked = 0;
+      }
+    }
+
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
