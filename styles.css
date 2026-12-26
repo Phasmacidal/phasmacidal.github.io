@@ -93,7 +93,6 @@ input[type="number"] {
   width: 15%;
   aspect-ratio: cos(30deg);
   clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
-  translate: 20% -30%;
   display: grid;
   place-items: center;
 }
@@ -102,7 +101,7 @@ input[type="number"] {
 }
 #cardPlayerTitle{
   font-family: 'DRGTitle';
-  font-size: clamp(1rem, 15cqw, 8rem);
+  font-size: clamp(1rem, 10cqw, 8rem);
   color:#ffffff;
   min-width: 80%;
   max-width: 80%;
@@ -127,6 +126,8 @@ input[type="number"] {
 #cardTitleBarSegment{
   min-width: 100%;
   max-width: 100%;
+  translate: 20% -30%;
+  grid-template-columns: repeat(3, 1fr);
 }
 #cardAchievementSegment{
   min-width: 98%;
