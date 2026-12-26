@@ -87,10 +87,10 @@ input[type="number"] {
 }
 #cardTopBarHexagon{
   background-color: #045f8f;
-  width: 100px;
+  width: 20%;
   aspect-ratio: cos(30deg);
   clip-path: polygon(-50% 50%, 50% 100%, 150% 50%, 50% 0);
-  translate: 20px -40px;
+  translate: 5% -10%;
   display: grid;
   place-items: center;
 }
@@ -100,6 +100,13 @@ input[type="number"] {
   max-width: 100%;
   min-height: 8%;
   max-height: 8%;
+}
+#cardMainSegment{
+  min-width: 100%;
+  max-width: 100%;
+  min-height: 78%;
+  max-height: 78%;
+  background-color: #011ca2;
 }
 #infoBar{
   min-width: 100%;
