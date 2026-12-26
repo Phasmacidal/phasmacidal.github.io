@@ -1684,6 +1684,7 @@ function createDlcPicker(){
 function forceUpdateCard(){
   updateCardAchievements();
   updateCardPayerName();
+  updateSeasonSegment();
 }
 
 function updateCardAchievements(){
@@ -1707,6 +1708,42 @@ function updateCardPayerName(){
   const playerTitleDiv = document.getElementById("cardPlayerTitle");
   const playerName = document.getElementById("playerNameInput").value;
   playerTitleDiv.innerHTML = playerName;
+}
+
+function updateSeasonSegment(){
+  const seasonSegment = document.getElementById("cardSeasonSegment");
+  seasonSegment.innerHTML = "";
+
+  const seasonImg;
+  const seasonEntry;
+
+  seasonImg = document.createElement("img");
+  seasonImg.src = "./assets/Season Plates/Season01_Logo.png";
+  seasonSegment.appendChild(seasonImg);
+
+  seasonImg = document.createElement("img");
+  seasonImg.src = "./assets/Season Plates/Season02_Logo.png";
+  seasonSegment.appendChild(seasonImg);
+
+  seasonImg = document.createElement("img");
+  seasonImg.src = "./assets/Season Plates/Season03_Logo.png";
+  seasonSegment.appendChild(seasonImg);
+
+  seasonImg = document.createElement("img");
+  seasonImg.src = "./assets/Season Plates/Season04_Logo.png";
+  seasonSegment.appendChild(seasonImg);
+
+  seasonImg = document.createElement("img");
+  seasonImg.src = "./assets/Season Plates/Season05_Logo.png";
+  seasonSegment.appendChild(seasonImg);
+
+  seasonImg = document.createElement("img");
+  seasonImg.src = "./assets/Season Plates/Season06_Logo.png";
+  seasonSegment.appendChild(seasonImg);
+
+  seasonImg = document.createElement("img");
+  seasonImg.src = "./assets/Season Plates/Icon_Season07_Logo.png";
+  seasonSegment.appendChild(seasonImg);
 }
   
 
@@ -2130,7 +2167,7 @@ function parseSavJson(filename, jsonFile){
   createAchievementPicker();
   updateCardAchievements();
   createDlcPicker();
-  
+  updateSeasonSegment();
   //Start section for processing custom awards based on stats (not codes)
   
   
