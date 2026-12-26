@@ -1686,6 +1686,7 @@ function forceUpdateCard(){
   updateCardPayerName();
   updateSeasonSegment();
   updateClassSegment();
+  updateResourceSegment();
 }
 
 function updateCardAchievements(){
@@ -1811,6 +1812,90 @@ function updateClassSegment(){
   classSegment.appendChild(classEntry);
 }
   
+function updateResourceSegment(){
+  const resourceSegment = document.getElementById("cardResourceSegment");
+  resourceSegment.innerHTML = "";
+
+  var resIcon;
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Credit.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += credits + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Magnite_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += magnite + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Bismor_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += bismor + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Croppa_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += croppa + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Enor_pearl_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += enor + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Jadiz_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += jadiz + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Umanite_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += umanite + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Unknown_artifact_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += errorCube + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Barley_bulb_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += barleyBulb + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Malt_star_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += maltStar + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Starch_nut_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += starchNut + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Yeast_cone_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += yeastCone + " ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Overclock_core_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment += blankOC + " ";
+}
 
 function parseSavJson(filename, jsonFile){
     console.log("Starting file parse...");
@@ -2237,7 +2322,7 @@ function parseSavJson(filename, jsonFile){
   createDlcPicker();
   updateSeasonSegment();
   updateClassSegment();
-  
+  updateResourceSegment();
   
   
 }//end parse

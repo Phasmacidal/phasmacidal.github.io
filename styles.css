@@ -156,6 +156,13 @@ input[type="number"] {
   grid-template-columns: repeat(4, 1fr);
   display: grid;
 }
+#cardResourceSegment{
+  min-width: 100%;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 #cardMainSegment{
   min-width: 100%;
   max-width: 100%;
