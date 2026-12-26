@@ -1603,6 +1603,9 @@ function createAchievementPicker(){
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
+    if(changedBox.id == "toggleACH"){
+        return;
+    }
     const lookingFor = changedBox.parentElement.textContent.trim();
     console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
     if(lookingFor == "Select All"){
@@ -1657,11 +1660,11 @@ function createDlcPicker(){
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
+    if(changedBox.id == "toggleDLC"){
+        return;
+    }
     const lookingFor = changedBox.parentElement.textContent.trim();
     console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
-    if(lookingFor == "Select All"){
-      return;
-    }
     if(changedBox.checked){
       dlcList.find(a => a.name === lookingFor).unlocked = 1;
     } else {
