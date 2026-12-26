@@ -113,6 +113,7 @@ input[type="number"] {
   min-height: 8%;
   max-height: 8%;
   border-top: 5px solid;
+  align-content: center;
 }
 #cardBottomBar.default{
   background-color: #c58d20;
@@ -121,6 +122,7 @@ input[type="number"] {
 #cardBottomCredit{
   color:#000000;
   float: right;
+  margin-right: 2%;
 }
 #cardMainSegment{
   min-width: 100%;
