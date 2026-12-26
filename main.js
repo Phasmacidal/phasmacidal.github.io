@@ -1891,7 +1891,13 @@ function updateResourceSegment(){
   resourceSegment.innerHTML += yeastCone + "    ";
 
   resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Overclock_core_icon.png";
+  resIcon.src = "./assets/Resource Icons/Phazyonite_icon.png";
+  resIcon.style.width = "20px";
+  resourceSegment.appendChild(resIcon);
+  resourceSegment.innerHTML += phazyonite + "    ";
+
+  resIcon = document.createElement("img");
+  resIcon.src = "./assets/Resource Icons/Matrix_core_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
   resourceSegment.innerHTML += blankOC + "    ";
