@@ -1589,6 +1589,7 @@ function createAchievementPicker(){
     checkboxes.forEach(cb => cb.checked = e.target.checked);
     for (const checkEntry in checkboxes){
       const changedBox = checkboxes[checkEntry];
+      console.log(changedBox.id);
       if(changedBox.id == "toggleACH"){
         continue;
       }
@@ -1646,6 +1647,7 @@ function createDlcPicker(){
     checkboxes.forEach(cb => cb.checked = e.target.checked);
     for (const checkEntry in checkboxes){
       const changedBox = checkboxes[checkEntry];
+      console.log(changedBox.id);
       if(changedBox.id == "toggleDLC"){
         continue;
       }
