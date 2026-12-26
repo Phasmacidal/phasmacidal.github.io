@@ -1762,7 +1762,7 @@ function updateSeasonSegment(){
     seasonEntry.innerHTML += seasonlvls[seasonNum] + " ";
     seasonEntry.style.justifyContent = "center";
     seasonEntry.style.alignItems = "center";
-    seasonEntry.style.paddingLeft = "2%";
+    seasonEntry.style.paddingLeft = "5%";
     seasonImg = document.createElement("img");
     seasonImg.src = "./assets/Season Plates/Scrip_0"+(seasonNum+1)+"_icon.png";
     seasonImg.style.width = "20px";
