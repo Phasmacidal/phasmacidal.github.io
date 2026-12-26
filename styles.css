@@ -124,6 +124,10 @@ input[type="number"] {
   float: right;
   margin-right: 2%;
 }
+#cardTitleBarSegment{
+  min-width: 100%;
+  max-width: 100%;
+}
 #cardMainSegment{
   min-width: 100%;
   max-width: 100%;
