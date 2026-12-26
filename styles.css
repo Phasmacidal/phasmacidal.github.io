@@ -78,6 +78,28 @@ input[type="number"] {
   margin-left: 5%;
   background-color: #ffffff;
 }
+#cardTopBar{
+  background-color: #045f8f;
+  min-width: 100%;
+  max-width: 100%;
+  min-height: 8%;
+  max-height: 8%;
+}
+#cardTopBarHexagon{
+  background-color: #045f8f;
+  width: 120px;
+  aspect-ratio: cos(30deg);
+  clip-path: polygon(-50% 50%, 50% 100%, 150% 50%, 50% 0);
+  display: grid;
+  place-items: center;
+}
+#cardBottomBar{
+  background-color: #045f8f;
+  min-width: 100%;
+  max-width: 100%;
+  min-height: 5%;
+  max-height: 5%;
+}
 #infoBar{
   min-width: 100%;
   min-height: 5vh;
