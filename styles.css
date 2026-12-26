@@ -83,9 +83,12 @@ input[type="number"] {
   max-width: 100%;
   min-height: 15%;
   max-height: 15%;
+  z-index: 3;
+  border-bottom: 3px solid;
 }
 #cardTopBar.default{
   background-color: #c58d20;
+  border-color:#3e4950;
 }
 #cardTopBarHexagon{
   width: 20%;
@@ -94,24 +97,31 @@ input[type="number"] {
   translate: 20% -35%;
   display: grid;
   place-items: center;
+  z-index: 2;
+  border: 3px solid;
 }
 #cardTopBarHexagon.default{
   background-color: #c58d20;
+  border-color:#3e4950;
 }
 #cardBottomBar{
   min-width: 100%;
   max-width: 100%;
   min-height: 8%;
   max-height: 8%;
+  z-index: 2;
+  border-top: 3px solid;
 }
 #cardBottomBar.default{
   background-color: #c58d20;
+  border-color:#3e4950;
 }
 #cardMainSegment{
   min-width: 100%;
   max-width: 100%;
   min-height: 78%;
   max-height: 78%;
+  z-index: 1;
 }
 #cardMainSegment.default{
   background-color: #121c13;
