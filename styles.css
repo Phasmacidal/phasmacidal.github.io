@@ -83,7 +83,6 @@ input[type="number"] {
   max-width: 100%;
   min-height: 12%;
   max-height: 12%;
-  z-index: 10;
   border-bottom: 5px solid;
 }
 #cardTopBar.default{
@@ -97,9 +96,7 @@ input[type="number"] {
   translate: 20% -30%;
   display: grid;
   place-items: center;
-  z-index: 3;
   border: 5px solid;
-  position: relative
 }
 #cardTopBarHexaon.default{
   background-color: #c58d20;
@@ -110,7 +107,6 @@ input[type="number"] {
   max-width: 100%;
   min-height: 8%;
   max-height: 8%;
-  z-index: 2;
   border-top: 5px solid;
 }
 #cardBottomBar.default{
@@ -122,7 +118,6 @@ input[type="number"] {
   max-width: 100%;
   min-height: 81%;
   max-height: 81%;
-  z-index: 1;
 }
 #cardMainSegment.default{
   background-color: #121c13;
