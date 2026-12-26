@@ -1683,6 +1683,7 @@ function createDlcPicker(){
 
 function forceUpdateCard(){
   updateCardAchievements();
+  updateCardPayerName();
 }
 
 function updateCardAchievements(){
@@ -1700,6 +1701,12 @@ function updateCardAchievements(){
     }
     achSegment.appendChild(newAchSquare);
   }
+}
+
+function updateCardPayerName(){
+  const playerTitleDiv = document.getElementById("cardPlayerTitle");
+  const playerName = document.getElementById("playerNameInput").value;
+  playerTitleDiv.innerHTML = playerName;
 }
   
 
@@ -2130,3 +2137,6 @@ function parseSavJson(filename, jsonFile){
 }//end parse
 
 document.getElementById("savFileInput").addEventListener("change", loadSavFile);
+document.getElementById("playerNameInput").addEventListener("input", (event) => {
+  updateCardPayerName();
+});
