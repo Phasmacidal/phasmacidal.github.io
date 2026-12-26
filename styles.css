@@ -93,12 +93,13 @@ input[type="number"] {
 #cardTopBarHexagon{
   width: 15%;
   aspect-ratio: cos(30deg);
-  clip-path: polygon(-50% 50%, 50% 100%, 150% 50%, 50% 0);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
   translate: 20% -30%;
   display: grid;
   place-items: center;
   z-index: 3;
   border: 5px solid;
+  position: relative
 }
 #cardTopBarHexaon.default{
   background-color: #c58d20;
