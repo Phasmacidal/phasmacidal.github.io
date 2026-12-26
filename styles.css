@@ -102,7 +102,7 @@ input[type="number"] {
 }
 #cardPlayerTitle{
   font-family: 'DRGTitle';
-  font-size: clamp(1rem, 15cqw, 10rem);
+  font-size: clamp(1rem, 15cqw, 8rem);
   color:#ffffff;
   min-width: 80%;
   max-width: 80%;
@@ -149,6 +149,7 @@ input[type="number"] {
   max-width: 100%;
   min-height: 81%;
   max-height: 81%;
+  overflow: clip;
 }
 #cardMainSegment.default{
   background-color: #121c13;
