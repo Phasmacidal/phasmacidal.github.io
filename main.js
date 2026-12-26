@@ -1753,28 +1753,20 @@ function updateSeasonSegment(){
   seasonImg.style.width = "125px";
   seasonSegment.appendChild(seasonImg);
 
-  seasonImg = document.createElement("img");
-  seasonImg.src = "./assets/MiscImages/PP_icon.png";
-  seasonImg.style.width = "30px";
-
   for(let seasonNum = 0; seasonNum < 7; seasonNum++){
+    seasonImg = document.createElement("img");
+    seasonImg.src = "./assets/MiscImages/PP_icon.png";
+    seasonImg.style.width = "20px";
     seasonEntry = document.createElement("div");
     seasonEntry.appendChild(seasonImg);
     seasonEntry.innerHTML += seasonlvls[seasonNum];
     seasonEntry.style.justifyContent = "center";
     seasonEntry.style.alignItems = "center";
-    seasonSegment.appendChild(seasonEntry);
-  }
-
-  for(let seasonNum = 0; seasonNum < 7; seasonNum++){
     seasonImg = document.createElement("img");
     seasonImg.src = "./assets/Season Plates/Scrip_0"+(seasonNum+1)+"_icon.png";
-    seasonImg.style.width = "30px";
-    seasonEntry = document.createElement("div");
+    seasonImg.style.width = "20px";
     seasonEntry.appendChild(seasonImg);
     seasonEntry.innerHTML += seasonTrees[seasonNum][0] + "/" + seasonTrees[seasonNum][1];
-    seasonEntry.style.justifyContent = "center";
-    seasonEntry.style.alignItems = "center";
     seasonSegment.appendChild(seasonEntry);
   }
 
