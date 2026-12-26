@@ -1601,6 +1601,7 @@ function createAchievementPicker(){
       achList.find(a => a.name === lookingFor).unlocked = 0;
       }
     }
+    updateCardAchievements();
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
@@ -1618,6 +1619,7 @@ function createAchievementPicker(){
     } else {
       achList.find(a => a.name === lookingFor).unlocked = 0;
     }
+    updateCardAchievements();
   });
   
 }//end ach pick update
@@ -1678,6 +1680,24 @@ function createDlcPicker(){
   });
   
 }//end dlc pick update
+
+function forceUpdateCard(){
+  updateCardAchievements();
+}
+
+function updateCardAchievements(){
+  const achSegment = document.getElementById("cardAchievementSegment");
+  for (const achEntry in achList){
+    const achImg = achList[achEntry].image;
+    const achUnlock = achList[achEntry].unlocked;
+    const newAchSquare = document.createElement("img");
+    newAchSquare.src = achImg;
+    if(!achUnlock){
+      newAchSquare.style.opacity = "50%";
+    }
+    achSegment.appendChild(newAchSquare);
+  }
+}
   
 
 function parseSavJson(filename, jsonFile){
@@ -2098,6 +2118,7 @@ function parseSavJson(filename, jsonFile){
 
   //console.log(achList);
   createAchievementPicker();
+  updateCardAchievements();
   createDlcPicker();
   
   //Start section for processing custom awards based on stats (not codes)
