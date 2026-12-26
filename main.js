@@ -1685,6 +1685,7 @@ function forceUpdateCard(){
   updateCardAchievements();
   updateCardPayerName();
   updateSeasonSegment();
+  updateClassSegment();
 }
 
 function updateCardAchievements(){
@@ -1777,6 +1778,44 @@ function updateSeasonSegment(){
     seasonSegment.appendChild(seasonEntry);
   }
 
+}
+
+function updateClassSegment(){
+  const classSegment = document.getElementById("cardClassSegment");
+  classSegment.innerHTML = "";
+
+  var classIcon, classEntry;
+  classEntry = document.createElement("div");
+  classEntry.id = "drillerEntry";
+  classIcon = document.createElement("img");
+  classIcon.src = "./assets/ClassIcons/Driller_icon.png";
+  classIcon.style.width = "150px";
+  classEntry.appendChild(classIcon);
+  classSegment.appendChild(classEntry);
+
+  classEntry = document.createElement("div");
+  classEntry.id = "engineerEntry";
+  classIcon = document.createElement("img");
+  classIcon.src = "./assets/ClassIcons/Engineer_icon.png";
+  classIcon.style.width = "150px";
+  classEntry.appendChild(classIcon);
+  classSegment.appendChild(classEntry);
+
+  classEntry = document.createElement("div");
+  classEntry.id = "gunnerEntry";
+  classIcon = document.createElement("img");
+  classIcon.src = "./assets/ClassIcons/Gunner_icon.png";
+  classIcon.style.width = "150px";
+  classEntry.appendChild(classIcon);
+  classSegment.appendChild(classEntry);
+
+  classEntry = document.createElement("div");
+  classEntry.id = "scoutEntry";
+  classIcon = document.createElement("img");
+  classIcon.src = "./assets/ClassIcons/Scout_icon.png";
+  classIcon.style.width = "150px";
+  classEntry.appendChild(classIcon);
+  classSegment.appendChild(classEntry);
 }
   
 
@@ -2197,11 +2236,15 @@ function parseSavJson(filename, jsonFile){
   achList.find(a => a.name === "Mini Fixer").unlocked = 1;}
 
   //console.log(achList);
+
+  //Start section for processing custom awards based on stats (not codes)
+  //Show all the initial picker/preview stuff
   createAchievementPicker();
   updateCardAchievements();
   createDlcPicker();
   updateSeasonSegment();
-  //Start section for processing custom awards based on stats (not codes)
+  updateClassSegment();
+  
   
   
 }//end parse
