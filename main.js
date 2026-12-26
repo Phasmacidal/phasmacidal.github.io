@@ -1687,11 +1687,12 @@ function forceUpdateCard(){
 
 function updateCardAchievements(){
   const achSegment = document.getElementById("cardAchievementSegment");
+  achSegment.innerHTML = "";
   for (const achEntry in achList){
     const achImg = achList[achEntry].image;
     const achUnlock = achList[achEntry].unlocked;
     const newAchSquare = document.createElement("img");
-    newAchSquare.src = achImg;
+    newAchSquare.src = "./assets/AchievmentIcons/" + achImg;
     if(!achUnlock){
       newAchSquare.style.opacity = "50%";
     }
