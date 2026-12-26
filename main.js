@@ -1719,38 +1719,60 @@ function updateSeasonSegment(){
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season01_Logo.png";
-  seasonImg.style.width = "110px";
+  seasonImg.style.width = "125px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season02_Logo.png";
-  seasonImg.style.width = "110px";
+  seasonImg.style.width = "125px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season03_Logo.png";
-  seasonImg.style.width = "110px";
+  seasonImg.style.width = "125px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season04_Logo.png";
-  seasonImg.style.width = "110px";
+  seasonImg.style.width = "125px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season05_Logo.png";
-  seasonImg.style.width = "110px";
+  seasonImg.style.width = "125px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season06_Logo.png";
-  seasonImg.style.width = "110px";
+  seasonImg.style.width = "125px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Icon_Season7_Logo.png";
-  seasonImg.style.width = "110px";
+  seasonImg.style.width = "125px";
   seasonSegment.appendChild(seasonImg);
+
+  seasonImg = document.createElement("img");
+  seasonImg.src = "./assets/MiscImages/PP_icon.png";
+  seasonImg.style.width = "30px";
+
+  for(let seasonNum = 0; seasonNum < 7; seasonNum++){
+    seasonEntry = document.createElement("div");
+    seasonEntry.appendChild(seasonImg);
+    seasonEntry.innerHTML += seasonlvls[seasonNum];
+    seasonSegment.appendChild(seasonEntry);
+  }
+
+  for(let seasonNum = 0; seasonNum < 7; seasonNum++){
+    seasonImg = document.createElement("img");
+    seasonImg.src = "./assets/Season Plates/Scrip_0"+(seasonNum+1)+"_icon.png";
+    seasonImg.style.width = "30px";
+    seasonEntry = document.createElement("div");
+    seasonEntry.appendChild(seasonImg);
+    seasonEntry.innerHTML += seasonTrees[seasonNum][0] + "/" + seasonTrees[seasonNum][1]
+    seasonSegment.appendChild(seasonEntry);
+  }
+
 }
   
 
