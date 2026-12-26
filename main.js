@@ -1589,12 +1589,12 @@ function createAchievementPicker(){
     checkboxes.forEach(cb => cb.checked = e.target.checked);
     for (const checkEntry in checkboxes){
       const changedBox = checkboxes[checkEntry];
-      console.log(changedBox.id);
+      //console.log(changedBox.id);
       if(changedBox.id == "toggleACH" || changedBox.id == undefined){
         continue;
       }
       const lookingFor = changedBox.parentElement.textContent.trim();
-      console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
+      //console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
       if(changedBox.checked){
       achList.find(a => a.name === lookingFor).unlocked = 1;
       } else {
@@ -1604,12 +1604,12 @@ function createAchievementPicker(){
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
-    console.log(changedBox.id);
+    //console.log(changedBox.id);
     if(changedBox.id == "toggleACH" || changedBox.id == undefined){
         return;
     }
     const lookingFor = changedBox.parentElement.textContent.trim();
-    console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
+    //console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
     if(lookingFor == "Select All"){
       return;
     }
@@ -1647,12 +1647,12 @@ function createDlcPicker(){
     checkboxes.forEach(cb => cb.checked = e.target.checked);
     for (const checkEntry in checkboxes){
       const changedBox = checkboxes[checkEntry];
-      console.log(changedBox.id);
+      //console.log(changedBox.id);
       if(changedBox.id == "toggleDLC" || changedBox.id == undefined){
         continue;
       }
       const lookingFor = changedBox.parentElement.textContent.trim();
-      console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
+      //console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
       if(changedBox.checked){
       dlcList.find(a => a.name === lookingFor).unlocked = 1;
       } else {
@@ -1663,12 +1663,12 @@ function createDlcPicker(){
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
-    console.log(changedBox.id);
+    //console.log(changedBox.id);
     if(changedBox.id == "toggleDLC" || changedBox.id == undefined){
         return;
     }
     const lookingFor = changedBox.parentElement.textContent.trim();
-    console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
+    //console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
     if(changedBox.checked){
       dlcList.find(a => a.name === lookingFor).unlocked = 1;
     } else {
