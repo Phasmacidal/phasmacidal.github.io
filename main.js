@@ -1759,7 +1759,7 @@ function updateSeasonSegment(){
     seasonImg.style.width = "20px";
     seasonEntry = document.createElement("div");
     seasonEntry.appendChild(seasonImg);
-    seasonEntry.innerHTML += seasonlvls[seasonNum];
+    seasonEntry.innerHTML += seasonlvls[seasonNum] + " ";
     seasonEntry.style.justifyContent = "center";
     seasonEntry.style.alignItems = "center";
     seasonImg = document.createElement("img");
