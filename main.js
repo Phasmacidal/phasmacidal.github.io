@@ -1789,7 +1789,7 @@ function updateClassSegment(){
   classEntry.id = "drillerEntry";
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Driller_icon.png";
-  classIcon.style.width = "150px";
+  classIcon.style.width = "100px";
   classEntry.appendChild(classIcon);
   classSegment.appendChild(classEntry);
 
@@ -1797,7 +1797,7 @@ function updateClassSegment(){
   classEntry.id = "engineerEntry";
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Engineer_icon.png";
-  classIcon.style.width = "150px";
+  classIcon.style.width = "100px";
   classEntry.appendChild(classIcon);
   classSegment.appendChild(classEntry);
 
@@ -1805,7 +1805,7 @@ function updateClassSegment(){
   classEntry.id = "gunnerEntry";
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Gunner_icon.png";
-  classIcon.style.width = "150px";
+  classIcon.style.width = "100px";
   classEntry.appendChild(classIcon);
   classSegment.appendChild(classEntry);
 
@@ -1813,7 +1813,7 @@ function updateClassSegment(){
   classEntry.id = "scoutEntry";
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Scout_icon.png";
-  classIcon.style.width = "150px";
+  classIcon.style.width = "100px";
   classEntry.appendChild(classIcon);
   classSegment.appendChild(classEntry);
 }
