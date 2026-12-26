@@ -126,9 +126,9 @@ input[type="number"] {
   margin-right: 2%;
 }
 #cardTitleBarSegment{
-  min-width: 100%;
-  max-width: 100%;
   display: flex;
+  height: 0; 
+  overflow: visible;
 }
 #cardAchievementSegment{
   min-width: 98%;
@@ -154,7 +154,7 @@ input[type="number"] {
   max-width: 98%;
   margin-left: 1%;
   grid-template-columns: repeat(4, 1fr);
-  display: flex;
+  display: grid;
 }
 #cardMainSegment{
   min-width: 100%;
