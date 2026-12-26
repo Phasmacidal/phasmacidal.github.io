@@ -1692,7 +1692,7 @@ function updateCardAchievements(){
     const achImg = achList[achEntry].image;
     const achUnlock = achList[achEntry].unlocked;
     const newAchSquare = document.createElement("img");
-    newAchSquare.src = "./assets/AchievmentIcons/" + achImg;
+    newAchSquare.src = "./assets/AchievementIcons/" + achImg;
     if(!achUnlock){
       newAchSquare.style.opacity = "50%";
     }
