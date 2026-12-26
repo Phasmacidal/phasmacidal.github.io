@@ -1590,7 +1590,7 @@ function createAchievementPicker(){
     for (const checkEntry in checkboxes){
       const changedBox = checkboxes[checkEntry];
       console.log(changedBox.id);
-      if(changedBox.id == "toggleACH"){
+      if(changedBox.id == "toggleACH" || changedBox.id == undefined){
         continue;
       }
       const lookingFor = changedBox.parentElement.textContent.trim();
@@ -1605,7 +1605,7 @@ function createAchievementPicker(){
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
     console.log(changedBox.id);
-    if(changedBox.id == "toggleACH"){
+    if(changedBox.id == "toggleACH" || changedBox.id == undefined){
         return;
     }
     const lookingFor = changedBox.parentElement.textContent.trim();
@@ -1648,7 +1648,7 @@ function createDlcPicker(){
     for (const checkEntry in checkboxes){
       const changedBox = checkboxes[checkEntry];
       console.log(changedBox.id);
-      if(changedBox.id == "toggleDLC"){
+      if(changedBox.id == "toggleDLC" || changedBox.id == undefined){
         continue;
       }
       const lookingFor = changedBox.parentElement.textContent.trim();
@@ -1664,7 +1664,7 @@ function createDlcPicker(){
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
     console.log(changedBox.id);
-    if(changedBox.id == "toggleDLC"){
+    if(changedBox.id == "toggleDLC" || changedBox.id == undefined){
         return;
     }
     const lookingFor = changedBox.parentElement.textContent.trim();
