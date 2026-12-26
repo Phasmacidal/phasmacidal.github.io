@@ -1760,6 +1760,8 @@ function updateSeasonSegment(){
     seasonEntry = document.createElement("div");
     seasonEntry.appendChild(seasonImg);
     seasonEntry.innerHTML += seasonlvls[seasonNum];
+    seasonEntry.style.justifyContent = "center";
+    seasonEntry.style.alignItems = "center";
     seasonSegment.appendChild(seasonEntry);
   }
 
@@ -1769,7 +1771,9 @@ function updateSeasonSegment(){
     seasonImg.style.width = "30px";
     seasonEntry = document.createElement("div");
     seasonEntry.appendChild(seasonImg);
-    seasonEntry.innerHTML += seasonTrees[seasonNum][0] + "/" + seasonTrees[seasonNum][1]
+    seasonEntry.innerHTML += seasonTrees[seasonNum][0] + "/" + seasonTrees[seasonNum][1];
+    seasonEntry.style.justifyContent = "center";
+    seasonEntry.style.alignItems = "center";
     seasonSegment.appendChild(seasonEntry);
   }
 
