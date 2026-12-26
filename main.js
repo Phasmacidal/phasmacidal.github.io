@@ -1822,85 +1822,85 @@ function updateResourceSegment(){
   resIcon.src = "./assets/Resource Icons/Credit.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += credits + "    ";
+  resourceSegment.innerHTML += credits + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Magnite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += magnite + "    ";
+  resourceSegment.innerHTML += magnite + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Bismor_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += bismor + "    ";
+  resourceSegment.innerHTML += bismor + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Croppa_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += croppa + "    ";
+  resourceSegment.innerHTML += croppa + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Enor_pearl_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += enor + "    ";
+  resourceSegment.innerHTML += enor + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Jadiz_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += jadiz + "    ";
+  resourceSegment.innerHTML += jadiz + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Umanite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += umanite + "    ";
+  resourceSegment.innerHTML += umanite + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Unknown_artifact_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += errorCube + "    ";
+  resourceSegment.innerHTML += errorCube + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Barley_bulb_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += barleybulb + "    ";
+  resourceSegment.innerHTML += barleybulb + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Malt_star_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += maltStar + "    ";
+  resourceSegment.innerHTML += maltStar + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Starch_nut_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += starchNut + "    ";
+  resourceSegment.innerHTML += starchNut + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Yeast_cone_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += yeastCone + "    ";
+  resourceSegment.innerHTML += yeastCone + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Phazyonite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += phazyonite + "    ";
+  resourceSegment.innerHTML += phazyonite + " |   ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Matrix_core_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += blankOC + "    ";
+  resourceSegment.innerHTML += blankOC + " |   ";
 }
 
 function parseSavJson(filename, jsonFile){
