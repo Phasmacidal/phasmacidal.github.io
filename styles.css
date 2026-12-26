@@ -70,8 +70,8 @@ input[type="number"] {
   padding: 10px;
 }
 #playerCard{
-  max-width: 80%;
-  min-width: 80%;
+  max-width: 90%;
+  min-width: 90%;
   aspect-ratio: 16 / 9;
   border: 4px solid #000000;
   margin: 3%;
