@@ -106,6 +106,9 @@ input[type="number"] {
   color:#ffffff;
   min-width: 80%;
   max-width: 80%;
+  translate: 10% 0%;
+  overflow: clip;
+  white-space: nowrap; 
 }
 #cardBottomBar{
   min-width: 100%;
