@@ -1603,6 +1603,7 @@ function createAchievementPicker(){
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
+    console.log(changedBox.id);
     if(changedBox.id == "toggleACH"){
         return;
     }
@@ -1660,6 +1661,7 @@ function createDlcPicker(){
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
+    console.log(changedBox.id);
     if(changedBox.id == "toggleDLC"){
         return;
     }
