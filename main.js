@@ -1589,6 +1589,9 @@ function createAchievementPicker(){
     checkboxes.forEach(cb => cb.checked = e.target.checked);
     for (const checkEntry in checkboxes){
       const changedBox = checkboxes[checkEntry];
+      if(changedBox.id == "toggleACH"){
+        continue;
+      }
       const lookingFor = changedBox.parentElement.textContent.trim();
       console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
       if(changedBox.checked){
@@ -1639,6 +1642,9 @@ function createDlcPicker(){
     checkboxes.forEach(cb => cb.checked = e.target.checked);
     for (const checkEntry in checkboxes){
       const changedBox = checkboxes[checkEntry];
+      if(changedBox.id == "toggleDLC"){
+        continue;
+      }
       const lookingFor = changedBox.parentElement.textContent.trim();
       console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
       if(changedBox.checked){
