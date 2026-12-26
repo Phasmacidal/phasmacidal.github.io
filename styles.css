@@ -150,6 +150,7 @@ input[type="number"] {
   min-height: 81%;
   max-height: 81%;
   overflow: clip;
+  color: #ffffff;
 }
 #cardMainSegment.default{
   background-color: #121c13;
