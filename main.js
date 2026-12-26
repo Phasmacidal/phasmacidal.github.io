@@ -1696,6 +1696,7 @@ function updateCardAchievements(){
     newAchSquare.style.width = "32px";
     if(!achUnlock){
       newAchSquare.style.opacity = "50%";
+      newAchSquare.style.filter = "grayscale(1)";
     }
     achSegment.appendChild(newAchSquare);
   }
