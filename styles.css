@@ -81,8 +81,8 @@ input[type="number"] {
 #cardTopBar{
   min-width: 100%;
   max-width: 100%;
-  min-height: 12%;
-  max-height: 12%;
+  min-height: 4%;
+  max-height: 4%;
   border-bottom: 5px solid;
 }
 #cardTopBar.default{
@@ -159,8 +159,8 @@ input[type="number"] {
 #cardMainSegment{
   min-width: 100%;
   max-width: 100%;
-  min-height: 85%;
-  max-height: 85%;
+  min-height: 93%;
+  max-height: 93%;
   overflow: clip;
   color: #ffffff;
 }
