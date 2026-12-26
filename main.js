@@ -1822,79 +1822,79 @@ function updateResourceSegment(){
   resIcon.src = "./assets/Resource Icons/Credit.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += credits + " ";
+  resourceSegment.innerHTML += credits + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Magnite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += magnite + " ";
+  resourceSegment.innerHTML += magnite + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Bismor_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += bismor + " ";
+  resourceSegment.innerHTML += bismor + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Croppa_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += croppa + " ";
+  resourceSegment.innerHTML += croppa + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Enor_pearl_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += enor + " ";
+  resourceSegment.innerHTML += enor + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Jadiz_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += jadiz + " ";
+  resourceSegment.innerHTML += jadiz + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Umanite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += umanite + " ";
+  resourceSegment.innerHTML += umanite + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Unknown_artifact_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += errorCube + " ";
+  resourceSegment.innerHTML += errorCube + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Barley_bulb_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += barleyBulb + " ";
+  resourceSegment.innerHTML += barleyBulb + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Malt_star_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += maltStar + " ";
+  resourceSegment.innerHTML += maltStar + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Starch_nut_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += starchNut + " ";
+  resourceSegment.innerHTML += starchNut + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Yeast_cone_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += yeastCone + " ";
+  resourceSegment.innerHTML += yeastCone + " ";
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Overclock_core_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment += blankOC + " ";
+  resourceSegment.innerHTML += blankOC + " ";
 }
 
 function parseSavJson(filename, jsonFile){
