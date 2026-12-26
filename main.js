@@ -1719,30 +1719,37 @@ function updateSeasonSegment(){
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season01_Logo.png";
+  seasonImg.style.width = "100px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season02_Logo.png";
+  seasonImg.style.width = "100px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season03_Logo.png";
+  seasonImg.style.width = "100px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season04_Logo.png";
+  seasonImg.style.width = "100px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season05_Logo.png";
+  seasonImg.style.width = "100px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season06_Logo.png";
+  seasonImg.style.width = "100px";
   seasonSegment.appendChild(seasonImg);
 
   seasonImg = document.createElement("img");
-  seasonImg.src = "./assets/Season Plates/Icon_Season07_Logo.png";
+  seasonImg.src = "./assets/Season Plates/Icon_Season7_Logo.png";
+  seasonImg.style.width = "100px";
   seasonSegment.appendChild(seasonImg);
 }
   
