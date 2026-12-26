@@ -1714,8 +1714,8 @@ function updateSeasonSegment(){
   const seasonSegment = document.getElementById("cardSeasonSegment");
   seasonSegment.innerHTML = "";
 
-  const seasonImg;
-  const seasonEntry;
+  var seasonImg;
+  var seasonEntry;
 
   seasonImg = document.createElement("img");
   seasonImg.src = "./assets/Season Plates/Season01_Logo.png";
