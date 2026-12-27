@@ -1507,7 +1507,7 @@ function createBadgePicker(){
     const badgeBoxDiv = document.getElementById('badgeBox');
     badgeBoxDiv.innerHTML = "";
 
-    var html;
+    var html = "";
 
     html += "<fieldset><legend>Pick a badge:</legend>";
     if(isDev){
@@ -1516,11 +1516,11 @@ function createBadgePicker(){
     }
     if(hasStreamerDlc){
       html += "<label><input type='radio' name='badge' value='stream'>";
-      html += "<img src='./assets/Badges/DRG_Streamer.png' style='width:20px'></label>";
+      html += "<img src='./assets/Badges/DRG_Streamer.png' style='width:30px'></label>";
     }
     if(hasSupporterDlc){
       html += "<label><input type='radio' name='badge' value='support'>";
-      html += "<img src='./assets/Badges/DRG_Supporter.png' style='width:20px'></label>";
+      html += "<img src='./assets/Badges/DRG_Supporter.png' style='width:30px'></label>";
     }
     if(isContributor){
       html += "<label><input type='radio' name='badge' value='contribute'>";
