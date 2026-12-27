@@ -1486,6 +1486,8 @@ function createBadgePicker(){
   const playerName = document.getElementById("playerNameInput").value;
   var isDev = 0;
   var isContributor = 0;
+  hasStreamerDlc = 0;
+  hasSupporterDlc = 0;
   if (dlcList.find(a => a.name === "Content Creator Partner Pack").unlocked){
     hasStreamerDlc = 1;
   }
