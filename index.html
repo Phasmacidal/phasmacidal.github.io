@@ -8,6 +8,7 @@
   <title>DRG Playercard Maker</title>
 </head>
 <body>
+<div id="pageWrapper">
 <div id="topBar">
   <h1>DRG Playercard Maker</h1>
   <p>made by Phasmacidal</p>
@@ -36,9 +37,11 @@
   <div id="themeBox"></div>
   </div>
   
+  
   <div id="canvasArea">
-    <button type="button">Update Card</button>
-    <button type="button">Download Card</button>
+    <button type="button" onclick="forceUpdateCard()">Update Card</button>
+    <button type="button" onclick="downloadCard()">Download Card</button>
+    <div id="card-preview">
      <div id="playerCard">
       <div id="cardTopBar" class="default">
         <div id="cardTopDecor"></div>
@@ -61,6 +64,7 @@
         <div id="cardBottomCredit">made with phasmacidal.github.io</div>
       </div>
      </div>
+     </div>
   </div>
 </div>
 
@@ -68,5 +72,6 @@
   <br>
 </div>
 
+</div>
 </body>
 </html>

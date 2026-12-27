@@ -1693,6 +1693,26 @@ function updateResourceSegment() {
   });
 }
 
+async function downloadCard() {
+
+    const card = document.getElementById("previewWrapper");
+
+    const canvas = await html2canvas(card, {
+        width: 1920,
+        height: 1080,
+        scale: 1,
+        backgroundColor: null,
+        useCORS: true
+    });
+
+    const link = document.createElement("a");
+
+    link.download = "playercard.png";
+    link.href = canvas.toDataURL("image/png");
+
+    link.click();
+}
+
 function parseSavJson(filename, jsonFile){
     console.log("Starting file parse...");
 
@@ -2106,6 +2126,22 @@ function parseSavJson(filename, jsonFile){
   
   
 }//end parse
+
+function scalePage() {
+    const wrapper = document.getElementById("pageWrapper");
+
+    const scaleX = window.innerWidth / 1920;
+    const scaleY = window.innerHeight / 1080;
+
+    const scale = Math.min(scaleX, scaleY);
+
+    wrapper.style.transform =
+        `translate(-50%, -50%) scale(${scale})`;
+}
+
+window.addEventListener("resize", scalePage);
+
+scalePage();
 
 document.getElementById("savFileInput").addEventListener("change", loadSavFile);
 document.getElementById("playerNameInput").addEventListener("input", (event) => {
