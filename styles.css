@@ -349,18 +349,18 @@ input[type="number"] {
 .classBadge .promoBorder {
     display: block;
     position: relative;
-    z-index: 1;
+    z-index: 2;
 }
 
 .classBadge .classIcon {
     position: absolute;
-    z-index: 2;
+    z-index: 1;
 
     width: 128px;
     height: 128px;
 
     left: 50%;
-    top: 65%;
+    top: 70%;
 
     transform: translate(-50%, -50%);
     object-fit: contain;
