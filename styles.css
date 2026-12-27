@@ -150,11 +150,12 @@ input[type="number"] {
   grid-template-columns: repeat(7, 1fr);
   row-gap: 0;
 }
-#cardClassSegment{
-  min-width: 100%;
-  max-width: 100%;
-  grid-template-columns: repeat(4, 1fr);
-  display: grid;
+#cardClassSegment {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
 }
 #cardResourceSegment{
   min-width: 100%;
@@ -339,12 +340,13 @@ input[type="number"] {
 }
 
 .classBadge {
-    zoom: 0.7;
     position: relative;
     display: inline-block;
     width: max-content;
     height: max-content;
+    padding-bottom: 15px;
     line-height: 0;
+    zoom: 0.7;
 }
 
 .classBadge .promoBorder {
@@ -365,5 +367,23 @@ input[type="number"] {
 
     transform: translate(-50%, -50%);
     object-fit: contain;
+    pointer-events: none;
+}
+
+.classBadge .promoLevel {
+    position: absolute;
+    z-index: 3;
+
+    left: 50%;
+    top: 5px;
+
+    transform: translateX(-50%);
+
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 3px black;
+
+    line-height: normal;
     pointer-events: none;
 }

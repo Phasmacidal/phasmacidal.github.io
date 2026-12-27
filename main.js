@@ -1615,16 +1615,25 @@ function updateClassSegment() {
         classEntry.id = entry.name.toLowerCase() + "Entry";
         classEntry.className = "classBadge";
 
-        // Add promotion border
         if (entry.promo > 0) {
             const promoBorder = document.createElement("div");
+
             promoBorder.className = "promoBorder promoBorder" +
                 Math.min(entry.promo, 19);
 
             classEntry.appendChild(promoBorder);
+
+            // Display promotion number in special hexagon
+            if (entry.promo >= 19) {
+                const promoLevel = document.createElement("span");
+
+                promoLevel.className = "promoLevel";
+                promoLevel.textContent = entry.promo - 18;
+
+                classEntry.appendChild(promoLevel);
+            }
         }
 
-        // Add class icon
         const classIcon = document.createElement("img");
         classIcon.src = `./assets/ClassIcons/${entry.name}_icon.png`;
         classIcon.className = "classIcon";
@@ -1634,95 +1643,39 @@ function updateClassSegment() {
     });
 }
   
-function updateResourceSegment(){
+function updateResourceSegment() {
   const resourceSegment = document.getElementById("cardResourceSegment");
   resourceSegment.innerHTML = "";
 
-  var resIcon;
+  const resources = [
+    { image: "Credit.png", value: credits, format: false },
+    { image: "Magnite_icon.png", value: magnite },
+    { image: "Bismor_icon.png", value: bismor },
+    { image: "Croppa_icon.png", value: croppa },
+    { image: "Enor_pearl_icon.png", value: enor },
+    { image: "Jadiz_icon.png", value: jadiz },
+    { image: "Umanite_icon.png", value: umanite },
+    { image: "Unknown_artifact_icon.png", value: errorCube },
+    { image: "Barley_bulb_icon.png", value: barleybulb },
+    { image: "Malt_star_icon.png", value: maltStar },
+    { image: "Starch_nut_icon.png", value: starchNut },
+    { image: "Yeast_cone_icon.png", value: yeastCone },
+    { image: "Phazyonite_icon.png", value: phazyonite },
+    { image: "Matrix_core_icon.png", value: blankOC }
+  ];
 
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Credit.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += credits;
+  resources.forEach(resource => {
+    const resIcon = document.createElement("img");
+    resIcon.src = `./assets/Resource Icons/${resource.image}`;
+    resIcon.style.width = "20px";
 
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Magnite_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(magnite);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Bismor_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(bismor);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Croppa_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(croppa);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Enor_pearl_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(enor);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Jadiz_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(jadiz);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Umanite_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(umanite);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Unknown_artifact_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(errorCube);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Barley_bulb_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(barleybulb);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Malt_star_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(maltStar);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Starch_nut_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(starchNut);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Yeast_cone_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(yeastCone);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Phazyonite_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(phazyonite);
-
-  resIcon = document.createElement("img");
-  resIcon.src = "./assets/Resource Icons/Matrix_core_icon.png";
-  resIcon.style.width = "20px";
-  resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += compact.format(blankOC);
+    resourceSegment.append(
+      resIcon,
+      document.createTextNode(
+        resource.format === false ? resource.value : compact.format(resource.value)
+      )
+    );
+  });
 }
 
 function parseSavJson(filename, jsonFile){
