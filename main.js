@@ -1641,11 +1641,11 @@ function updateClassSegment(){
 
   if(classPromos[0]>0){
     promoBorder = document.createElement("div");
-    promoBorder.class += "promoBorder";
+    promoBorder.className += "promoBorder";
     if(classPromos[0] <= 19){
-      promoBorder.class += "promoBorder" + classPromos[0];
+      promoBorder.className += " promoBorder" + classPromos[0];
     } else {
-      promoBorder.class += "promoBorder19";
+      promoBorder.className += " promoBorder19";
     }
   promoBorder.style.translate = "-100px 0px";
   classEntry.appendChild(promoBorder);
@@ -1663,11 +1663,11 @@ function updateClassSegment(){
 
   if(classPromos[2]>0){
     promoBorder = document.createElement("div");
-    promoBorder.class += "promoBorder";
+    promoBorder.className += "promoBorder";
     if(classPromos[2] <= 19){
-      promoBorder.class += "promoBorder" + classPromos[2];
+      promoBorder.className += " promoBorder" + classPromos[2];
     } else {
-      promoBorder.class += "promoBorder19";
+      promoBorder.className += " promoBorder19";
     }
   promoBorder.style.translate = "-100px 0px";
   classEntry.appendChild(promoBorder);
@@ -1685,11 +1685,11 @@ function updateClassSegment(){
 
   if(classPromos[1]>0){
     promoBorder = document.createElement("div");
-    promoBorder.class += "promoBorder";
+    promoBorder.className += "promoBorder";
     if(classPromos[1] <= 19){
-      promoBorder.class += "promoBorder" + classPromos[1];
+      promoBorder.className += " promoBorder" + classPromos[1];
     } else {
-      promoBorder.class += "promoBorder19";
+      promoBorder.className += " promoBorder19";
     }
   promoBorder.style.translate = "-100px 0px";
   classEntry.appendChild(promoBorder);
@@ -1707,11 +1707,11 @@ function updateClassSegment(){
 
   if(classPromos[3]>0){
     promoBorder = document.createElement("div");
-    promoBorder.class += "promoBorder";
+    promoBorder.className += "promoBorder";
     if(classPromos[3] <= 19){
-      promoBorder.class += "promoBorder" + classPromos[3];
+      promoBorder.className += " promoBorder" + classPromos[3];
     } else {
-      promoBorder.class += "promoBorder19";
+      promoBorder.className += " promoBorder19";
     }
   promoBorder.style.translate = "-100px 0px";
   classEntry.appendChild(promoBorder);
