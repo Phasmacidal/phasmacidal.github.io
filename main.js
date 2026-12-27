@@ -17,10 +17,14 @@ var seasonlvls = [0, 0, 0, 0, 0, 0, 0];
 var seasonTrees = [[0, 80], [0, 91], [0, 91], [0, 90], [0, 90], [0, 88], [0, 84]];
 // lists of character stats, ordered as Driller, Gunner, Engi, Scout
 var classPromos = [0, 0, 0, 0];
+var classLooseXP = [0, 0, 0, 0];
 var totalEnemiesKilled = 0;
+var playerLvl = 0;
 
 var hasStreamerDlc = 0;
 var hasSupporterDlc = 0;
+
+const XP_table = [0, 3000, 7000, 12000, 18000, 25000, 33000, 42000, 52000, 63000, 75000, 88000, 102000, 117000, 132500, 148500, 165000, 182000, 199500, 217500, 236000, 255000, 274500, 294500, 315000];
 
 //achievement list
 var achList = [
@@ -1327,6 +1331,13 @@ var dlcList = [
 
 //STAT VARS END
 
+function getLevel(xp) {
+  for (let i = XP_table.length - 1; i >= 0; i--) {
+    if (xp >= XP_table[i]) return i + 1;
+  }
+  return 1;
+}
+
 
 function loadSavFile() {
     const fileReader = new FileReader();
@@ -1835,6 +1846,7 @@ function parseSavJson(filename, jsonFile){
     for (const classEntry in classArray){
       const classID = getValueByStatName(classArray[classEntry], "SavegameID");
       const classPromo = getValueByStatName(classArray[classEntry], "TimesRetired");
+      const classXP = getValueByStatName(classArray[classEntry], "XP");
 
       // Driller: 9edd56f1eebcc5488d5b5e5b80b62db4
       // Gunner: ae56e180fec0c44d96fa29c28366b97b 
@@ -1845,15 +1857,19 @@ function parseSavJson(filename, jsonFile){
       switch (classID){
           case "9edd56f1eebcc5488d5b5e5b80b62db4":
                 classPromos[0] = classPromo;
+                classLooseXP[0] = classXP;
                 break;
           case "ae56e180fec0c44d96fa29c28366b97b":
                 classPromos[1] = classPromo;
+                classLooseXP[1] = classXP;
                 break;
           case "85ef626c65f1024a8dfeb5d0f3909d2e":
                 classPromos[2] = classPromo;
+                classLooseXP[2] = classXP;
                 break;
           case "30d8ea17d8fbba4c95306de9655c2f8c":
                 classPromos[3] = classPromo;
+                classLooseXP[3] = classXP;
                 break;
           case "6e68d5d66fe647458ecec5462768b128":
                 //This is the class save template, do nothing
@@ -1864,6 +1880,10 @@ function parseSavJson(filename, jsonFile){
     }
 
   //console.log("Got class promos as: " + classPromos);
+
+  //calculate player level (blue)
+  playerLvl = 1 + Math.floor((((classPromos[0]+classPromos[1]+classPromos[2]+classPromos[3])*25)+(getLevel(classLooseXP[0])+getLevel(classLooseXP[1])+getLevel(classLooseXP[2])+getLevel(classLooseXP[3])-4))/3);
+  console.log(playerLvl);
 
   //Get enemies killed (dedicated)
   const enemyKillsArray = getValueByStatName(JSONObj, "EnemiesKilled");
@@ -1915,33 +1935,6 @@ function parseSavJson(filename, jsonFile){
   }
   //console.log(statList);
 
-  //look at DLC list NVM THIS DOESN'T WORK
-  //const dlcArray = getNestedValue(JSONObj, "GameDLCSave-AnnouncedIDs");
-  //streamer bada00e990cd714ea2f030d5dab0904f
-  //supporter 29890a33832bce4da38e1fee4c004ee5
-  //supporterII f60c4517f5ce2d4bae3b2800f3c01d79
-//  for (const dlcEntry in dlcArray){
-//    const dlcID = dlcArray[dlcEntry];
-//    switch(dlcID){
-//      case "bada00e990cd714ea2f030d5dab0904f":
-//        console.log("Found Streamer DLC");
-//        hasStreamerDlc = 1;
-//        break;
-//     case "29890a33832bce4da38e1fee4c004ee5":
-//        console.log("Found Supporter DLC");
-//        hasSupporterDlc = 1;
-//        break;
-//      case "f60c4517f5ce2d4bae3b2800f3c01d79":
-//        console.log("Found Supporter II DLC");
-//        hasSupporterDlc = 1;
-//        break;
-//      default:
-        //do nada
-//    }
-//    dlcTotal++;
-//  }
-
-  
   //Get achievements and see how many are unlocked
   //nvm I can't get these from Steam sav, only windows ones
   //BUT I can infer some from the stats
