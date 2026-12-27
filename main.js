@@ -1548,7 +1548,7 @@ function updateCardAchievements(){
     const achUnlock = achList[achEntry].unlocked;
     const newAchSquare = document.createElement("img");
     newAchSquare.src = "./assets/AchievementIcons/" + achImg;
-    newAchSquare.style.width = "32px";
+    newAchSquare.style.width = "46px";
     if(!achUnlock){
       newAchSquare.style.opacity = "50%";
       newAchSquare.style.filter = "grayscale(1)";
@@ -1584,7 +1584,7 @@ function updateSeasonSegment() {
   seasonLogos.forEach(logo => {
     const seasonImg = document.createElement("img");
     seasonImg.src = `./assets/Season Plates/${logo}`;
-    seasonImg.style.width = "125px";
+    seasonImg.style.width = "150px";
     seasonSegment.appendChild(seasonImg);
   });
 
@@ -1593,11 +1593,11 @@ function updateSeasonSegment() {
 
     const ppIcon = document.createElement("img");
     ppIcon.src = "./assets/MiscImages/PP_icon.png";
-    ppIcon.style.width = "20px";
+    ppIcon.style.width = "60px";
 
     const scripIcon = document.createElement("img");
     scripIcon.src = `./assets/Season Plates/Scrip_0${i + 1}_icon.png`;
-    scripIcon.style.width = "20px";
+    scripIcon.style.width = "60px";
 
     seasonEntry.style.justifyContent = "center";
     seasonEntry.style.alignItems = "center";
@@ -1682,7 +1682,7 @@ function updateResourceSegment() {
   resources.forEach(resource => {
     const resIcon = document.createElement("img");
     resIcon.src = `./assets/Resource Icons/${resource.image}`;
-    resIcon.style.width = "20px";
+    resIcon.style.width = "64px";
 
     resourceSegment.append(
       resIcon,
