@@ -151,11 +151,13 @@ input[type="number"] {
   row-gap: 0;
 }
 #cardClassSegment {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-bottom: 20px;
+  min-width: 100%;
+  max-width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
 }
 #cardResourceSegment{
   min-width: 100%;
@@ -363,7 +365,7 @@ input[type="number"] {
     height: 128px;
 
     left: 50%;
-    top: 70%;
+    top: 62%;
 
     transform: translate(-50%, -50%);
     object-fit: contain;
@@ -375,7 +377,7 @@ input[type="number"] {
     z-index: 3;
 
     left: 50%;
-    top: 5px;
+    top: 11px;
 
     transform: translateX(-50%);
 
