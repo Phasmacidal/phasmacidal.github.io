@@ -19,7 +19,6 @@ var seasonTrees = [[0, 80], [0, 91], [0, 91], [0, 90], [0, 90], [0, 88], [0, 84]
 var classPromos = [0, 0, 0, 0];
 var totalEnemiesKilled = 0;
 
-var dlcTotal = 0;
 var hasStreamerDlc = 0;
 var hasSupporterDlc = 0;
 
@@ -1261,204 +1260,6 @@ var statList = [
   }
 ];
 
-//custom awards each has level 0-3 or 0/1, name, desc
-var awards = {
-  specialist: {
-    level: 0,
-    name: "Specialist",
-    description: "You know your stuff on one specific class.  The other classes, maybe not so much.",
-  },
-  balanced: {
-    level: 0,
-    name: "Balanced",
-    description: "The true jack of all trades, you play every class roughly evenly.",
-  },
-  drillerPlayer: {
-    level: 0,
-    name: "Driller Player",
-    description: "You’ve promoted Driller to at least silver.",
-  },
-  gunnerPlayer: {
-    level: 0,
-    name: "Gunner Player",
-    description: "You’ve promoted Gunner to at least silver.",
-  },
-  engiPlayer: {
-    level: 0,
-    name: "Engineer Player",
-    description: "You’ve promoted Engineer to at least silver.",
-  },
-  scoutPlayer: {
-    level: 0,
-    name: "Scout Player",
-    description: "You’ve promoted scout to at least silver.",
-  },
-  tutorialCompleted: {
-    level: 0,
-    name: "Tutorial Completed",
-    description: "You completed the tutorial.  Now you can play the game.",
-  },
-  achievementHunter: {
-    level: 0,
-    name: "Achievement Hunter",
-    description: "You got x/69 of the achievements.  Nice.",
-  },
-  contentCreator: {
-    level: 0,
-    name: "ContentCreator",
-    description: "Wait a minute, have I seen your name somewhere?",
-  },
-  dlcCon: {
-    level: 0,
-    name: "DLC Connoisseur",
-    description: "You’ve obtained x/14 of the DLCs.  A true drip connoisseur.",
-  },
-  supporter: {
-    level: 0,
-    name: "Supporter",
-    description: "You’ve got at least one of the supporter upgrades.",
-  },
-  phasmacordian: {
-    level: 0,
-    name: "Phasmacord Member",
-    description: "Hey, I know you!",
-  },
-  hoxxesHiveclear: {
-    level: 0,
-    name: "Hoxxes HiveClearer",
-    description: "You’ve completed Phasmacidal’s Hoxxes HiveClearing challenge.  Hoxxes bends to your will.",
-  },
-  wereRichPI: {
-    level: 0,
-    name: "We’re Rich: π",
-    description: "You’ve collected 3,141,592 credits or more.",
-  },
-  wereRichNormal: {
-    level: 0,
-    name: "We’re Rich!",
-    description: "You’ve got some credits in your pouch.",
-  },
-  lloydsRegular: {
-    level: 0,
-    name: "Lloyd’s Regular",
-    description: "You’ve bought some drinks at the bar.",
-  },
-  strangeThing: {
-    level: 0,
-    name: "Strange Thing",
-    description: "You’ve found a few ERR://23¤Y%/…  What the heck is this?",
-  },
-  youtuber: {
-    level: 0,
-    name: "YOUTUBER",
-    description: "You post DRG content on your Youtube Channel at ",
-  },
-  gsg: {
-    level: 0,
-    name: "GSG",
-    description: "Part of the ship, part of the crew.",
-  },
-  fomo: {
-    level: 0,
-    name: "FOMO Enjoyer",
-    description: "You got x/13 of the FOMO cosmetics and all you got was this lousy badge.",
-  },
-  seasonedSeasoner: {
-    level: 0,
-    name: "Seasoned Seasoner",
-    description: "You’ve completed some season passes and trees.",
-  },
-  seriousOvertime: {
-    level: 0,
-    name: "Serious Overtime",
-    description: "You put some extra hours into a particular season pass.",
-  },
-  technicalPlayer: {
-    level: 0,
-    name: "Technical Player",
-    description: "You know that the base game is easy, and probably some obscure facts.",
-  },
-  timeWellSpent: {
-    level: 0,
-    name: "Time Well Spent",
-    description: "You’ve spent some time in the mines.  Time for a shower, miner.",
-  },
-  blueLevel: {
-    level: 0,
-    name: "Blue Level go BRR",
-    description: "You know that the player level must go up.",
-  },
-  bismor: {
-    level: 0,
-    name: "BISMOR",
-    description: "Your admiration for bismor knows no bounds.",
-  },
-  boscoYTB: {
-    level: 0,
-    name: "Bosco, You’re The Best!",
-    description: "You’ve done quite a few solo missions.",
-  },
-  exterminator: {
-    level: 0,
-    name: "Exterminator",
-    description: "The bug population has been thinned a bit because of you.",
-  },
-  playercardContributor: {
-    level: 0,
-    name: "PlayerCard Contributor",
-    description: "You’ve suggested a feature that got implemented or pointed out a bug that got squashed.  Thanks :)",
-  },
-  certifiedGreenbeard: {
-    level: 0,
-    name: "Certified Greenbeard",
-    description: "You’re just getting started.  Welcome to the team.",
-  },
-  forgeMaster: {
-    level: 0,
-    name: "forgeMaster",
-    description: "You’ve forged all of the overclocks currently in the game.",
-  },
-  fancyPants: {
-    level: 0,
-    name: "Fancy Pants",
-    description: "You’ve bought out the cosmetic shop.",
-  },
-  perkedUp: {
-    level: 0,
-    name: "Perked Up",
-    description: "The perk tree never stood a chance.",
-  },
-  jettyBootMaster: {
-    level: 0,
-    name: "Jetty Boot Master",
-    description: "The Jetty Boot high score in your lobby is 90 or above.",
-  },
-  barrelHoopMaster: {
-    level: 0,
-    name: "Barrel Hoop Master",
-    description: "Your barrel hoop 100-kick highscore is impressive.",
-  },
-  barrelArmor: {
-    level: 0,
-    name: "Barrel Armor",
-    description: "You have all of the barrel-related achievements.  Nicely done.",
-  },
-  deepDiveDoer: {
-    level: 0,
-    name: "Deep Dive Doer",
-    description: "You’ve completed some deep dives.",
-  },
-  fullMinersManual: {
-    level: 0,
-    name: "Full Miner’s Manual",
-    description: "You have every entry in the miner’s manual unlocked.  Knowledge is power!",
-  },
-  mushroom: {
-    level: 0,
-    name: "Mushroom",
-    description: "Mushroom.",
-  }
-};
 
 var dlcList = [
   {
@@ -1661,7 +1462,7 @@ function createDlcPicker(){
       dlcList.find(a => a.name === lookingFor).unlocked = 0;
       }
     }
-
+    createBadgePicker();
   });
   fieldset.addEventListener('change', (event) => {
     const changedBox = event.target;
@@ -1676,10 +1477,53 @@ function createDlcPicker(){
     } else {
       dlcList.find(a => a.name === lookingFor).unlocked = 0;
     }
-
+    createBadgePicker();
   });
   
 }//end dlc pick update
+
+function createBadgePicker{
+  const playerName = document.getElementById("playerNameInput").value;
+  var isDev = 0;
+  var isContributor = 0;
+  if (dlcList.find(a => a.name === "Content Creator Partner Pack").unlocked){
+    hasStreamerDlc = 1;
+  }
+  if (playername.indexOf("GSG") == 0 || playername.indexOf("GSP") == 0){
+    isDev = 1;
+  }
+  if (dlcList.find(a => a.name === "Supporter Upgrade").unlocked || dlcList.find(a => a.name === "Supporter II Upgrade").unlocked){
+    hasSupporterDlc = 1;
+  }
+  //for people that have supported the project with bug fixing, ideas, testing
+  const contributorList = ["capfig", "Starlander"];
+  contributorList.forEach(element => {
+    if(playerName.indexOf(element) == 0){
+      isContributor = 1;
+      break;
+    }
+  });
+
+  if(isDev || hasStreamerDlc || hasSupporterDlc || isContributor){
+    const badgeBoxDiv = document.getElementById('badgeBox');
+    badgeBoxDiv.innerHTML = "";
+
+    badgeBoxDiv.innerHTML += "<fieldset><legend>Pick a badge:</legend>";
+    if(isDev){
+      badgeBoxDiv.innerHTML += "<label><input type='radio' name='badge' value='dev'>";
+      badgeBoxDiv.innerHTML += "<img src='./assets/Badges/DRG_Dev.png'></label>";
+    }
+    if(hasStreamerDlc){
+      badgeBoxDiv.innerHTML += "<label><input type='radio' name='badge' value='stream'>";
+      badgeBoxDiv.innerHTML += "<img src='./assets/Badges/DRG_Streamer.png'></label>";
+    }
+    if(hasSupporterDlc){
+      badgeBoxDiv.innerHTML += "<label><input type='radio' name='badge' value='support'>";
+      badgeBoxDiv.innerHTML += "<img src='./assets/Badges/DRG_Supporter.png'></label>";
+    }
+    badgeBoxDiv.innerHTML += "</fieldset>";
+  }
+}
 
 function forceUpdateCard(){
   updateCardAchievements();
@@ -1822,79 +1666,79 @@ function updateResourceSegment(){
   resIcon.src = "./assets/Resource Icons/Credit.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += credits + " | ";
+  resourceSegment.innerHTML += credits| ;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Magnite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += magnite + " | ";
+  resourceSegment.innerHTML += magnite| ;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Bismor_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += bismor + " | ";
+  resourceSegment.innerHTML += bismor| ;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Croppa_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += croppa + " | ";
+  resourceSegment.innerHTML += croppa;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Enor_pearl_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += enor + " | ";
+  resourceSegment.innerHTML += enor;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Jadiz_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += jadiz + " | ";
+  resourceSegment.innerHTML += jadiz;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Umanite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += umanite + " | ";
+  resourceSegment.innerHTML += umanite;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Unknown_artifact_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += errorCube + " | ";
+  resourceSegment.innerHTML += errorCube;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Barley_bulb_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += barleybulb + " | ";
+  resourceSegment.innerHTML += barleybulb;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Malt_star_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += maltStar + " | ";
+  resourceSegment.innerHTML += maltStar;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Starch_nut_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += starchNut + " | ";
+  resourceSegment.innerHTML += starchNut;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Yeast_cone_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += yeastCone + " | ";
+  resourceSegment.innerHTML += yeastCone;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Phazyonite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += phazyonite + " |";
+  resourceSegment.innerHTML += phazyonite;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Matrix_core_icon.png";
@@ -2321,7 +2165,6 @@ function parseSavJson(filename, jsonFile){
 
   //console.log(achList);
 
-  //Start section for processing custom awards based on stats (not codes)
   //Show all the initial picker/preview stuff
   createAchievementPicker();
   updateCardAchievements();
@@ -2329,6 +2172,7 @@ function parseSavJson(filename, jsonFile){
   updateSeasonSegment();
   updateClassSegment();
   updateResourceSegment();
+  createBadgePicker();
   
   
 }//end parse
