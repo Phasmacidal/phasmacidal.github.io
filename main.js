@@ -1489,7 +1489,7 @@ function createBadgePicker(){
   if (dlcList.find(a => a.name === "Content Creator Partner Pack").unlocked){
     hasStreamerDlc = 1;
   }
-  if (playername.indexOf("GSG") == 0 || playername.indexOf("GSP") == 0){
+  if (playerName.indexOf("GSG") == 0 || playerName.indexOf("GSP") == 0){
     isDev = 1;
   }
   if (dlcList.find(a => a.name === "Supporter Upgrade").unlocked || dlcList.find(a => a.name === "Supporter II Upgrade").unlocked){
