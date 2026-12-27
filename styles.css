@@ -202,120 +202,139 @@ input[type="number"] {
   flex: 0 0 auto;
   background-image: url("./assets/MiscImages/1024px-Promotion_Combined.png");
   background-repeat: no-repeat;
-  background-size: 1005px 2048px;
+  vertical-align: top;
 }
 
 .promoBorder1 {
-  width: 279px;
-  height: 267px;
-  background-position: -32px -29px;
+  width: 141.872px;
+  height: 136.946px;
+  background-size: 495.074px 1008.867px;
+  background-position: -12.315px -13.793px;
 }
 
 .promoBorder2 {
-  width: 278px;
-  height: 262px;
-  background-position: -36px -363px;
+  width: 143.781px;
+  height: 136.318px;
+  background-size: 500px 1018.905px;
+  background-position: -178.109px -15.92px;
 }
 
 .promoBorder3 {
-  width: 279px;
-  height: 278px;
-  background-position: -20px -696px;
+  width: 142.365px;
+  height: 141.872px;
+  background-size: 495.074px 1008.867px;
+  background-position: -340.394px -8.867px;
 }
 
 .promoBorder4 {
-  width: 290px;
-  height: 264px;
-  background-position: -317px -23px;
+  width: 142.788px;
+  height: 131.731px;
+  background-size: 483.173px 984.615px;
+  background-position: -9.615px -150.962px;
 }
 
 .promoBorder5 {
-  width: 290px;
-  height: 265px;
-  background-position: -316px -357px;
+  width: 143.269px;
+  height: 132.212px;
+  background-size: 483.173px 984.615px;
+  background-position: -169.712px -150px;
 }
 
 .promoBorder6 {
-  width: 289px;
-  height: 273px;
-  background-position: -307px -691px;
+  width: 142.788px;
+  height: 136.058px;
+  background-size: 483.173px 984.615px;
+  background-position: -330.288px -146.154px;
 }
 
 .promoBorder7 {
-  width: 287px;
-  height: 264px;
-  background-position: -603px -25px;
+  width: 141.827px;
+  height: 132.212px;
+  background-size: 483.173px 984.615px;
+  background-position: -10.096px -287.981px;
 }
 
 .promoBorder8 {
-  width: 288px;
-  height: 264px;
-  background-position: -602px -358px;
+  width: 142.308px;
+  height: 132.212px;
+  background-size: 483.173px 984.615px;
+  background-position: -170.192px -287.981px;
 }
 
 .promoBorder9 {
-  width: 288px;
-  height: 271px;
-  background-position: -596px -692px;
+  width: 143.478px;
+  height: 135.749px;
+  background-size: 485.507px 989.372px;
+  background-position: -331.884px -286.473px;
 }
 
 .promoBorder10 {
-  width: 290px;
-  height: 264px;
-  background-position: -890px -23px;
+  width: 143.269px;
+  height: 131.25px;
+  background-size: 483.173px 984.615px;
+  background-position: -9.615px -426.442px;
 }
 
 .promoBorder11 {
-  width: 290px;
-  height: 262px;
-  background-position: -892px -357px;
+  width: 143.269px;
+  height: 131.25px;
+  background-size: 483.173px 984.615px;
+  background-position: -169.712px -426.923px;
 }
 
 .promoBorder12 {
-  width: 290px;
-  height: 270px;
-  background-position: -884px -690px;
+  width: 143.75px;
+  height: 134.615px;
+  background-size: 483.173px 984.615px;
+  background-position: -329.808px -423.077px;
 }
 
 .promoBorder13 {
-  width: 292px;
-  height: 265px;
-  background-position: -1176px -22px;
+  width: 143.333px;
+  height: 130px;
+  background-size: 478.571px 975.238px;
+  background-position: -9.048px -559.048px;
 }
 
 .promoBorder14 {
-  width: 292px;
-  height: 266px;
-  background-position: -1175px -355px;
+  width: 144.498px;
+  height: 131.579px;
+  background-size: 480.861px 979.904px;
+  background-position: -168.421px -560.766px;
 }
 
 .promoBorder15 {
-  width: 292px;
-  height: 272px;
-  background-position: -1169px -689px;
+  width: 143.81px;
+  height: 134.286px;
+  background-size: 478.571px 975.238px;
+  background-position: -326.667px -554.762px;
 }
 
 .promoBorder16 {
-  width: 298px;
-  height: 267px;
-  background-position: -1459px -20px;
+  width: 144.976px;
+  height: 132.057px;
+  background-size: 480.861px 979.904px;
+  background-position: -8.612px -697.129px;
 }
 
 .promoBorder17 {
-  width: 297px;
-  height: 270px;
-  background-position: -1456px -354px;
+  width: 144.976px;
+  height: 134.45px;
+  background-size: 480.861px 979.904px;
+  background-position: -168.421px -694.737px;
 }
 
 .promoBorder18 {
-  width: 298px;
-  height: 269px;
-  background-position: -1457px -687px;
+  width: 144.976px;
+  height: 134.45px;
+  background-size: 480.861px 979.904px;
+  background-position: -327.751px -694.737px;
 }
 
 .promoBorder19 {
-  width: 314px;
-  height: 278px;
-  background-position: -1741px -346px;
+  width: 155.556px;
+  height: 138.164px;
+  background-size: 485.507px 989.372px;
+  background-position: -165.217px -840.097px;
 }
 

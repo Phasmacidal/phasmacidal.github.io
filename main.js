@@ -1637,6 +1637,7 @@ function updateClassSegment(){
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Driller_icon.png";
   classIcon.style.width = "100px";
+  classEntry.style.display = "flex";
   classEntry.appendChild(classIcon);
 
   if(classPromos[0]>0){
@@ -1659,6 +1660,7 @@ function updateClassSegment(){
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Engineer_icon.png";
   classIcon.style.width = "100px";
+  classEntry.style.display = "flex";
   classEntry.appendChild(classIcon);
 
   if(classPromos[2]>0){
@@ -1681,6 +1683,7 @@ function updateClassSegment(){
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Gunner_icon.png";
   classIcon.style.width = "100px";
+  classEntry.style.display = "flex";
   classEntry.appendChild(classIcon);
 
   if(classPromos[1]>0){
@@ -1703,6 +1706,7 @@ function updateClassSegment(){
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Scout_icon.png";
   classIcon.style.width = "100px";
+  classEntry.style.display = "flex";
   classEntry.appendChild(classIcon);
 
   if(classPromos[3]>0){
