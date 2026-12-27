@@ -1500,7 +1500,6 @@ function createBadgePicker(){
   contributorList.forEach(element => {
     if(playerName.indexOf(element) == 0){
       isContributor = 1;
-      break;
     }
   });
 
