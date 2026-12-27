@@ -1520,6 +1520,10 @@ function createBadgePicker(){
       badgeBoxDiv.innerHTML += "<label><input type='radio' name='badge' value='support'>";
       badgeBoxDiv.innerHTML += "<img src='./assets/Badges/DRG_Supporter.png'></label>";
     }
+    if(isContributor){
+      badgeBoxDiv.innerHTML += "<label><input type='radio' name='badge' value='contribute'>";
+      badgeBoxDiv.innerHTML += "<img src='./assets/Badges/DRG_Contributor.png'></label>";
+    }
     badgeBoxDiv.innerHTML += "</fieldset>";
   }
 }
@@ -1665,19 +1669,19 @@ function updateResourceSegment(){
   resIcon.src = "./assets/Resource Icons/Credit.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += credits| ;
+  resourceSegment.innerHTML += credits;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Magnite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += magnite| ;
+  resourceSegment.innerHTML += magnite;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Bismor_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += bismor| ;
+  resourceSegment.innerHTML += bismor;
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Croppa_icon.png";
