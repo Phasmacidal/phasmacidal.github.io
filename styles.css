@@ -338,3 +338,28 @@ input[type="number"] {
   background-position: -165.217px -840.097px;
 }
 
+.classBadge {
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.classBadge .promoBorder {
+    position: relative;
+    z-index: 1;
+}
+
+.classBadge .classIcon {
+    position: absolute;
+    z-index: 2;
+
+    width: 48px;
+    height: 48px;
+
+    left: 50%;
+    top: 60%;
+
+    transform: translate(-50%, -50%);
+    object-fit: contain;
+    pointer-events: none;
+}

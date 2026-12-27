@@ -1626,102 +1626,39 @@ function updateSeasonSegment(){
 
 }
 
-function updateClassSegment(){
-  const classSegment = document.getElementById("cardClassSegment");
-  classSegment.innerHTML = "";
+function updateClassSegment() {
+    const classSegment = document.getElementById("cardClassSegment");
+    classSegment.innerHTML = "";
 
-  var classIcon, classEntry, promoBorder;
-  classEntry = document.createElement("div");
-  classEntry.id = "drillerEntry";
+    const classes = [
+        { name: "Driller", promo: classPromos[0] },
+        { name: "Engineer", promo: classPromos[2] },
+        { name: "Gunner", promo: classPromos[1] },
+        { name: "Scout", promo: classPromos[3] }
+    ];
 
-  classIcon = document.createElement("img");
-  classIcon.src = "./assets/ClassIcons/Driller_icon.png";
-  classIcon.style.width = "100px";
-  classEntry.style.display = "flex";
-  classEntry.appendChild(classIcon);
+    classes.forEach(entry => {
+        const classEntry = document.createElement("div");
+        classEntry.id = entry.name.toLowerCase() + "Entry";
+        classEntry.className = "classBadge";
 
-  if(classPromos[0]>0){
-    promoBorder = document.createElement("div");
-    promoBorder.className += "promoBorder";
-    if(classPromos[0] <= 19){
-      promoBorder.className += " promoBorder" + classPromos[0];
-    } else {
-      promoBorder.className += " promoBorder19";
-    }
-  promoBorder.style.translate = "-100px 0px";
-  classEntry.appendChild(promoBorder);
-  }
+        // Add promotion border
+        if (entry.promo > 0) {
+            const promoBorder = document.createElement("div");
+            promoBorder.className = "promoBorder promoBorder" +
+                Math.min(entry.promo, 19);
 
-  classSegment.appendChild(classEntry);
+            classEntry.appendChild(promoBorder);
+        }
 
-  classEntry = document.createElement("div");
-  classEntry.id = "engineerEntry";
+        // Add class icon
+        const classIcon = document.createElement("img");
+        classIcon.src = `./assets/ClassIcons/${entry.name}_icon.png`;
+        classIcon.className = "classIcon";
 
-  classIcon = document.createElement("img");
-  classIcon.src = "./assets/ClassIcons/Engineer_icon.png";
-  classIcon.style.width = "100px";
-  classEntry.style.display = "flex";
-  classEntry.appendChild(classIcon);
-
-  if(classPromos[2]>0){
-    promoBorder = document.createElement("div");
-    promoBorder.className += "promoBorder";
-    if(classPromos[2] <= 19){
-      promoBorder.className += " promoBorder" + classPromos[2];
-    } else {
-      promoBorder.className += " promoBorder19";
-    }
-  promoBorder.style.translate = "-100px 0px";
-  classEntry.appendChild(promoBorder);
-  }
-
-  classSegment.appendChild(classEntry);
-
-  classEntry = document.createElement("div");
-  classEntry.id = "gunnerEntry";
-
-  classIcon = document.createElement("img");
-  classIcon.src = "./assets/ClassIcons/Gunner_icon.png";
-  classIcon.style.width = "100px";
-  classEntry.style.display = "flex";
-  classEntry.appendChild(classIcon);
-
-  if(classPromos[1]>0){
-    promoBorder = document.createElement("div");
-    promoBorder.className += "promoBorder";
-    if(classPromos[1] <= 19){
-      promoBorder.className += " promoBorder" + classPromos[1];
-    } else {
-      promoBorder.className += " promoBorder19";
-    }
-  promoBorder.style.translate = "-100px 0px";
-  classEntry.appendChild(promoBorder);
-  }
-
-  classSegment.appendChild(classEntry);
-
-  classEntry = document.createElement("div");
-  classEntry.id = "scoutEntry";
-
-  classIcon = document.createElement("img");
-  classIcon.src = "./assets/ClassIcons/Scout_icon.png";
-  classIcon.style.width = "100px";
-  classEntry.style.display = "flex";
-  classEntry.appendChild(classIcon);
-
-  if(classPromos[3]>0){
-    promoBorder = document.createElement("div");
-    promoBorder.className += "promoBorder";
-    if(classPromos[3] <= 19){
-      promoBorder.className += " promoBorder" + classPromos[3];
-    } else {
-      promoBorder.className += " promoBorder19";
-    }
-  promoBorder.style.translate = "-100px 0px";
-  classEntry.appendChild(promoBorder);
-  }
-
-  classSegment.appendChild(classEntry);
+        classEntry.appendChild(classIcon);
+        classSegment.appendChild(classEntry);
+    });
 }
   
 function updateResourceSegment(){
