@@ -1482,7 +1482,7 @@ function createDlcPicker(){
   
 }//end dlc pick update
 
-function createBadgePicker{
+function createBadgePicker(){
   const playerName = document.getElementById("playerNameInput").value;
   var isDev = 0;
   var isContributor = 0;
