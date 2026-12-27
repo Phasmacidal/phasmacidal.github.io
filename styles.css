@@ -196,3 +196,126 @@ input[type="number"] {
   align-items: center;
   gap: 6px;
 }
+
+.promoBorder {
+  display: inline-block;
+  flex: 0 0 auto;
+  background-image: url("./assets/MiscImages/1024px-Promotion_Combined.png");
+  background-repeat: no-repeat;
+  background-size: 1005px 2048px;
+}
+
+.promoBorder1 {
+  width: 279px;
+  height: 267px;
+  background-position: -32px -29px;
+}
+
+.promoBorder2 {
+  width: 278px;
+  height: 262px;
+  background-position: -36px -363px;
+}
+
+.promoBorder3 {
+  width: 279px;
+  height: 278px;
+  background-position: -20px -696px;
+}
+
+.promoBorder4 {
+  width: 290px;
+  height: 264px;
+  background-position: -317px -23px;
+}
+
+.promoBorder5 {
+  width: 290px;
+  height: 265px;
+  background-position: -316px -357px;
+}
+
+.promoBorder6 {
+  width: 289px;
+  height: 273px;
+  background-position: -307px -691px;
+}
+
+.promoBorder7 {
+  width: 287px;
+  height: 264px;
+  background-position: -603px -25px;
+}
+
+.promoBorder8 {
+  width: 288px;
+  height: 264px;
+  background-position: -602px -358px;
+}
+
+.promoBorder9 {
+  width: 288px;
+  height: 271px;
+  background-position: -596px -692px;
+}
+
+.promoBorder10 {
+  width: 290px;
+  height: 264px;
+  background-position: -890px -23px;
+}
+
+.promoBorder11 {
+  width: 290px;
+  height: 262px;
+  background-position: -892px -357px;
+}
+
+.promoBorder12 {
+  width: 290px;
+  height: 270px;
+  background-position: -884px -690px;
+}
+
+.promoBorder13 {
+  width: 292px;
+  height: 265px;
+  background-position: -1176px -22px;
+}
+
+.promoBorder14 {
+  width: 292px;
+  height: 266px;
+  background-position: -1175px -355px;
+}
+
+.promoBorder15 {
+  width: 292px;
+  height: 272px;
+  background-position: -1169px -689px;
+}
+
+.promoBorder16 {
+  width: 298px;
+  height: 267px;
+  background-position: -1459px -20px;
+}
+
+.promoBorder17 {
+  width: 297px;
+  height: 270px;
+  background-position: -1456px -354px;
+}
+
+.promoBorder18 {
+  width: 298px;
+  height: 269px;
+  background-position: -1457px -687px;
+}
+
+.promoBorder19 {
+  width: 314px;
+  height: 278px;
+  background-position: -1741px -346px;
+}
+

@@ -1630,37 +1630,93 @@ function updateClassSegment(){
   const classSegment = document.getElementById("cardClassSegment");
   classSegment.innerHTML = "";
 
-  var classIcon, classEntry;
+  var classIcon, classEntry, promoBorder;
   classEntry = document.createElement("div");
   classEntry.id = "drillerEntry";
+
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Driller_icon.png";
   classIcon.style.width = "100px";
   classEntry.appendChild(classIcon);
+
+  if(classPromos[0]>0){
+    promoBorder = document.createElement("div");
+    promoBorder.class += "promoBorder";
+    if(classPromos[0] <= 19){
+      promoBorder.class += "promoBorder" + classPromos[0];
+    } else {
+      promoBorder.class += "promoBorder19";
+    }
+  promoBorder.style.translate = "-100px 0px";
+  classEntry.appendChild(promoBorder);
+  }
+
   classSegment.appendChild(classEntry);
 
   classEntry = document.createElement("div");
   classEntry.id = "engineerEntry";
+
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Engineer_icon.png";
   classIcon.style.width = "100px";
   classEntry.appendChild(classIcon);
+
+  if(classPromos[2]>0){
+    promoBorder = document.createElement("div");
+    promoBorder.class += "promoBorder";
+    if(classPromos[2] <= 19){
+      promoBorder.class += "promoBorder" + classPromos[2];
+    } else {
+      promoBorder.class += "promoBorder19";
+    }
+  promoBorder.style.translate = "-100px 0px";
+  classEntry.appendChild(promoBorder);
+  }
+
   classSegment.appendChild(classEntry);
 
   classEntry = document.createElement("div");
   classEntry.id = "gunnerEntry";
+
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Gunner_icon.png";
   classIcon.style.width = "100px";
   classEntry.appendChild(classIcon);
+
+  if(classPromos[1]>0){
+    promoBorder = document.createElement("div");
+    promoBorder.class += "promoBorder";
+    if(classPromos[1] <= 19){
+      promoBorder.class += "promoBorder" + classPromos[1];
+    } else {
+      promoBorder.class += "promoBorder19";
+    }
+  promoBorder.style.translate = "-100px 0px";
+  classEntry.appendChild(promoBorder);
+  }
+
   classSegment.appendChild(classEntry);
 
   classEntry = document.createElement("div");
   classEntry.id = "scoutEntry";
+
   classIcon = document.createElement("img");
   classIcon.src = "./assets/ClassIcons/Scout_icon.png";
   classIcon.style.width = "100px";
   classEntry.appendChild(classIcon);
+
+  if(classPromos[3]>0){
+    promoBorder = document.createElement("div");
+    promoBorder.class += "promoBorder";
+    if(classPromos[3] <= 19){
+      promoBorder.class += "promoBorder" + classPromos[3];
+    } else {
+      promoBorder.class += "promoBorder19";
+    }
+  promoBorder.style.translate = "-100px 0px";
+  classEntry.appendChild(promoBorder);
+  }
+
   classSegment.appendChild(classEntry);
 }
   
@@ -1760,6 +1816,8 @@ function parseSavJson(filename, jsonFile){
 
     //Disable the save file chooser so multiple don't get added, things get weird
     document.getElementById('savFileInput').disabled = true;
+    document.getElementById('playerHoursInput').disabled = true;
+    document.getElementById('playerNameInput').disabled = true;
     const JSONObj = JSON.parse(jsonFile);
     console.log(JSONObj);
 
