@@ -134,20 +134,8 @@ input[type="number"] {
   background-color: #c58d20;
   border-color:#3e4950;
 }
-#cardTopBarHexagon{
-  width: 15%;
-  aspect-ratio: cos(30deg);
-  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
-  translate: 20% -30%;
-  display: grid;
-  place-items: center;
-}
-#cardTopBarHexagon.default{
-  background-color: #c58d20;
-}
 #cardPlayerTitle{
   font-family: 'DRGTitle';
-  font-size: clamp(1rem, 7cqw, 6rem);
   color:#ffffff;
   min-width: 80%;
   max-width: 80%;

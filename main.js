@@ -2157,7 +2157,7 @@ function scalePreview() {
     const scaleX = availableWidth / 1920;
     const scaleY = availableHeight / 1080;
 
-    const scale = Math.min(scaleX, scaleY) * 0.75;
+    const scale = Math.min(scaleX, scaleY) * 0.85;
 
     preview.style.transform =
         `translate(-50%, -50%) scale(${scale})`;
