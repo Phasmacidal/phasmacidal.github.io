@@ -162,7 +162,9 @@ input[type="number"] {
   display: flex;
   align-items: center;
   justify-content: center;
-  column-gap: 5px;
+}
+#cardResourceSegment img{
+  margin-left: 5px;
 }
 #cardMainSegment{
   min-width: 100%;
