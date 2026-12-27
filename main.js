@@ -2146,17 +2146,6 @@ function parseSavJson(filename, jsonFile){
   
 }//end parse
 
-function scalePage() {
-    const wrapper = document.getElementById("pageWrapper");
-
-    const scaleX = window.innerWidth / 1920;
-    const scaleY = window.innerHeight / 1080;
-
-    const scale = Math.min(scaleX, scaleY);
-
-    wrapper.style.transform =
-        `translate(-50%, -50%) scale(${scale})`;
-}
 
 function scalePreview() {
     const canvasArea = document.getElementById("canvasArea");
@@ -2175,11 +2164,10 @@ function scalePreview() {
 }
 
 window.addEventListener("resize", () => {
-    scalePage();
     scalePreview();
 });
 
-scalePage();
+
 scalePreview();
 
 document.getElementById("savFileInput").addEventListener("change", loadSavFile);

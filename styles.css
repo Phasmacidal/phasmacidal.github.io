@@ -12,15 +12,13 @@ body {
 }
 
 #pageWrapper {
-    width: 1920px;
-    height: 1080px;
+    width: 100vw;
+    height: 100vh;
 
-    position: absolute;
-    top: 50%;
-    left: 50%;
+    position: relative;
 
-    transform: translate(-50%, -50%);
-    transform-origin: center center;
+    display: flex;
+    flex-direction: column;
 
     overflow: hidden;
 }
@@ -48,16 +46,18 @@ body {
 }
 
 .container {
-  display: flex;
-  width: 100%;
-  height: 918px;
-  min-height: 918px;
+    display: flex;
+    width: 100%;
+    height: 85vh;
+    min-height: 0;
+    flex: 1;
 }
 #topBar {
+  height: 10vh;
+  min-height: 0;
+  max-height: none;
   width: 100%;
-  height: 108px;
-  min-height: 108px;
-  max-height: 108px;
+  flex-shrink: 0;
   display: flex;
   background-color: #c58d20;
   box-sizing: border-box;
@@ -226,9 +226,10 @@ input[type="number"] {
   background-color: #121c13;
 }
 #infoBar {
+  height: 5vh;
+  min-height: 0;
   width: 100%;
-  height: 54px;
-  min-height: 54px;
+  flex-shrink: 0;
   background-color: #c58d20;
   box-sizing: border-box;
   overflow: hidden;
