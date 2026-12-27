@@ -341,10 +341,13 @@ input[type="number"] {
 .classBadge {
     position: relative;
     display: inline-block;
-    vertical-align: top;
+    width: max-content;
+    height: max-content;
+    line-height: 0;
 }
 
 .classBadge .promoBorder {
+    display: block;
     position: relative;
     z-index: 1;
 }
@@ -353,11 +356,11 @@ input[type="number"] {
     position: absolute;
     z-index: 2;
 
-    width: 100px;
-    height: 100px;
+    width: 128px;
+    height: 128px;
 
     left: 50%;
-    top: 60%;
+    top: 65%;
 
     transform: translate(-50%, -50%);
     object-fit: contain;

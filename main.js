@@ -1365,172 +1365,160 @@ function getNestedValue(JSONPass, NameStack){
 }
 
 //recreate the achievement picker list with the current info
-function createAchievementPicker(){
-  var achBoxDiv = document.getElementById('achBox');
+function createAchievementPicker() {
+  const achBoxDiv = document.getElementById("achBox");
   achBoxDiv.innerHTML = "";
 
   let html = "<fieldset id='achPicker'><legend>4. What achievements do you have? <span style='color:#8934eb'> (Some are filled in from save data)</span></legend>";
-  html += "<label><input type='checkbox' id='toggleACH'>Select All</label><br><br><div class='twoColGrid'>"
+  html += "<label><input type='checkbox' id='toggleACH'>Select All</label><br><br><div class='twoColGrid'>";
 
   for (const achEntry in achList) {
-    const isChecked = achList[achEntry].unlocked != 0 ? "checked" : "";
-    html += `<label>
-      <input type='checkbox' name='achPick[]' ${isChecked}>
-      <img src='./assets/AchievementIcons/${achList[achEntry].image}' style='height:16px'>
-      <span style='color:${achList[achEntry].color}'>${achList[achEntry].name}</span>
-    </label>`;
-  }
-  html += "</div></fieldset>";
-  achBoxDiv.innerHTML += html;
+    const achievement = achList[achEntry];
+    const isChecked = achievement.unlocked != 0 ? "checked" : "";
 
-  const fieldset = document.getElementById('achPicker');
-  const toggleAll = document.getElementById('toggleACH');
-  toggleAll.addEventListener('change', (e) => {
-    const checkboxes = fieldset.querySelectorAll('input[type="checkbox"]:not(#toggleACH)');
-    checkboxes.forEach(cb => cb.checked = e.target.checked);
-    for (const checkEntry in checkboxes){
-      const changedBox = checkboxes[checkEntry];
-      //console.log(changedBox.id);
-      if(changedBox.id == "toggleACH" || changedBox.id == undefined){
-        continue;
-      }
-      const lookingFor = changedBox.parentElement.textContent.trim();
-      //console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
-      if(changedBox.checked){
-      achList.find(a => a.name === lookingFor).unlocked = 1;
-      } else {
-      achList.find(a => a.name === lookingFor).unlocked = 0;
-      }
+    html += `
+      <label>
+        <input type="checkbox" name="achPick[]" ${isChecked}>
+        <img src="./assets/AchievementIcons/${achievement.image}" style="height:16px">
+        <span style="color:${achievement.color}">${achievement.name}</span>
+      </label>`;
+  }
+
+  html += "</div></fieldset>";
+  achBoxDiv.innerHTML = html;
+
+  const fieldset = document.getElementById("achPicker");
+  const toggleAll = document.getElementById("toggleACH");
+
+  const updateAchievement = (checkbox) => {
+    const lookingFor = checkbox.parentElement.textContent.trim();
+    const achievement = achList.find(a => a.name === lookingFor);
+
+    if (achievement) {
+      achievement.unlocked = checkbox.checked ? 1 : 0;
     }
+  };
+
+  toggleAll.addEventListener("change", (event) => {
+    const checkboxes = fieldset.querySelectorAll('input[name="achPick[]"]');
+
+    checkboxes.forEach(checkbox => {
+      checkbox.checked = event.target.checked;
+      updateAchievement(checkbox);
+    });
+
     updateCardAchievements();
   });
-  fieldset.addEventListener('change', (event) => {
+
+  fieldset.addEventListener("change", (event) => {
     const changedBox = event.target;
-    //console.log(changedBox.id);
-    if(changedBox.id == "toggleACH" || changedBox.id == undefined){
-        return;
-    }
-    const lookingFor = changedBox.parentElement.textContent.trim();
-    //console.log("ACH: " + changedBox.checked + ',  ' + lookingFor);
-    if(lookingFor == "Select All"){
+
+    if (changedBox.id === "toggleACH" || changedBox.name !== "achPick[]") {
       return;
     }
-    if(changedBox.checked){
-      achList.find(a => a.name === lookingFor).unlocked = 1;
-    } else {
-      achList.find(a => a.name === lookingFor).unlocked = 0;
-    }
+
+    updateAchievement(changedBox);
     updateCardAchievements();
   });
-  
-}//end ach pick update
+}
 
 //recreate the dlc picker list with the current info
-function createDlcPicker(){
-  var dlcBoxDiv = document.getElementById('dlcBox');
+function createDlcPicker() {
+  const dlcBoxDiv = document.getElementById("dlcBox");
   dlcBoxDiv.innerHTML = "";
 
   let html = "<fieldset id='dlcPicker'><legend>5. What DLCs do you have?</legend>";
-  html += "<label><input type='checkbox' id='toggleDLC'> Select All</label><br><br><div class='twoColGrid'>"
+  html += "<label><input type='checkbox' id='toggleDLC'> Select All</label><br><br><div class='twoColGrid'>";
 
   for (const dlcEntry in dlcList) {
-    const isChecked = dlcList[dlcEntry].unlocked != 0 ? "checked" : "";
-    html += `<label>
-      <input type='checkbox' name='dlcPick[]' ${isChecked}>
-      ${dlcList[dlcEntry].name}
-    </label>`;
+    const dlc = dlcList[dlcEntry];
+    const isChecked = dlc.unlocked != 0 ? "checked" : "";
+
+    html += `
+      <label>
+        <input type="checkbox" name="dlcPick[]" ${isChecked}>
+        ${dlc.name}
+      </label>`;
   }
+
   html += "</div></fieldset>";
-  dlcBoxDiv.innerHTML += html;
+  dlcBoxDiv.innerHTML = html;
 
-  const fieldset = document.getElementById('dlcPicker');
-  const toggleAll = document.getElementById('toggleDLC');
-  toggleAll.addEventListener('change', (e) => {
-    const checkboxes = fieldset.querySelectorAll('input[type="checkbox"]:not(#toggleDLC)');
-    checkboxes.forEach(cb => cb.checked = e.target.checked);
-    for (const checkEntry in checkboxes){
-      const changedBox = checkboxes[checkEntry];
-      //console.log(changedBox.id);
-      if(changedBox.id == "toggleDLC" || changedBox.id == undefined){
-        continue;
-      }
-      const lookingFor = changedBox.parentElement.textContent.trim();
-      //console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
-      if(changedBox.checked){
-      dlcList.find(a => a.name === lookingFor).unlocked = 1;
-      } else {
-      dlcList.find(a => a.name === lookingFor).unlocked = 0;
-      }
+  const fieldset = document.getElementById("dlcPicker");
+  const toggleAll = document.getElementById("toggleDLC");
+
+  const updateDlc = (checkbox) => {
+    const lookingFor = checkbox.parentElement.textContent.trim();
+    const dlc = dlcList.find(a => a.name === lookingFor);
+
+    if (dlc) {
+      dlc.unlocked = checkbox.checked ? 1 : 0;
     }
+  };
+
+  toggleAll.addEventListener("change", (event) => {
+    const checkboxes = fieldset.querySelectorAll('input[name="dlcPick[]"]');
+
+    checkboxes.forEach(checkbox => {
+      checkbox.checked = event.target.checked;
+      updateDlc(checkbox);
+    });
+
     createBadgePicker();
   });
-  fieldset.addEventListener('change', (event) => {
+
+  fieldset.addEventListener("change", (event) => {
     const changedBox = event.target;
-    //console.log(changedBox.id);
-    if(changedBox.id == "toggleDLC" || changedBox.id == undefined){
-        return;
+
+    if (changedBox.id === "toggleDLC" || changedBox.name !== "dlcPick[]") {
+      return;
     }
-    const lookingFor = changedBox.parentElement.textContent.trim();
-    //console.log("DLC: " + changedBox.checked + ',  ' + lookingFor);
-    if(changedBox.checked){
-      dlcList.find(a => a.name === lookingFor).unlocked = 1;
-    } else {
-      dlcList.find(a => a.name === lookingFor).unlocked = 0;
-    }
+
+    updateDlc(changedBox);
     createBadgePicker();
   });
-  
-}//end dlc pick update
+}
 
-function createBadgePicker(){
+function createBadgePicker() {
   const playerName = document.getElementById("playerNameInput").value;
-  var isDev = 0;
-  var isContributor = 0;
-  hasStreamerDlc = 0;
-  hasSupporterDlc = 0;
-  if (dlcList.find(a => a.name === "Content Creator Partner Pack").unlocked){
-    hasStreamerDlc = 1;
+
+  const isDev = playerName.startsWith("GSG") || playerName.startsWith("GSP");
+  const isContributor = ["capfig", "Prostarlander"].some(name => playerName.startsWith(name));
+
+  hasStreamerDlc = dlcList.find(a => a.name === "Content Creator Partner Pack")?.unlocked ? 1 : 0;
+
+  hasSupporterDlc = dlcList.some(a =>
+    (a.name === "Supporter Upgrade" || a.name === "Supporter II Upgrade") && a.unlocked
+  ) ? 1 : 0;
+
+  const badgeBoxDiv = document.getElementById("badgeBox");
+  badgeBoxDiv.innerHTML = "";
+
+  if (!isDev && !hasStreamerDlc && !hasSupporterDlc && !isContributor) {
+    return;
   }
-  if (playerName.indexOf("GSG") == 0 || playerName.indexOf("GSP") == 0){
-    isDev = 1;
-  }
-  if (dlcList.find(a => a.name === "Supporter Upgrade").unlocked || dlcList.find(a => a.name === "Supporter II Upgrade").unlocked){
-    hasSupporterDlc = 1;
-  }
-  //for people that have supported the project with bug fixing, ideas, testing
-  const contributorList = ["capfig", "Starlander"];
-  contributorList.forEach(element => {
-    if(playerName.indexOf(element) == 0){
-      isContributor = 1;
+
+  const badges = [
+    { condition: isDev, value: "dev", image: "DRG_Dev.png", width: 20 },
+    { condition: hasStreamerDlc, value: "stream", image: "DRG_Streamer.png", width: 30 },
+    { condition: hasSupporterDlc, value: "support", image: "DRG_Supporter.png", width: 30 },
+    { condition: isContributor, value: "contribute", image: "DRG_Contributor.png", width: 20 }
+  ];
+
+  let html = "<fieldset><legend>Pick a badge:</legend>";
+
+  badges.forEach(badge => {
+    if (badge.condition) {
+      html += `
+        <label>
+          <input type="radio" name="badge" value="${badge.value}">
+          <img src="./assets/Badges/${badge.image}" style="width:${badge.width}px">
+        </label>`;
     }
   });
 
-  if(isDev || hasStreamerDlc || hasSupporterDlc || isContributor){
-    const badgeBoxDiv = document.getElementById('badgeBox');
-    badgeBoxDiv.innerHTML = "";
-
-    var html = "";
-
-    html += "<fieldset><legend>Pick a badge:</legend>";
-    if(isDev){
-      html += "<label><input type='radio' name='badge' value='dev'>";
-      html += "<img src='./assets/Badges/DRG_Dev.png' style='width:20px'></label>";
-    }
-    if(hasStreamerDlc){
-      html += "<label><input type='radio' name='badge' value='stream'>";
-      html += "<img src='./assets/Badges/DRG_Streamer.png' style='width:30px'></label>";
-    }
-    if(hasSupporterDlc){
-      html += "<label><input type='radio' name='badge' value='support'>";
-      html += "<img src='./assets/Badges/DRG_Supporter.png' style='width:30px'></label>";
-    }
-    if(isContributor){
-      html += "<label><input type='radio' name='badge' value='contribute'>";
-      html += "<img src='./assets/Badges/DRG_Contributor.png' style='width:20px'></label>";
-    }
-    html += "</fieldset>";
-    badgeBoxDiv.innerHTML = html;
-  }
+  html += "</fieldset>";
+  badgeBoxDiv.innerHTML = html;
 }
 
 function forceUpdateCard(){
@@ -1564,66 +1552,51 @@ function updateCardPayerName(){
   playerTitleDiv.innerHTML = playerName;
 }
 
-function updateSeasonSegment(){
+function updateSeasonSegment() {
   const seasonSegment = document.getElementById("cardSeasonSegment");
   seasonSegment.innerHTML = "";
 
-  var seasonImg;
-  var seasonEntry;
+  const seasonLogos = [
+    "Season01_Logo.png",
+    "Season02_Logo.png",
+    "Season03_Logo.png",
+    "Season04_Logo.png",
+    "Season05_Logo.png",
+    "Season06_Logo.png",
+    "Icon_Season7_Logo.png"
+  ];
 
-  seasonImg = document.createElement("img");
-  seasonImg.src = "./assets/Season Plates/Season01_Logo.png";
-  seasonImg.style.width = "125px";
-  seasonSegment.appendChild(seasonImg);
+  seasonLogos.forEach(logo => {
+    const seasonImg = document.createElement("img");
+    seasonImg.src = `./assets/Season Plates/${logo}`;
+    seasonImg.style.width = "125px";
+    seasonSegment.appendChild(seasonImg);
+  });
 
-  seasonImg = document.createElement("img");
-  seasonImg.src = "./assets/Season Plates/Season02_Logo.png";
-  seasonImg.style.width = "125px";
-  seasonSegment.appendChild(seasonImg);
+  for (let i = 0; i < 7; i++) {
+    const seasonEntry = document.createElement("div");
 
-  seasonImg = document.createElement("img");
-  seasonImg.src = "./assets/Season Plates/Season03_Logo.png";
-  seasonImg.style.width = "125px";
-  seasonSegment.appendChild(seasonImg);
+    const ppIcon = document.createElement("img");
+    ppIcon.src = "./assets/MiscImages/PP_icon.png";
+    ppIcon.style.width = "20px";
 
-  seasonImg = document.createElement("img");
-  seasonImg.src = "./assets/Season Plates/Season04_Logo.png";
-  seasonImg.style.width = "125px";
-  seasonSegment.appendChild(seasonImg);
+    const scripIcon = document.createElement("img");
+    scripIcon.src = `./assets/Season Plates/Scrip_0${i + 1}_icon.png`;
+    scripIcon.style.width = "20px";
 
-  seasonImg = document.createElement("img");
-  seasonImg.src = "./assets/Season Plates/Season05_Logo.png";
-  seasonImg.style.width = "125px";
-  seasonSegment.appendChild(seasonImg);
-
-  seasonImg = document.createElement("img");
-  seasonImg.src = "./assets/Season Plates/Season06_Logo.png";
-  seasonImg.style.width = "125px";
-  seasonSegment.appendChild(seasonImg);
-
-  seasonImg = document.createElement("img");
-  seasonImg.src = "./assets/Season Plates/Icon_Season7_Logo.png";
-  seasonImg.style.width = "125px";
-  seasonSegment.appendChild(seasonImg);
-
-  for(let seasonNum = 0; seasonNum < 7; seasonNum++){
-    seasonImg = document.createElement("img");
-    seasonImg.src = "./assets/MiscImages/PP_icon.png";
-    seasonImg.style.width = "20px";
-    seasonEntry = document.createElement("div");
-    seasonEntry.appendChild(seasonImg);
-    seasonEntry.innerHTML += seasonlvls[seasonNum] + " ";
     seasonEntry.style.justifyContent = "center";
     seasonEntry.style.alignItems = "center";
     seasonEntry.style.paddingLeft = "5%";
-    seasonImg = document.createElement("img");
-    seasonImg.src = "./assets/Season Plates/Scrip_0"+(seasonNum+1)+"_icon.png";
-    seasonImg.style.width = "20px";
-    seasonEntry.appendChild(seasonImg);
-    seasonEntry.innerHTML += seasonTrees[seasonNum][0] + "/" + seasonTrees[seasonNum][1];
+
+    seasonEntry.append(
+      ppIcon,
+      document.createTextNode(`${seasonlvls[i]} `),
+      scripIcon,
+      document.createTextNode(`${seasonTrees[i][0]}/${seasonTrees[i][1]}`)
+    );
+
     seasonSegment.appendChild(seasonEntry);
   }
-
 }
 
 function updateClassSegment() {
