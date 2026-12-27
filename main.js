@@ -3,7 +3,7 @@ import {convertJsonToSav, convertSavToJson} from "./converter/converter.js";
 //for number formatting
 const compact = new Intl.NumberFormat('en-US', {
   notation: 'compact',
-  maximumFractionDigits: 2,
+  maximumFractionDigits: 1,
 });
 
 //STAT VAR DECLARES START
@@ -1680,79 +1680,79 @@ function updateResourceSegment(){
   resIcon.src = "./assets/Resource Icons/Magnite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += magnite;
+  resourceSegment.innerHTML += compact.format(magnite);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Bismor_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += bismor;
+  resourceSegment.innerHTML += compact.format(bismor);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Croppa_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += croppa;
+  resourceSegment.innerHTML += compact.format(croppa);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Enor_pearl_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += enor;
+  resourceSegment.innerHTML += compact.format(enor);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Jadiz_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += jadiz;
+  resourceSegment.innerHTML += compact.format(jadiz);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Umanite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += umanite;
+  resourceSegment.innerHTML += compact.format(umanite);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Unknown_artifact_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += errorCube;
+  resourceSegment.innerHTML += compact.format(errorCube);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Barley_bulb_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += barleybulb;
+  resourceSegment.innerHTML += compact.format(barleybulb);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Malt_star_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += maltStar;
+  resourceSegment.innerHTML += compact.format(maltStar);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Starch_nut_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += starchNut;
+  resourceSegment.innerHTML += compact.format(starchNut);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Yeast_cone_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += yeastCone;
+  resourceSegment.innerHTML += compact.format(yeastCone);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Phazyonite_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += phazyonite;
+  resourceSegment.innerHTML += compact.format(phazyonite);
 
   resIcon = document.createElement("img");
   resIcon.src = "./assets/Resource Icons/Matrix_core_icon.png";
   resIcon.style.width = "20px";
   resourceSegment.appendChild(resIcon);
-  resourceSegment.innerHTML += blankOC;
+  resourceSegment.innerHTML += compact.format(blankOC);
 }
 
 function parseSavJson(filename, jsonFile){
