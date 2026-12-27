@@ -96,6 +96,7 @@ input[type="number"] {
   cursor: pointer;
 }
 #canvasArea {
+  position: relative;
   flex: 0 0 70%;
   width: 70%;
   height: 100%;
