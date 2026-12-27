@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <script type="module" src="./main.js"></script>
   <title>DRG Playercard Maker</title>
 </head>
@@ -39,8 +40,8 @@
   
    
   <div id="canvasArea">
-    <button type="button" onclick="forceUpdateCard()">Update Card</button>
-    <button type="button" onclick="downloadCard()">Download Card</button>
+    <button type="button" id="updateCardButton">Update Card</button>
+    <button type="button" id="downloadCardButton">Download Card</button>
     <div id="previewWrapper">
      <div id="playerCard">
       <div id="cardTopBar" class="default">

@@ -1695,15 +1695,34 @@ function updateResourceSegment() {
 
 async function downloadCard() {
 
-    const card = document.getElementById("previewWrapper");
+    const card = document.getElementById("playerCard");
 
     const canvas = await html2canvas(card, {
         width: 1920,
         height: 1080,
+        windowWidth: 1920,
+        windowHeight: 1080,
         scale: 1,
         backgroundColor: null,
-        useCORS: true
+        useCORS: true,
+
+        onclone: (clonedDoc) => {
+            const page = clonedDoc.getElementById("pageWrapper");
+            const preview = clonedDoc.getElementById("previewWrapper");
+
+            page.style.transform = "none";
+
+            preview.style.position = "static";
+            preview.style.top = "auto";
+            preview.style.left = "auto";
+            preview.style.transform = "none";
+        }
     });
+
+    if (canvas.width !== 1920 || canvas.height !== 1080) {
+        console.error("Incorrect export dimensions:", canvas.width, canvas.height);
+        return;
+    }
 
     const link = document.createElement("a");
 
@@ -2139,9 +2158,29 @@ function scalePage() {
         `translate(-50%, -50%) scale(${scale})`;
 }
 
-window.addEventListener("resize", scalePage);
+function scalePreview() {
+    const canvasArea = document.getElementById("canvasArea");
+    const preview = document.getElementById("previewWrapper");
+
+    const availableWidth = canvasArea.clientWidth - 20;
+    const availableHeight = canvasArea.clientHeight - 20;
+
+    const scaleX = availableWidth / 1920;
+    const scaleY = availableHeight / 1080;
+
+    const scale = Math.min(scaleX, scaleY);
+
+    preview.style.transform =
+        `translate(-50%, -50%) scale(${scale})`;
+}
+
+window.addEventListener("resize", () => {
+    scalePage();
+    scalePreview();
+});
 
 scalePage();
+scalePreview();
 
 document.getElementById("savFileInput").addEventListener("change", loadSavFile);
 document.getElementById("playerNameInput").addEventListener("input", (event) => {
@@ -2150,3 +2189,8 @@ document.getElementById("playerNameInput").addEventListener("input", (event) => 
 document.getElementById("playerHoursInput").addEventListener("input", (event) => {
   updateCardStats();
 });
+document.getElementById("updateCardButton")
+    .addEventListener("click", forceUpdateCard);
+
+document.getElementById("downloadCardButton")
+    .addEventListener("click", downloadCard);
