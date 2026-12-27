@@ -1539,7 +1539,7 @@ function forceUpdateCard(){
   updateClassSegment();
   updateResourceSegment();
 }
-
+ 
 function updateCardAchievements(){
   const achSegment = document.getElementById("cardAchievementSegment");
   achSegment.innerHTML = "";
