@@ -1563,6 +1563,10 @@ function updateCardPayerName(){
   playerTitleDiv.innerHTML = playerName;
 }
 
+function updateCardStats(){
+  //blowmyshitschmooveoff
+}
+
 function updateSeasonSegment() {
   const seasonSegment = document.getElementById("cardSeasonSegment");
   seasonSegment.innerHTML = "";
@@ -1883,7 +1887,7 @@ function parseSavJson(filename, jsonFile){
 
   //calculate player level (blue)
   playerLvl = 1 + Math.floor((((classPromos[0]+classPromos[1]+classPromos[2]+classPromos[3])*25)+(getLevel(classLooseXP[0])+getLevel(classLooseXP[1])+getLevel(classLooseXP[2])+getLevel(classLooseXP[3])-4))/3);
-  console.log(playerLvl);
+  //console.log(playerLvl);
 
   //Get enemies killed (dedicated)
   const enemyKillsArray = getValueByStatName(JSONObj, "EnemiesKilled");
@@ -2106,4 +2110,7 @@ function parseSavJson(filename, jsonFile){
 document.getElementById("savFileInput").addEventListener("change", loadSavFile);
 document.getElementById("playerNameInput").addEventListener("input", (event) => {
   updateCardPayerName();
+});
+document.getElementById("playerHoursInput").addEventListener("input", (event) => {
+  updateCardStats();
 });
