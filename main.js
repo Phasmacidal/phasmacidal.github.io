@@ -1572,7 +1572,7 @@ function fitPlayerName() {
     const title = document.getElementById("cardPlayerTitle");
 
     const maxWidth = title.clientWidth;
-    const baseFontSize = 96;
+    const baseFontSize = 200;
 
     const canvas = document.createElement("canvas");
     const ctx = canvas.getContext("2d");
