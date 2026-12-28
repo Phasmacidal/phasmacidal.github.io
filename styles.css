@@ -137,6 +137,7 @@ input[type="number"] {
 #cardPlayerTitle{
   font-family: 'DRGTitle';
   color:#ffffff;
+  font-size: 96px;
   min-width: 80%;
   max-width: 80%;
   translate: 10% 0%;

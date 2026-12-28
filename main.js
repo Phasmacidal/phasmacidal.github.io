@@ -1548,7 +1548,7 @@ function updateCardAchievements(){
     const achUnlock = achList[achEntry].unlocked;
     const newAchSquare = document.createElement("img");
     newAchSquare.src = "./assets/AchievementIcons/" + achImg;
-    newAchSquare.style.width = "46px";
+    newAchSquare.style.width = "32px";
     if(!achUnlock){
       newAchSquare.style.opacity = "50%";
       newAchSquare.style.filter = "grayscale(1)";
@@ -1561,6 +1561,27 @@ function updateCardPayerName(){
   const playerTitleDiv = document.getElementById("cardPlayerTitle");
   const playerName = document.getElementById("playerNameInput").value;
   playerTitleDiv.innerHTML = playerName;
+  fitPlayerName();
+}
+
+function fitPlayerName() {
+    const title = document.getElementById("cardPlayerTitle");
+
+    const maxWidth = title.clientWidth;
+    const baseFontSize = 96;
+
+    const canvas = document.createElement("canvas");
+    const ctx = canvas.getContext("2d");
+
+    const style = getComputedStyle(title);
+
+    ctx.font = `${baseFontSize}px ${style.fontFamily}`;
+
+    const textWidth = ctx.measureText(title.textContent).width;
+
+    const scale = Math.min(1, maxWidth / textWidth);
+
+    title.style.fontSize = `${baseFontSize * scale}px`;
 }
 
 function updateCardStats(){
@@ -1584,7 +1605,7 @@ function updateSeasonSegment() {
   seasonLogos.forEach(logo => {
     const seasonImg = document.createElement("img");
     seasonImg.src = `./assets/Season Plates/${logo}`;
-    seasonImg.style.width = "150px";
+    seasonImg.style.width = "125px";
     seasonSegment.appendChild(seasonImg);
   });
 
@@ -1593,11 +1614,11 @@ function updateSeasonSegment() {
 
     const ppIcon = document.createElement("img");
     ppIcon.src = "./assets/MiscImages/PP_icon.png";
-    ppIcon.style.width = "60px";
+    ppIcon.style.width = "20px";
 
     const scripIcon = document.createElement("img");
     scripIcon.src = `./assets/Season Plates/Scrip_0${i + 1}_icon.png`;
-    scripIcon.style.width = "60px";
+    scripIcon.style.width = "20px";
 
     seasonEntry.style.justifyContent = "center";
     seasonEntry.style.alignItems = "center";
