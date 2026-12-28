@@ -167,12 +167,16 @@ input[type="number"] {
   max-width: 100%;
   overflow: visible;
 }
-#cardAchievementSegment{
-  min-width: 100%;
-  max-width: 100%;
+#cardAchievementSegment {
+  width: 100%;
   display: grid;
-  grid-template-rows: repeat(3, 1fr);
+
   grid-template-columns: repeat(23, 1fr);
+  grid-template-rows: repeat(3, auto);
+
+  justify-items: center;
+  align-items: center;
+
   row-gap: 0;
   column-gap: 0;
 }

@@ -1548,7 +1548,9 @@ function updateCardAchievements(){
     const achUnlock = achList[achEntry].unlocked;
     const newAchSquare = document.createElement("img");
     newAchSquare.src = "./assets/AchievementIcons/" + achImg;
-    newAchSquare.style.width = "32px";
+    newAchSquare.style.width = "64px";
+    newAchSquare.style.height = "64px";
+    newAchSquare.style.objectFit = "contain";
     if(!achUnlock){
       newAchSquare.style.opacity = "50%";
       newAchSquare.style.filter = "grayscale(1)";
