@@ -171,14 +171,13 @@ input[type="number"] {
   width: 100%;
   display: grid;
 
-  grid-template-columns: repeat(23, 1fr);
+  grid-template-columns: repeat(23, minmax(0, 1fr));
   grid-template-rows: repeat(3, auto);
 
-  justify-items: center;
-  align-items: center;
+  justify-items: stretch;
+  align-items: stretch;
 
-  row-gap: 0;
-  column-gap: 0;
+  gap: 0;
 }
 #cardSeasonSegment{
   min-width: 100%;

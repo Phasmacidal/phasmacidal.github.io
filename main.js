@@ -1548,10 +1548,11 @@ function updateCardAchievements(){
     const achUnlock = achList[achEntry].unlocked;
     const newAchSquare = document.createElement("img");
     newAchSquare.src = "./assets/AchievementIcons/" + achImg;
-    newAchSquare.style.width = "64px";
-    newAchSquare.style.height = "64px";
-    newAchSquare.style.objectFit = "contain";
-    if(!achUnlock){
+    newAchSquare.style.width = "100%";
+    newAchSquare.style.height = "auto";
+    newAchSquare.style.display = "block";
+    if (!achUnlock) {
+      newAchSquare.dataset.locked = "true";
       newAchSquare.style.opacity = "50%";
       newAchSquare.style.filter = "grayscale(1)";
     }
@@ -1731,17 +1732,54 @@ async function downloadCard() {
         backgroundColor: null,
         useCORS: true,
 
-        onclone: (clonedDoc) => {
-            const page = clonedDoc.getElementById("pageWrapper");
-            const preview = clonedDoc.getElementById("previewWrapper");
+        onclone: async (clonedDoc) => {
+        const page = clonedDoc.getElementById("pageWrapper");
+        const preview = clonedDoc.getElementById("previewWrapper");
 
-            page.style.transform = "none";
+        page.style.transform = "none";
+        preview.style.position = "static";
+        preview.style.top = "auto";
+        preview.style.left = "auto";
+        preview.style.transform = "none";
 
-            preview.style.position = "static";
-            preview.style.top = "auto";
-            preview.style.left = "auto";
-            preview.style.transform = "none";
+        // Convert locked achievement images to actual grayscale pixels
+        const lockedImages = clonedDoc.querySelectorAll(
+            "#cardAchievementSegment img[data-locked='true']"
+        );
+
+        for (const img of lockedImages) {
+            await img.decode();
+
+            const canvas = clonedDoc.createElement("canvas");
+            canvas.width = img.naturalWidth;
+            canvas.height = img.naturalHeight;
+
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0);
+
+            const imageData = ctx.getImageData(
+                0, 0, canvas.width, canvas.height
+            );
+
+            const pixels = imageData.data;
+
+            for (let i = 0; i < pixels.length; i += 4) {
+                const gray =
+                    0.299 * pixels[i] +
+                    0.587 * pixels[i + 1] +
+                    0.114 * pixels[i + 2];
+
+                pixels[i] = gray;
+                pixels[i + 1] = gray;
+                pixels[i + 2] = gray;
+            }
+
+            ctx.putImageData(imageData, 0, 0);
+
+            img.src = canvas.toDataURL("image/png");
+            img.style.filter = "none";
         }
+    }
     });
 
     if (canvas.width !== 1920 || canvas.height !== 1080) {
