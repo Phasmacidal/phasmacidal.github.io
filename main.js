@@ -1561,7 +1561,9 @@ function updateCardPayerName(){
   const playerTitleDiv = document.getElementById("cardPlayerTitle");
   const playerName = document.getElementById("playerNameInput").value;
   playerTitleDiv.innerHTML = playerName;
-  fitPlayerName();
+  document.fonts.ready.then(() => {
+    fitPlayerName();
+  });
 }
 
 function fitPlayerName() {
